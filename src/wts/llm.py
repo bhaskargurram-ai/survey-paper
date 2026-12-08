@@ -88,7 +88,21 @@ class VLLMBackend(Backend):
     def __init__(self, model: str, dtype: str = "auto", max_model_len: int = 8192,
                  gpu_memory_utilization: float = 0.88, max_logprobs: int = 20,
                  enable_prefix_caching: bool = True, **kw):
+        import os
+
+        # In notebooks, vLLM's default is to start the engine in a separate *spawned* process.
+        # On Colab that process often dies silently ("Engine core initialization failed ...
+        # Failed core proc(s): {}") and hides the real error. Running the engine in-process
+        # avoids the spawn entirely and surfaces any real error in the notebook.
+        os.environ.setdefault("VLLM_ENABLE_V1_MULTIPROCESSING", "0")
         from vllm import LLM
+
+        cc = compute_capability()
+        if cc is not None and cc < 8.0:
+            # T4 (7.5): no bf16, and CUDA-graph capture / compiled kernels are the usual
+            # failure points on pre-Ampere GPUs, so run eagerly.
+            dtype = "half" if dtype in ("auto", "bfloat16") else dtype
+            kw.setdefault("enforce_eager", True)
 
         self.name = model
         self.llm = LLM(model=model, dtype=dtype, max_model_len=max_model_len,
@@ -100,6 +114,17 @@ class VLLMBackend(Backend):
         self._SP = SamplingParams
         self._sp_args = set(inspect.signature(SamplingParams).parameters) | set(
             getattr(SamplingParams, "__annotations__", {}))
+
+    def close(self):
+        """Best-effort release of GPU memory so the next model can load in the same session."""
+        try:
+            core = getattr(self.llm.llm_engine, "engine_core", None)
+            if core is not None and hasattr(core, "shutdown"):
+                core.shutdown()
+        except Exception:
+            pass
+        self.llm = None
+        _cleanup_cuda()
 
     def generate(self, prompts, max_tokens=256, temperature=0.0, top_p=1.0, stop=None, n=1,
                  logprobs=None, seed=0, logprob_token_ids=None):
@@ -147,7 +172,8 @@ class HFBackend(Backend):
         if self.tokenizer.pad_token is None:
             self.tokenizer.pad_token = self.tokenizer.eos_token
         self.tokenizer.padding_side = "left"
-        td = {"auto": "auto", "half": torch.float16, "bfloat16": torch.bfloat16, "float16": torch.float16}[dtype]
+        td = {"auto": "auto", "half": torch.float16, "bfloat16": torch.bfloat16, "float16": torch.float16,
+              "bf16": torch.bfloat16, "fp16": torch.float16}.get(dtype, "auto")
         self.model = AutoModelForCausalLM.from_pretrained(model, torch_dtype=td, device_map=device_map)
         self.model.eval()
 
@@ -237,20 +263,60 @@ class MockBackend(Backend):
         return res
 
 
-def load_backend(kind: str, model: str, **kw) -> Backend:
-    if kind == "vllm":
-        return VLLMBackend(model, **kw)
+_VLLM_ONLY = {"max_model_len", "gpu_memory_utilization", "max_logprobs", "enable_prefix_caching",
+              "enforce_eager", "tensor_parallel_size", "swap_space", "kv_cache_dtype", "quantization"}
+
+
+def load_backend(kind: str, model: str, fallback: bool = True, **kw) -> Backend:
+    """``kind`` is "vllm", "hf" or "auto". With ``fallback`` a vLLM start-up failure
+    falls back to the (slower) HF backend instead of stopping the notebook."""
+    if kind in ("vllm", "auto"):
+        try:
+            return VLLMBackend(model, **kw)
+        except Exception as e:  # noqa: BLE001
+            if not fallback:
+                raise
+            import traceback
+
+            print("[wts] vLLM failed to start; falling back to transformers (much slower).\n"
+                  f"[wts] reason: {type(e).__name__}: {e}")
+            traceback.print_exc(limit=3)
+            _cleanup_cuda()
+            kind = "hf"
     if kind == "hf":
-        return HFBackend(model, **kw)
+        hf_kw = {k: v for k, v in kw.items() if k not in _VLLM_ONLY}
+        return HFBackend(model, **hf_kw)
     raise ValueError(kind)
+
+
+def _cleanup_cuda():
+    import gc
+
+    gc.collect()
+    try:
+        import torch
+
+        torch.cuda.empty_cache()
+    except Exception:
+        pass
+
+
+def compute_capability() -> float | None:
+    """GPU compute capability via nvidia-smi, *without* initialising CUDA in this process
+    (initialising CUDA before vLLM starts forces the fragile 'spawn' start method)."""
+    import subprocess
+
+    try:
+        out = subprocess.run(["nvidia-smi", "--query-gpu=compute_cap", "--format=csv,noheader"],
+                             capture_output=True, text=True, timeout=20).stdout.strip().splitlines()
+        return float(out[0]) if out else None
+    except Exception:
+        return None
 
 
 def gpu_dtype() -> str:
     """bf16 on Ampere+ (L4, A100); fp16 on T4 (compute capability 7.5)."""
-    try:
-        import torch
-
-        major, _ = torch.cuda.get_device_capability()
-        return "bfloat16" if major >= 8 else "half"
-    except Exception:
+    cc = compute_capability()
+    if cc is None:
         return "auto"
+    return "bfloat16" if cc >= 8.0 else "half"

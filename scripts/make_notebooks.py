@@ -45,6 +45,8 @@ else:
 !pip install -q -e ".[gpu]"
 if _secret("HF_TOKEN"): os.environ["HF_TOKEN"] = _secret("HF_TOKEN")   # needed for gated Llama-3.1
 sys.path.insert(0, "/content/survey-paper/src")
+# run vLLM's engine in this process (Colab's spawned engine process tends to die silently)
+os.environ["VLLM_ENABLE_V1_MULTIPROCESSING"] = "0"
 ''')
 
 CORPUS = code(r'''
@@ -88,6 +90,23 @@ nbs["00_setup_and_smoke_test.ipynb"] = nb([
 """),
     SETUP,
     code("!python -m pytest -q -p no:logging tests"),
+    md("""
+## Check that vLLM starts on this GPU
+If this cell fails, the error printed here is the real cause. The runner will still work: it falls back to
+the (slower) transformers backend automatically, which is fine for the smoke test but too slow for full runs.
+"""),
+    code(r'''
+import importlib.metadata as md_
+for p in ("vllm", "torch", "transformers"):
+    try: print(p, md_.version(p))
+    except Exception: print(p, "not installed")
+from wts.llm import VLLMBackend, gpu_dtype, compute_capability
+print("compute capability:", compute_capability(), "| dtype:", gpu_dtype())
+llm = VLLMBackend("Qwen/Qwen2.5-0.5B-Instruct", dtype=gpu_dtype(), max_model_len=2048, gpu_memory_utilization=0.4)
+g = llm.generate([llm.chat([{"role": "user", "content": "What is the capital of France? One word."}])],
+                 max_tokens=8, logprobs=5)[0][0]
+print(repr(g.text), g.logprobs[:3]); llm.close(); del llm
+'''),
     md("## Real model, toy corpus (checks vLLM, logprobs, stop strings, the agent loop)"),
     code(r'''
 from wts.runner import load_config, run_config

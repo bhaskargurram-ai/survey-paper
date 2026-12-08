@@ -59,9 +59,8 @@ def build_llm(mcfg: dict):
     from .llm import gpu_dtype, load_backend
 
     kw = dict(mcfg.get("engine_kwargs", {}))
-    if mcfg.get("backend", "vllm") == "vllm":
-        kw.setdefault("dtype", gpu_dtype())
-    return load_backend(mcfg.get("backend", "vllm"), mcfg["hf"], **kw)
+    kw.setdefault("dtype", gpu_dtype())
+    return load_backend(mcfg.get("backend", "vllm"), mcfg["hf"], fallback=mcfg.get("fallback", True), **kw)
 
 
 def load_data(dcfg: dict) -> dict[str, list[Example]]:
@@ -159,6 +158,8 @@ def run_config(cfg: dict, only_model=None, only_method=None, only_dataset=None, 
 
 
 def _free(llm):
+    if hasattr(llm, "close"):
+        llm.close()
     try:
         import torch
         from vllm.distributed.parallel_state import destroy_model_parallel
