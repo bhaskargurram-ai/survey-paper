@@ -70,6 +70,18 @@ os.makedirs("/content/wiki18", exist_ok=True); os.makedirs("/content/e5flat", ex
 if not os.path.exists(CORPUS):
     gz = hf_hub_download("PeterJinGo/wiki-18-corpus", "wiki-18.jsonl.gz", repo_type="dataset", local_dir="/content/wiki18")
     !gzip -dc {gz} > {CORPUS} && rm -f {gz}
+# The ".jsonl.gz" is really a gzipped *tar* archive: if what we unpacked starts with a tar
+# header ("ustar" at byte 257), extract the real JSONL from it and drop offsets built on it.
+with open(CORPUS, "rb") as f:
+    head = f.read(512)
+if head[257:262] == b"ustar":
+    print("corpus is a tar stream: extracting the JSONL inside it (~3 min)")
+    !mkdir -p /content/wiki18/_x && tar -xf {CORPUS} -C /content/wiki18/_x
+    inner = max((os.path.join(r, f) for r, _, fs in os.walk("/content/wiki18/_x") for f in fs), key=os.path.getsize)
+    os.replace(inner, CORPUS)
+    !rm -rf /content/wiki18/_x
+    for stale in (CORPUS + ".offsets.npy", f"{DRIVE}/index_sr1/wiki-18.jsonl.offsets.npy"):
+        if os.path.exists(stale): os.remove(stale)
 free_gb = shutil.disk_usage("/content").free / 1e9
 if EXACT and not os.path.exists(FLAT):
     if free_gb < 105:

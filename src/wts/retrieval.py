@@ -138,7 +138,7 @@ class DocStore:
     def get(self, i: int) -> Doc:
         with self._lock:
             self._fh.seek(int(self.offsets[i]))
-            r = json.loads(self._fh.readline())
+            r = json.loads(self._fh.readline().decode("utf-8", errors="replace"))
         title, text = parse_contents(r["contents"]) if "contents" in r else (r.get("title", ""), r["text"])
         return {"id": str(r.get("id", i)), "title": title, "text": text}
 
