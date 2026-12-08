@@ -55,6 +55,29 @@ if _secret("HF_TOKEN"): os.environ["HF_TOKEN"] = _secret("HF_TOKEN")   # needed 
 sys.path.insert(0, "/content/survey-paper/src")
 # run vLLM's engine in this process (Colab's spawned engine process tends to die silently)
 os.environ["VLLM_ENABLE_V1_MULTIPROCESSING"] = "0"
+# save everything this notebook prints (cell output, shell commands, vLLM logs) to Drive
+import datetime
+LOG_DIR = f"{DRIVE}/logs"; os.makedirs(LOG_DIR, exist_ok=True)
+class _Tee:
+    def __init__(self, s, f): self._s, self._f = s, f
+    def write(self, x):
+        try: self._f.write(x)
+        except Exception: pass
+        return self._s.write(x)
+    def flush(self):
+        try: self._f.flush()
+        except Exception: pass
+        return self._s.flush()
+    def __getattr__(self, a): return getattr(self._s, a)
+def _install_tee(*_):
+    if not isinstance(sys.stdout, _Tee): sys.stdout = _Tee(sys.stdout, _LOGF)
+    if not isinstance(sys.stderr, _Tee): sys.stderr = _Tee(sys.stderr, _LOGF)
+if "_LOGF" not in globals():
+    LOG = f"{LOG_DIR}/__NB___{datetime.datetime.now():%Y%m%d_%H%M%S}.log"
+    _LOGF = open(LOG, "a", buffering=1)
+    get_ipython().events.register("pre_run_cell", _install_tee)
+_install_tee()
+print("this session's full log is saved to", LOG, "| results go to", f"{DRIVE}/runs")
 ''')
 
 CORPUS = code(r'''
@@ -606,7 +629,11 @@ print(os.listdir(T), len(os.listdir(F)), "figures")
 ], gpu="T4")
 
 os.makedirs(OUT, exist_ok=True)
+import copy
 for name, n in nbs.items():
+    n = copy.deepcopy(n)   # SETUP is shared between notebooks
+    for c in n["cells"]:   # per-notebook log file name
+        c["source"] = [l.replace("__NB__", name[:-6]) for l in c["source"]]  # noqa
     with open(os.path.join(OUT, name), "w") as f:
         json.dump(n, f, indent=1)
 print(f"wrote {len(nbs)} notebooks to {os.path.abspath(OUT)}")
