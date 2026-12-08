@@ -63,12 +63,32 @@ import glob, shutil
 from huggingface_hub import hf_hub_download
 CORPUS = "/content/wiki18/wiki18_100w.jsonl"
 os.makedirs("/content/wiki18", exist_ok=True)
-if not os.path.exists(CORPUS):
+def _find_corpus():
+    """The zip may unpack straight to wiki18_100w.jsonl or into a sub-folder / other name."""
+    if os.path.exists(CORPUS):
+        return CORPUS
+    cands = [p for p in glob.glob("/content/wiki18/**/*", recursive=True)
+             if os.path.isfile(p) and not p.endswith((".zip", ".npy", ".lock", ".metadata"))
+             and "/.cache/" not in p]
+    return max(cands, key=os.path.getsize) if cands else None
+if _find_corpus() is None:
     z = hf_hub_download("RUC-NLPIR/FlashRAG_datasets", "retrieval-corpus/wiki18_100w.zip",
                         repo_type="dataset", local_dir="/content/wiki18")
-    !unzip -q -o {z} -d /content/wiki18 && rm -f {z}
-    found = [p for p in glob.glob("/content/wiki18/**/*.jsonl", recursive=True) if p != CORPUS]
-    shutil.move(found[0], CORPUS)
+    !unzip -q -o {z} -d /content/wiki18
+src = _find_corpus()
+assert src, "corpus not found after unzip: run !ls -R /content/wiki18 and paste the output"
+if src != CORPUS:
+    if src.endswith(".tsv"):   # DPR format: id, text, title  ->  {"id","contents": "title\ntext"}
+        import csv, json
+        with open(src, newline="", encoding="utf-8") as fi, open(CORPUS, "w", encoding="utf-8") as fo:
+            r = csv.reader(fi, delimiter="\t"); next(r)
+            for row in r:
+                fo.write(json.dumps({"id": row[0], "contents": f'"{row[2]}"\n{row[1]}'}) + "\n")
+    else:
+        shutil.move(src, CORPUS)
+!rm -f /content/wiki18/retrieval-corpus/wiki18_100w.zip
+print("corpus:", CORPUS, f"{os.path.getsize(CORPUS)/1e9:.1f} GB")
+print(open(CORPUS, encoding="utf-8").readline()[:300])
 # byte offsets for random access: build once (~5 min), keep a copy on Drive
 OFF_DRIVE = f"{DRIVE}/index/wiki18_100w.jsonl.offsets.npy"
 if os.path.exists(OFF_DRIVE) and not os.path.exists(CORPUS + ".offsets.npy"):
