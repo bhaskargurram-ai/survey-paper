@@ -98,8 +98,25 @@ OFF_DRIVE = f"{DRIVE}/index_sr1/wiki-18.jsonl.offsets.npy"
 os.makedirs(f"{DRIVE}/index_sr1", exist_ok=True)
 if os.path.exists(OFF_DRIVE) and not os.path.exists(CORPUS + ".offsets.npy"):
     shutil.copy(OFF_DRIVE, CORPUS + ".offsets.npy")
+import json, numpy as np
+def _offsets_ok(path, off_path):
+    """Offsets must match *this* file: every sampled line starts with a JSON object."""
+    if not os.path.exists(off_path): return False
+    off = np.load(off_path, mmap_mode="r"); size = os.path.getsize(path)
+    if len(off) == 0 or off[0] != 0 or off[-1] >= size: return False
+    with open(path, "rb") as f:
+        for i in [0, 1, len(off) // 2, len(off) - 1]:
+            f.seek(int(off[i])); line = f.readline()
+            try: json.loads(line)
+            except Exception: return False
+    return True
+if not _offsets_ok(CORPUS, CORPUS + ".offsets.npy"):
+    print("offsets missing or stale for this corpus file: rebuilding (~5 min)")
+    for stale in (CORPUS + ".offsets.npy", OFF_DRIVE):
+        if os.path.exists(stale): os.remove(stale)
 from wts.retrieval import DocStore
 store = DocStore(CORPUS)
+assert _offsets_ok(CORPUS, CORPUS + ".offsets.npy"), "corpus file itself is not clean JSONL: check its first bytes"
 if not os.path.exists(OFF_DRIVE): shutil.copy(CORPUS + ".offsets.npy", OFF_DRIVE)
 INDEX = f"{DRIVE}/index_sr1/e5_ivfpq.index"
 print(f"{len(store):,} passages | exact vectors: {FLAT} | disk free {shutil.disk_usage('/content').free/1e9:.0f} GB")
