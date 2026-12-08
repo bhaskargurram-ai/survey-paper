@@ -129,14 +129,25 @@ def run_config(cfg: dict, only_model=None, only_method=None, only_dataset=None, 
     data = load_data(cfg["data"])
     rcfg = cfg.get("retriever")
     retr = None
+    skipped = []
     for mcfg in cfg["models"]:
         if only_model and mcfg["tag"] != only_model:
             continue
         methods = [m for m in mcfg.get("methods", []) if not only_method or m == only_method]
         if not methods and not labels:
             continue
+        if labels and not cfg.get("_llm_override") and _labels_done(cfg, mcfg, data, only_dataset):
+            log(f"== model {mcfg['tag']}: labels already complete, skipping")
+            continue
         log(f"== model {mcfg['tag']} ({mcfg['hf']})")
-        llm = cfg.get("_llm_override") or build_llm(mcfg)
+        try:
+            llm = cfg.get("_llm_override") or build_llm(mcfg)
+        except Exception as e:  # e.g. gated repo without access: skip this model, keep the run going
+            log(f"!! could not load {mcfg['tag']} ({mcfg['hf']}): {type(e).__name__}: {str(e)[:300]}")
+            log("   skipping it; fix access and re-run this cell, finished work is not redone")
+            skipped.append(mcfg["tag"])
+            _cleanup_gpu()
+            continue
         if retr is None and not labels and any(m != "closed_book" for m in methods) and rcfg:
             retr = cfg.get("_retriever_override") or build_retriever(rcfg)
         for ds, exs in data.items():
@@ -163,6 +174,32 @@ def run_config(cfg: dict, only_model=None, only_method=None, only_dataset=None, 
                            method_kwargs=cfg.get("method_kwargs", {}).get(method), log=log)
         if not cfg.get("_llm_override"):
             _free(llm)
+    if skipped:
+        log(f"!! skipped models (could not load): {', '.join(skipped)}")
+    return skipped
+
+
+def _labels_done(cfg, mcfg, data, only_dataset=None) -> bool:
+    for ds, exs in data.items():
+        if only_dataset and ds != only_dataset:
+            continue
+        p = os.path.join(cfg["out_dir"], "labels", mcfg["tag"], f"{ds}.jsonl")
+        done = {r["id"] for r in read_jsonl(p)} if os.path.exists(p) else set()
+        if any(e.id not in done for e in exs):
+            return False
+    return True
+
+
+def _cleanup_gpu():
+    import gc
+
+    gc.collect()
+    try:
+        import torch
+
+        torch.cuda.empty_cache()
+    except Exception:
+        pass
 
 
 def _free(llm):

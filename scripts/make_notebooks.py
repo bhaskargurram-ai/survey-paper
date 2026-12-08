@@ -312,7 +312,13 @@ PROBE_MODELS = ["qwen2.5-7b-it", "llama3.1-8b-it"]       # add RL checkpoints if
 data = load_data(cfg["data"])
 for mc in cfg["models"]:
     if mc["tag"] not in PROBE_MODELS: continue
-    hf = HFBackend(mc["hf"], dtype="bfloat16")
+    if all(os.path.exists(f"{cfg['out_dir']}/probe/{mc['tag']}/{ds}.jsonl") for ds in data): continue
+    if not all(os.path.exists(f"{cfg['out_dir']}/labels/{mc['tag']}/{ds}.jsonl") for ds in data):
+        print("!! no labels yet for", mc["tag"], "- skipping its probe"); continue
+    try:
+        hf = HFBackend(mc["hf"], dtype="bfloat16")
+    except Exception as e:
+        print("!! could not load", mc["tag"], "-", type(e).__name__, str(e)[:200]); continue
     for ds, exs in data.items():
         out = f"{cfg['out_dir']}/probe/{mc['tag']}/{ds}.jsonl"
         if os.path.exists(out): continue
