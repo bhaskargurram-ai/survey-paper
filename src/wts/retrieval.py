@@ -194,7 +194,7 @@ class E5FaissRetriever(Retriever):
     """
 
     def __init__(self, index_path: str, docstore: DocStore, encoder: E5Encoder | None = None,
-                 nprobe: int = 64, name: str = "e5", flat_index: str | None = None, refine: int = 10):
+                 nprobe: int = 256, name: str = "e5", flat_index: str | None = None, refine: int = 50):
         import faiss
 
         self.name = name

@@ -15,7 +15,8 @@ retriever:
   index: /content/drive/MyDrive/wts/index_sr1/e5_ivfpq.index
   corpus: /content/wiki18/wiki-18.jsonl      # local disk copy (see notebook 01)
   flat_index: /content/e5flat/e5_Flat.index   # exact re-ranking; ignored if absent
-  nprobe: 64
+  nprobe: 256   # notebook 01 check: nprobe 64 / refine 10 gave only 0.77 top-3 overlap with exact
+  refine: 50
   cache: /content/drive/MyDrive/wts/cache/e5.sqlite
 # k: null        -> each method uses its own default top-k (agents: as trained)
 # max_calls: null -> no budget (E4 sets this)

@@ -208,7 +208,7 @@ from wts.data import load_qa
 from wts.retrieval import E5FaissRetriever, E5Encoder
 from wts.utils import normalize_answer
 enc = E5Encoder()
-e5 = E5FaissRetriever(INDEX, store, enc, nprobe=64, flat_index=FLAT, refine=10)
+e5 = E5FaissRetriever(INDEX, store, enc, flat_index=FLAT)   # defaults: nprobe=256, refine=50
 qs = load_qa("nq", n=200, seed=1)
 # agreement of top-3 with exact brute force on 50 queries (exact search over 21M rows takes a few minutes)
 qv = enc.queries([q.question for q in qs[:50]])
@@ -221,8 +221,13 @@ for lo in range(0, len(e5.xb), 1_000_000):          # one sequential pass over t
     o = np.argsort(-cand_s, 1)[:, :3]
     best_s, best_i = np.take_along_axis(cand_s, o, 1), np.take_along_axis(cand_i, o, 1)
 exact = best_i
-approx = e5.search_ids([q.question for q in qs[:50]], 3)
-print("top-3 overlap with exact search:", np.mean([len(set(a) & set(b)) / 3 for a, b in zip(exact, approx)]))
+ivf = faiss.extract_index_ivf(e5.index)
+for nprobe, refine in [(64, 10), (256, 50), (1024, 100)]:     # target: >= 0.95 at the default (256, 50)
+    ivf.nprobe, e5.refine = nprobe, refine
+    approx = e5.search_ids([q.question for q in qs[:50]], 3)
+    print(f"nprobe {nprobe:5d} refine {refine:3d}: top-3 overlap with exact search",
+          round(float(np.mean([len(set(a) & set(b)) / 3 for a, b in zip(exact, approx)])), 3))
+ivf.nprobe, e5.refine = 256, 50
 def recall(ret, k):
     res = ret.search([q.question for q in qs], k)
     hit = [any(normalize_answer(a) in normalize_answer(d["title"] + " " + d["text"]) for d in docs for a in q.answers)
@@ -236,6 +241,7 @@ for k in (1, 3, 5, 20):
 !apt-get -qq install -y openjdk-21-jdk-headless > /dev/null
 os.environ["JAVA_HOME"] = "/usr/lib/jvm/java-21-openjdk-amd64"
 !pip install -q pyserini
+!pip install -q -U "huggingface_hub>=2.0"   # pyserini downgrades it to 1.x, which breaks vLLM
 from wts.retrieval import PyseriniBM25
 bm25 = PyseriniBM25("wikipedia-dpr-100w")
 print(bm25.search(["who wrote the declaration of independence"], 3)[0][:1])
@@ -435,6 +441,7 @@ The question: do RL agents (trained with e5) keep their call patterns and accura
 !apt-get -qq install -y openjdk-21-jdk-headless > /dev/null
 os.environ["JAVA_HOME"] = "/usr/lib/jvm/java-21-openjdk-amd64"
 !pip install -q pyserini
+!pip install -q -U "huggingface_hub>=2.0"   # pyserini downgrades it to 1.x, which breaks vLLM
 from wts.runner import load_config, run_config
 for variant in ["e5", "e5_noisy", "bm25", "hybrid"]:
     cfg = load_config("configs/e3_retrievers.yaml", retriever_variant=variant)

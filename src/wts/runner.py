@@ -47,8 +47,8 @@ def build_retriever(cfg: dict | None):
         base = R.PyseriniBM25(cfg.get("prebuilt", "wikipedia-dpr-100w"), threads=cfg.get("threads", 8))
     elif kind == "e5":
         enc = R.E5Encoder(cfg.get("encoder", "intfloat/e5-base-v2"), device=cfg.get("device"))
-        base = R.E5FaissRetriever(cfg["index"], R.DocStore(cfg["corpus"]), enc, nprobe=cfg.get("nprobe", 64),
-                                  flat_index=_existing(cfg.get("flat_index")), refine=cfg.get("refine", 10))
+        base = R.E5FaissRetriever(cfg["index"], R.DocStore(cfg["corpus"]), enc, nprobe=cfg.get("nprobe", 256),
+                                  flat_index=_existing(cfg.get("flat_index")), refine=cfg.get("refine", 50))
     elif kind == "hybrid":
         enc = R.E5Encoder(cfg.get("encoder", "intfloat/e5-base-v2"), device=cfg.get("device"))
         base = R.HybridRerank(R.PyseriniBM25(cfg.get("prebuilt", "wikipedia-dpr-100w")), enc, cfg.get("n_candidates", 50))
