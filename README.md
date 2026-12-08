@@ -41,7 +41,8 @@ least 6 are correct and *unknown* if at most 2 are. That turns search behaviour 
 
 Prompts, stop strings and doc formats for every agent were copied from the official repos
 (file paths are listed at the top of `src/wts/methods/agents.py`). Deliberate deviations, the same for
-every method: greedy decoding, one shared retriever (e5-base-v2 over Wikipedia-2018, IVF-PQ compressed),
+every method: greedy decoding, one shared retriever (Search-R1's own e5-base-v2 vectors over Wikipedia-2018, served
+by an IVF-PQ index whose candidates are re-scored with the exact vectors),
 and ASearcher's URL-access tool returning no results. The ZeroSearch prompt is unverified; notebook 04
 checks it before the full run.
 
@@ -50,7 +51,7 @@ checks it before the full run.
 | notebook | experiment | GPU | rough cost |
 |---|---|---|---|
 | 00 | setup + smoke test (mock model, then a 0.5B model) | T4 | 10 min |
-| 01 | e5 IVF-PQ index (resumable) + BM25 + recall check | A100 (or L4) | 1.5-3 h once |
+| 01 | e5 index built from Search-R1's released e5 vectors (no encoding) + exact re-ranking + BM25 | A100 / L4 (needs ~100 GB disk) | ~1 h once |
 | 02 | necessity labels for every reader, probe scores | A100 / L4 | 5-10 min per model |
 | 03 | E1: prompted and training-free methods, Self-RAG | A100 / L4 | 1-2 h per reader |
 | 04 | E1: seven RL search agents | A100 / L4 | 0.5-1.5 h per agent |

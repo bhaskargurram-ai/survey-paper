@@ -160,9 +160,36 @@ class E5Encoder:
                                  convert_to_numpy=True, show_progress_bar=False).astype("float32")
 
 
+_MMAP_KEEP: list = []
+
+
+def flat_vectors(flat_index_path: str) -> np.ndarray:
+    """Memory-map the raw vectors of a faiss ``IndexFlat`` file (no RAM copy).
+
+    Used with Search-R1's released ``e5_Flat.index`` (21M x 768 float32, ~65 GB): the
+    file is opened with ``IO_FLAG_MMAP`` and its vector buffer exposed as a numpy view.
+    """
+    import faiss
+
+    idx = faiss.read_index(flat_index_path, faiss.IO_FLAG_MMAP | faiss.IO_FLAG_READ_ONLY)
+    flat = faiss.downcast_index(idx)
+    n, d = flat.ntotal, flat.d
+    ptr = flat.get_xb() if hasattr(flat, "get_xb") else flat.codes.data()
+    arr = faiss.rev_swig_ptr(ptr, n * d).reshape(n, d)
+    _MMAP_KEEP.append((idx, flat))  # keep the mmap'd index alive while the view is used
+    return arr
+
+
 class E5FaissRetriever(Retriever):
+    """Dense e5 retrieval over a compressed IVF-PQ index.
+
+    With ``flat_index`` (Search-R1's exact ``e5_Flat.index`` on local disk), the top
+    ``k * refine`` PQ candidates are re-scored with the exact float32 vectors, which
+    reproduces exact flat search to within IVF recall (checked in notebook 01).
+    """
+
     def __init__(self, index_path: str, docstore: DocStore, encoder: E5Encoder | None = None,
-                 nprobe: int = 64, name: str = "e5"):
+                 nprobe: int = 64, name: str = "e5", flat_index: str | None = None, refine: int = 10):
         import faiss
 
         self.name = name
@@ -173,13 +200,78 @@ class E5FaissRetriever(Retriever):
             pass
         self.docstore = docstore
         self.encoder = encoder or E5Encoder()
+        self.refine = refine
+        self.xb = None
+        if flat_index:
+            self.xb = flat_vectors(flat_index)
+
+    def search_ids(self, queries, k) -> np.ndarray:
+        q = self.encoder.queries(list(queries))
+        if self.xb is None:
+            _, I = self.index.search(q, k)
+            return I
+        _, C = self.index.search(q, k * self.refine)
+        out = np.full((len(q), k), -1, dtype=np.int64)
+        for r, (qv, cand) in enumerate(zip(q, C)):
+            cand = cand[cand >= 0]
+            if len(cand) == 0:
+                continue
+            order = np.sort(cand)                      # sorted reads are kinder to the disk
+            sc = self.xb[order] @ qv
+            top = order[np.argsort(-sc)[:k]]
+            out[r, : len(top)] = top
+        return out
 
     def search(self, queries, k, examples=None):
         if not queries:
             return []
-        q = self.encoder.queries(list(queries))
-        _, I = self.index.search(q, k)
+        I = self.search_ids(queries, k)
         return [[self.docstore.get(int(i)) for i in row if i >= 0] for row in I]
+
+
+def build_ivfpq_from_flat(flat_index_path: str, out_dir: str, factory: str = "IVF16384,PQ64x8",
+                          train_size: int = 500_000, chunk: int = 500_000, max_docs: int | None = None) -> str:
+    """Build the compressed index from *precomputed* e5 vectors (Search-R1's e5_Flat.index).
+
+    No encoding is needed, so this takes ~30-60 min of CPU time for 21M vectors instead of
+    3-4 h of GPU encoding, and the vectors are exactly the ones the RL agents were trained
+    with. Resumable via ``progress.json`` in ``out_dir``.
+    """
+    import faiss
+    from tqdm.auto import tqdm
+
+    faiss.omp_set_num_threads(os.cpu_count() or 4)
+    os.makedirs(out_dir, exist_ok=True)
+    idx_path = os.path.join(out_dir, "e5_ivfpq.index")
+    prog_path = os.path.join(out_dir, "progress.json")
+    xb = flat_vectors(flat_index_path)
+    n = min(len(xb), max_docs or len(xb))
+    if os.path.exists(prog_path) and os.path.exists(idx_path):
+        done = json.load(open(prog_path))["done"]
+        index = faiss.read_index(idx_path)
+        print(f"resuming at {done:,}/{n:,}")
+    else:
+        done = 0
+        rng = np.random.default_rng(0)
+        sample = np.sort(rng.choice(n, size=min(train_size, n), replace=False))
+        xt = np.ascontiguousarray(xb[sample], dtype="float32")
+        if n < 1_000_000:
+            index = faiss.IndexFlatIP(xb.shape[1])
+        else:
+            index = faiss.index_factory(xb.shape[1], factory, faiss.METRIC_INNER_PRODUCT)
+            print("training", factory, "on", len(xt), "vectors ...")
+            index.train(xt)
+    pbar = tqdm(total=n, initial=done, desc="add")
+    while done < n:
+        hi = min(done + chunk, n)
+        index.add(np.ascontiguousarray(xb[done:hi], dtype="float32"))
+        pbar.update(hi - done)
+        done = hi
+        if done % (4 * chunk) == 0 or done == n:
+            faiss.write_index(index, idx_path + ".tmp")
+            os.replace(idx_path + ".tmp", idx_path)
+            json.dump({"done": done, "factory": factory, "source": flat_index_path}, open(prog_path, "w"))
+    return idx_path
 
 
 def build_e5_ivfpq(

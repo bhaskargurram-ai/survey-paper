@@ -58,46 +58,40 @@ os.environ["VLLM_ENABLE_V1_MULTIPROCESSING"] = "0"
 ''')
 
 CORPUS = code(r'''
-# @title Wikipedia-2018 corpus on local disk (~5 GB download, ~14 GB unzipped; 5-10 min)
-import glob, shutil
+# @title Retrieval files on local disk: wiki-18 corpus + (optional) exact e5 vectors
+# Same corpus and e5 embeddings that Search-R1 / StepSearch / HiPRAG were trained with
+# (HF: PeterJinGo/wiki-18-corpus, PeterJinGo/wiki-18-e5-index). Row i of the index = line i.
+import gzip, shutil, subprocess
 from huggingface_hub import hf_hub_download
-CORPUS = "/content/wiki18/wiki18_100w.jsonl"
-os.makedirs("/content/wiki18", exist_ok=True)
-def _find_corpus():
-    """The zip may unpack straight to wiki18_100w.jsonl or into a sub-folder / other name."""
-    if os.path.exists(CORPUS):
-        return CORPUS
-    cands = [p for p in glob.glob("/content/wiki18/**/*", recursive=True)
-             if os.path.isfile(p) and not p.endswith((".zip", ".npy", ".lock", ".metadata"))
-             and "/.cache/" not in p]
-    return max(cands, key=os.path.getsize) if cands else None
-if _find_corpus() is None:
-    z = hf_hub_download("RUC-NLPIR/FlashRAG_datasets", "retrieval-corpus/wiki18_100w.zip",
-                        repo_type="dataset", local_dir="/content/wiki18")
-    !unzip -q -o {z} -d /content/wiki18
-src = _find_corpus()
-assert src, "corpus not found after unzip: run !ls -R /content/wiki18 and paste the output"
-if src != CORPUS:
-    if src.endswith(".tsv"):   # DPR format: id, text, title  ->  {"id","contents": "title\ntext"}
-        import csv, json
-        with open(src, newline="", encoding="utf-8") as fi, open(CORPUS, "w", encoding="utf-8") as fo:
-            r = csv.reader(fi, delimiter="\t"); next(r)
-            for row in r:
-                fo.write(json.dumps({"id": row[0], "contents": f'"{row[2]}"\n{row[1]}'}) + "\n")
+CORPUS = "/content/wiki18/wiki-18.jsonl"
+FLAT = "/content/e5flat/e5_Flat.index"
+EXACT = True        # also fetch the exact 65 GB float32 vectors (re-ranks PQ candidates exactly)
+os.makedirs("/content/wiki18", exist_ok=True); os.makedirs("/content/e5flat", exist_ok=True)
+if not os.path.exists(CORPUS):
+    gz = hf_hub_download("PeterJinGo/wiki-18-corpus", "wiki-18.jsonl.gz", repo_type="dataset", local_dir="/content/wiki18")
+    !gzip -dc {gz} > {CORPUS} && rm -f {gz}
+free_gb = shutil.disk_usage("/content").free / 1e9
+if EXACT and not os.path.exists(FLAT):
+    if free_gb < 105:
+        print(f"only {free_gb:.0f} GB free disk: skipping exact vectors (needs ~100 GB). Results use PQ only.")
+        EXACT = False
     else:
-        shutil.move(src, CORPUS)
-!rm -f /content/wiki18/retrieval-corpus/wiki18_100w.zip
-print("corpus:", CORPUS, f"{os.path.getsize(CORPUS)/1e9:.1f} GB")
-print(open(CORPUS, encoding="utf-8").readline()[:300])
-# byte offsets for random access: build once (~5 min), keep a copy on Drive
-OFF_DRIVE = f"{DRIVE}/index/wiki18_100w.jsonl.offsets.npy"
+        for part in ["part_aa", "part_ab"]:
+            hf_hub_download("PeterJinGo/wiki-18-e5-index", part, repo_type="dataset", local_dir="/content/e5flat")
+        # concatenate without needing 2x disk: append ab to aa, then rename
+        !cat /content/e5flat/part_ab >> /content/e5flat/part_aa && rm -f /content/e5flat/part_ab && mv /content/e5flat/part_aa {FLAT}
+FLAT = FLAT if (EXACT and os.path.exists(FLAT)) else None
+# byte offsets for random access into the corpus: build once (~5 min), keep a copy on Drive
+OFF_DRIVE = f"{DRIVE}/index_sr1/wiki-18.jsonl.offsets.npy"
+os.makedirs(f"{DRIVE}/index_sr1", exist_ok=True)
 if os.path.exists(OFF_DRIVE) and not os.path.exists(CORPUS + ".offsets.npy"):
     shutil.copy(OFF_DRIVE, CORPUS + ".offsets.npy")
 from wts.retrieval import DocStore
 store = DocStore(CORPUS)
-os.makedirs(f"{DRIVE}/index", exist_ok=True)
 if not os.path.exists(OFF_DRIVE): shutil.copy(CORPUS + ".offsets.npy", OFF_DRIVE)
-print(f"{len(store):,} passages; example:", store.get(0))
+INDEX = f"{DRIVE}/index_sr1/e5_ivfpq.index"
+print(f"{len(store):,} passages | exact vectors: {FLAT} | disk free {shutil.disk_usage('/content').free/1e9:.0f} GB")
+print(store.get(0))
 ''')
 
 RUN = lambda cfg, extra="": code(f'''
@@ -156,46 +150,66 @@ for r in list(read_jsonl(p))[:2]:
 
 nbs["01_build_retrieval_index.ipynb"] = nb([
     md("""
-# 01 · Retrieval index (run once; results live on Drive)
+# 01 · Retrieval index (run once; the index lives on Drive)
 
-* **e5-base-v2 dense index** over the 21M-passage Wikipedia-2018 corpus (what most RL search agents were trained with). The exact flat index needs ~64 GB RAM, so we build a compressed **IVF16384,PQ64** FAISS index (~1.5 GB). Encoding takes roughly 1-1.5 h on an A100 or ~3 h on an L4 and **resumes** after a disconnect.
-* **BM25** (Pyserini prebuilt `wikipedia-dpr-100w`, 11 GB download, Java 21) for E3.
-* A recall check of both retrievers on 200 NQ questions, to report the cost of PQ compression.
+**Fast path (default, ~1 h, mostly downloads and CPU):** Search-R1 released the exact e5-base-v2
+embeddings of all 21M Wikipedia-2018 passages (`PeterJinGo/wiki-18-e5-index`, ~65 GB). We download
+them, then build a compressed **IVF16384,PQ64** index (~1.5 GB) from those vectors, with no GPU encoding.
+At query time the top PQ candidates are re-scored with the exact vectors, so retrieval matches the
+exact flat index the RL agents were trained with.
+
+Needs ~100 GB of free local disk (A100 and L4 runtimes have it). Re-running is safe: every step
+skips what is already done, and the index build resumes from `progress.json`.
+
+The old path (encoding the corpus ourselves, 3-4 h) is still available as `wts.retrieval.build_e5_ivfpq`.
 """),
     SETUP,
     CORPUS,
     code(r'''
-# @title Build the e5 IVF-PQ index (resumable)
+# @title Build IVF-PQ from the precomputed e5 vectors (CPU; ~30-60 min; resumable)
 !pip install -q faiss-cpu
-from wts.retrieval import build_e5_ivfpq
-idx = build_e5_ivfpq(CORPUS, f"{DRIVE}/index", factory="IVF16384,PQ64x8", train_size=500_000,
-                     shard=1_000_000, batch_size=1024)
-print(idx)
+assert FLAT, "exact vectors were not downloaded (not enough disk?)"
+from wts.retrieval import build_ivfpq_from_flat
+build_ivfpq_from_flat(FLAT, f"{DRIVE}/index_sr1", factory="IVF16384,PQ64x8", train_size=500_000, chunk=500_000)
 '''),
-    md("## BM25 (Pyserini) for E3"),
+    md("## Check: PQ+refine vs exact flat search, and answer recall@k on NQ"),
     code(r'''
-# Pyserini >= 2.5 needs Java 21
-!apt-get -qq install -y openjdk-21-jdk-headless > /dev/null
-os.environ["JAVA_HOME"] = "/usr/lib/jvm/java-21-openjdk-amd64"
-!pip install -q pyserini
-from wts.retrieval import PyseriniBM25
-bm25 = PyseriniBM25("wikipedia-dpr-100w")
-bm25.search(["who wrote the declaration of independence"], 3)[0][:1]
-'''),
-    md("## Answer recall@k on NQ (report in the appendix)"),
-    code(r'''
+import numpy as np, faiss
 from wts.data import load_qa
 from wts.retrieval import E5FaissRetriever, E5Encoder
 from wts.utils import normalize_answer
-e5 = E5FaissRetriever(f"{DRIVE}/index/e5_ivfpq.index", store, E5Encoder(), nprobe=64)
+enc = E5Encoder()
+e5 = E5FaissRetriever(INDEX, store, enc, nprobe=64, flat_index=FLAT, refine=10)
 qs = load_qa("nq", n=200, seed=1)
+# agreement of top-3 with exact brute force on 50 queries (exact search over 21M rows takes a few minutes)
+qv = enc.queries([q.question for q in qs[:50]])
+best_s, best_i = np.full((50, 3), -np.inf), np.zeros((50, 3), dtype=np.int64)
+for lo in range(0, len(e5.xb), 1_000_000):          # one sequential pass over the 65 GB file
+    sc = np.asarray(e5.xb[lo:lo + 1_000_000]) @ qv.T   # (chunk, 50)
+    top = np.argpartition(-sc, 3, axis=0)[:3].T        # (50, 3) local ids
+    cand_s = np.concatenate([best_s, np.take_along_axis(sc.T, top, 1)], 1)
+    cand_i = np.concatenate([best_i, top + lo], 1)
+    o = np.argsort(-cand_s, 1)[:, :3]
+    best_s, best_i = np.take_along_axis(cand_s, o, 1), np.take_along_axis(cand_i, o, 1)
+exact = best_i
+approx = e5.search_ids([q.question for q in qs[:50]], 3)
+print("top-3 overlap with exact search:", np.mean([len(set(a) & set(b)) / 3 for a, b in zip(exact, approx)]))
 def recall(ret, k):
     res = ret.search([q.question for q in qs], k)
     hit = [any(normalize_answer(a) in normalize_answer(d["title"] + " " + d["text"]) for d in docs for a in q.answers)
            for q, docs in zip(qs, res)]
     return sum(hit) / len(hit)
 for k in (1, 3, 5, 20):
-    print(f"recall@{k}: e5-ivfpq {recall(e5, k):.3f} | bm25 {recall(bm25, k):.3f}")
+    print(f"answer recall@{k}: {recall(e5, k):.3f}")
+'''),
+    md("## BM25 (Pyserini) for E3 (optional now; needed by notebook 06)"),
+    code(r'''
+!apt-get -qq install -y openjdk-21-jdk-headless > /dev/null
+os.environ["JAVA_HOME"] = "/usr/lib/jvm/java-21-openjdk-amd64"
+!pip install -q pyserini
+from wts.retrieval import PyseriniBM25
+bm25 = PyseriniBM25("wikipedia-dpr-100w")
+print(bm25.search(["who wrote the declaration of independence"], 3)[0][:1])
 '''),
 ])
 
@@ -508,7 +522,7 @@ This is a small, clearly labelled experiment (~3-6 h per run on an A100 40GB), n
 from wts.data import load_qa
 from wts.retrieval import E5FaissRetriever, E5Encoder, DocStore, Cached
 from wts.rl.grpo_mini import GRPOConfig, train
-retr = Cached(E5FaissRetriever(f"{DRIVE}/index/e5_ivfpq.index", DocStore(CORPUS), E5Encoder()), f"{DRIVE}/cache/e5.sqlite")
+retr = Cached(E5FaissRetriever(INDEX, store, E5Encoder(), flat_index=FLAT), f"{DRIVE}/cache/e5.sqlite")
 train_q = load_qa("nq", split="train", n=2000, seed=7) + load_qa("hotpotqa", split="train", n=2000, seed=7)
 REWARD = "eff"     # run once with "em", once with "eff"
 hist = train(GRPOConfig(reward=REWARD, steps=300, save_dir=f"{DRIVE}/grpo/{REWARD}"), train_q, retr)

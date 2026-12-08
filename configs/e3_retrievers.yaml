@@ -8,8 +8,8 @@ data: {datasets: [nq, popqa, hotpotqa, musique], n: 500, seed: 0}
 retriever_variants:
   bm25:      {kind: bm25, name: bm25, prebuilt: wikipedia-dpr-100w, cache: /content/drive/MyDrive/wts/cache/bm25.sqlite}
   hybrid:    {kind: hybrid, name: bm25_e5rerank, n_candidates: 50, cache: /content/drive/MyDrive/wts/cache/hybrid.sqlite}
-  e5:        {kind: e5, name: e5, index: /content/drive/MyDrive/wts/index/e5_ivfpq.index, corpus: /content/wiki18/wiki18_100w.jsonl, cache: /content/drive/MyDrive/wts/cache/e5.sqlite}
-  e5_noisy:  {kind: e5, name: e5, index: /content/drive/MyDrive/wts/index/e5_ivfpq.index, corpus: /content/wiki18/wiki18_100w.jsonl, cache: /content/drive/MyDrive/wts/cache/e5.sqlite, degraded: 0.5}
+  e5:        {kind: e5, name: e5, index: /content/drive/MyDrive/wts/index_sr1/e5_ivfpq.index, corpus: /content/wiki18/wiki-18.jsonl, flat_index: /content/e5flat/e5_Flat.index, cache: /content/drive/MyDrive/wts/cache/e5.sqlite}
+  e5_noisy:  {kind: e5, name: e5, index: /content/drive/MyDrive/wts/index_sr1/e5_ivfpq.index, corpus: /content/wiki18/wiki-18.jsonl, flat_index: /content/e5flat/e5_Flat.index, cache: /content/drive/MyDrive/wts/cache/e5.sqlite, degraded: 0.5}
 models:
   - tag: qwen2.5-7b-it
     hf: Qwen/Qwen2.5-7B-Instruct

@@ -12,8 +12,9 @@ labels: {n: 8, temperature: 1.0}
 retriever:
   kind: e5
   name: e5
-  index: /content/drive/MyDrive/wts/index/e5_ivfpq.index
-  corpus: /content/wiki18/wiki18_100w.jsonl      # local disk copy (see notebook 01)
+  index: /content/drive/MyDrive/wts/index_sr1/e5_ivfpq.index
+  corpus: /content/wiki18/wiki-18.jsonl      # local disk copy (see notebook 01)
+  flat_index: /content/e5flat/e5_Flat.index   # exact re-ranking; ignored if absent
   nprobe: 64
   cache: /content/drive/MyDrive/wts/cache/e5.sqlite
 # k: null        -> each method uses its own default top-k (agents: as trained)
