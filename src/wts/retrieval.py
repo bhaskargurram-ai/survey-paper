@@ -160,24 +160,29 @@ class E5Encoder:
                                  convert_to_numpy=True, show_progress_bar=False).astype("float32")
 
 
-_MMAP_KEEP: list = []
-
-
 def flat_vectors(flat_index_path: str) -> np.ndarray:
-    """Memory-map the raw vectors of a faiss ``IndexFlat`` file (no RAM copy).
+    """Memory-map the raw float32 vectors of a faiss ``IndexFlat`` file without loading it.
 
-    Used with Search-R1's released ``e5_Flat.index`` (21M x 768 float32, ~65 GB): the
-    file is opened with ``IO_FLAG_MMAP`` and its vector buffer exposed as a numpy view.
+    ``faiss.read_index`` reads a flat index fully into RAM even with ``IO_FLAG_MMAP``; for
+    Search-R1's 65 GB ``e5_Flat.index`` that exhausts Colab's RAM and crashes the runtime.
+    So we parse the tiny header ourselves and ``np.memmap`` the vector block. The file
+    layout is: fourcc, d (int32), ntotal (int64), 2 x int64, is_trained (uint8), metric
+    (int32), [metric_arg], vector length (uint64), then ntotal*d float32 values.
     """
-    import faiss
+    import struct
 
-    idx = faiss.read_index(flat_index_path, faiss.IO_FLAG_MMAP | faiss.IO_FLAG_READ_ONLY)
-    flat = faiss.downcast_index(idx)
-    n, d = flat.ntotal, flat.d
-    ptr = flat.get_xb() if hasattr(flat, "get_xb") else flat.codes.data()
-    arr = faiss.rev_swig_ptr(ptr, n * d).reshape(n, d)
-    _MMAP_KEEP.append((idx, flat))  # keep the mmap'd index alive while the view is used
-    return arr
+    size = os.path.getsize(flat_index_path)
+    with open(flat_index_path, "rb") as f:
+        head = f.read(64)
+    fourcc = head[:4]
+    if fourcc not in (b"IxFI", b"IxF2", b"IxFl"):
+        raise ValueError(f"{flat_index_path}: not a faiss flat index (fourcc {fourcc!r})")
+    d = struct.unpack_from("<i", head, 4)[0]
+    n = struct.unpack_from("<q", head, 8)[0]
+    offset = size - n * d * 4
+    if not 0 < offset <= 64:
+        raise ValueError(f"unexpected layout: size {size}, n {n}, d {d} -> header {offset} bytes")
+    return np.memmap(flat_index_path, dtype="<f4", mode="r", offset=offset, shape=(n, d))
 
 
 class E5FaissRetriever(Retriever):
