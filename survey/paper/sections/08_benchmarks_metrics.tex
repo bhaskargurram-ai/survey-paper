@@ -1,0 +1,20 @@
+\section{Benchmarks, Metrics and Reporting}
+\label{sec:benchmarks}
+
+\paragraph{Datasets used in the corpus.} \todo{Table from the extraction: dataset, type (single-hop / multi-hop / long-tail / time-sensitive / unanswerable / tool), number of papers using it, whether necessity labels exist (e.g.\ RetrievalQA-style datasets).}
+
+\paragraph{Metrics in use.} \todo{Frequency of: accuracy/EM/F1; retrieval rate; number of calls; tokens; latency; necessity accuracy/F1; AUROC; abstention/coverage. Fraction of papers that report any cost metric.}
+
+\paragraph{Gaps.} \todo{Model-relative labels rarely computed; never/always-retrieve baselines often missing; retriever and corpus vary across compared methods; single operating point instead of frontier; seeds rarely reported.}
+
+\paragraph{Reporting checklist.} We recommend that future papers report:
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+  \item Never-retrieve and always-retrieve baselines under the same model, retriever, corpus and $k$.
+  \item At least one cost metric (calls) and one resource metric (tokens or latency), averaged per question.
+  \item An accuracy--cost curve, or at least two operating points, rather than a single number.
+  \item OSR, USR and HR (Definition~\ref{def:failures}) computed against model-relative oracle labels.
+  \item The retriever, corpus snapshot, $k$ and prompt; for API models, version and date.
+  \item Multiple seeds or confidence intervals for trained policies.
+  \item At least one evaluation set not used to tune thresholds or train the decision policy.
+  \item For abstention-capable systems, coverage--risk curves.
+\end{enumerate}

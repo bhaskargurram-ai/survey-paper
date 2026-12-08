@@ -1,0 +1,41 @@
+# E1 (leaderboard + Pareto frontiers) and E2 (over/under-search decomposition).
+# Paths assume Google Colab with Drive mounted; change DRIVE if needed.
+exp: e1
+out_dir: /content/drive/MyDrive/wts/runs
+batch: 256
+seed: 0
+data:
+  datasets: [nq, triviaqa, popqa, hotpotqa, 2wiki, musique]
+  n: 500                  # questions per dataset (fixed random subset, seed 0)
+  seed: 0
+labels: {n: 8, temperature: 1.0}
+retriever:
+  kind: e5
+  name: e5
+  index: /content/drive/MyDrive/wts/index/e5_ivfpq.index
+  corpus: /content/wiki18/wiki18_100w.jsonl      # local disk copy (see notebook 01)
+  nprobe: 64
+  cache: /content/drive/MyDrive/wts/cache/e5.sqlite
+# k: null        -> each method uses its own default top-k (agents: as trained)
+# max_calls: null -> no budget (E4 sets this)
+models:
+  # ---- prompted / training-free methods on two readers ----
+  - tag: qwen2.5-7b-it
+    hf: Qwen/Qwen2.5-7B-Instruct
+    methods: [closed_book, single_rag, ircot, flare@0.3, flare@0.5, dragin_lite@1.0, dragin_lite@1.5, prompted_searchr1]
+  - tag: llama3.1-8b-it
+    hf: meta-llama/Llama-3.1-8B-Instruct          # gated: accept the license on HF and set HF_TOKEN
+    methods: [closed_book, single_rag, ircot, flare@0.3, flare@0.5, dragin_lite@1.0, dragin_lite@1.5, prompted_searchr1]
+  # ---- SFT ----
+  - tag: selfrag-7b
+    hf: selfrag/selfrag_llama2_7b
+    methods: [selfrag]
+    engine_kwargs: {max_logprobs: 32}
+  # ---- RL-trained search agents (closed_book on each checkpoint gives its own labels/gates) ----
+  - {tag: searchr1-7b,   hf: PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-7b-em-ppo, methods: [closed_book, searchr1]}
+  - {tag: zerosearch-7b, hf: Alibaba-NLP/ZeroSearch_wiki_V2_Qwen2.5_7B,               methods: [closed_book, zerosearch]}
+  - {tag: stepsearch-7b, hf: Zill1/StepSearch-7B-Base,                                methods: [closed_book, stepsearch]}
+  - {tag: hiprag-7b,     hf: qualidea1217/Qwen2.5-7B-Instruct-GRPO-HiPRAG,            methods: [closed_book, hiprag]}
+  - {tag: r1searcher-7b, hf: XXsongLALA/Qwen-2.5-7B-base-RAG-RL,                      methods: [closed_book, r1searcher]}
+  - {tag: research-7b,   hf: agentrl/ReSearch-Qwen-7B-Instruct,                       methods: [closed_book, research]}
+  - {tag: asearcher-7b,  hf: inclusionAI/ASearcher-Local-7B,                          methods: [closed_book, asearcher]}

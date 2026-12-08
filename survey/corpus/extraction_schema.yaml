@@ -1,0 +1,153 @@
+# Data-extraction schema for "To Search or Not to Search" (survey + unified benchmark).
+#
+# One row per included (or full-text-assessed) paper in corpus/corpus_extracted.csv.
+# Multi-label fields are stored in CSV as semicolon-separated codes, e.g. "A1;A2".
+# Free-text fields must be short (<= 300 chars) and quote the paper where possible.
+# Every field is required unless `required: false`. Use "NR" (not reported) when the
+# paper does not provide the information, never leave a required cell empty.
+
+schema_version: "1.0"
+csv_file: corpus/corpus_extracted.csv
+list_separator: ";"
+not_reported: "NR"
+
+fields:
+
+  # ---------------------------------------------------------------- identity
+  - name: id
+    type: string
+    description: arXiv id (preferred, e.g. 2310.11511) or DOI if no arXiv version exists.
+  - name: title
+    type: string
+  - name: year
+    type: integer
+    description: Year of first public version (arXiv v1 or venue, whichever is earlier).
+  - name: venue
+    type: string
+    description: Peer-reviewed venue + year (e.g. "ACL 2024"), or "arXiv" if preprint only.
+  - name: category
+    type: enum
+    values: [T1, T2, T3, T4, T5, T6, T7]
+    description: >
+      Coarse bucket inherited from the seed corpus.
+      T1 query-level adaptive retrieval gates; T2 step-level / dynamic RAG;
+      T3 RL-trained search agents (incl. efficiency variants); T4 tool-call necessity / tool overuse;
+      T5 knowledge boundary & abstention in RAG; T6 benchmarks & empirical analyses; T7 surveys (background).
+  - name: paper_type
+    type: enum
+    values: [method, benchmark, analysis, survey, position]
+
+  # ---------------------------------------------------------------- taxonomy (4 axes)
+  - name: axis_A
+    type: multi_enum
+    values: [A1, A2, A3, A4]
+    description: >
+      Decision granularity. A1 whether (query-level gate); A2 when (step-level trigger during
+      generation/reasoning); A3 how much / when to stop (episode budget & termination);
+      A4 which-or-none (tool-call necessity incl. an explicit "no tool" option).
+  - name: axis_B
+    type: multi_enum
+    values: [B1, B2, B3, B4, B5, B6]
+    description: >
+      Decision signal. B1 external query classifier; B2 internal uncertainty (token logprob / entropy /
+      sampling consistency); B3 verbalized self-knowledge; B4 hidden-state probe; B5 evidence-sufficiency
+      feedback (judge retrieved context); B6 learned RL policy (decision emitted by the policy itself).
+  - name: axis_C
+    type: multi_enum
+    values: [C1, C2, C3, C4]
+    description: >
+      Learning paradigm. C1 training-free; C2 SFT on necessity labels / reflection tokens;
+      C3 preference optimization (DPO/KTO/...); C4 RL with an efficiency- or calibration-aware reward.
+      Plain outcome-only RL (no cost term) is coded C4 with c4_reward_has_cost=false.
+  - name: c4_reward_has_cost
+    type: enum
+    values: ["true", "false", "n/a"]
+    required: false
+    description: For C4 papers, whether the reward contains an explicit cost / call-count / budget term.
+  - name: axis_D
+    type: multi_enum
+    values: [D1, D2, D3, D4]
+    description: >
+      Optimization / evaluation objective. D1 accuracy only; D2 accuracy + cost (calls/tokens/latency);
+      D3 accuracy + abstention / selective answering; D4 budget-conditioned (user-specified budget).
+
+  # ---------------------------------------------------------------- failure modes
+  - name: failure_modes
+    type: multi_enum
+    values: [over_search, under_search, harmful_search, search_loop, premature_stop, over_calling, none]
+    description: >
+      Failure modes the paper explicitly defines, measures or mitigates.
+      over_search = retrieving when parametric knowledge suffices; under_search = answering an unknown
+      question without retrieval; harmful_search = retrieval flips a correct closed-book answer to wrong;
+      search_loop = repeated/redundant queries; premature_stop = terminating before sufficient evidence;
+      over_calling = unnecessary tool/API calls in tool-use settings.
+  - name: failure_modes_quantified
+    type: enum
+    values: ["true", "false"]
+    description: Does the paper report a numeric rate for at least one failure mode?
+
+  # ---------------------------------------------------------------- experimental setup
+  - name: base_models
+    type: list
+    description: Model names with parameter count, e.g. "Llama-2-7B;Qwen2.5-7B-Instruct;GPT-4o (API)".
+  - name: max_model_size_b
+    type: number
+    description: Largest open model size in billions of params; NR for API-only.
+  - name: retriever
+    type: list
+    description: e.g. "BM25;E5-base;Contriever;Google Search API;Bing;simulated (LLM)".
+  - name: corpus_kb
+    type: string
+    description: Retrieval corpus, e.g. "Wikipedia-2018 DPR dump", "live web".
+  - name: datasets
+    type: list
+    description: Evaluation datasets, e.g. "NQ;TriviaQA;PopQA;HotpotQA;2Wiki;MuSiQue;Bamboogle".
+  - name: cost_metrics
+    type: multi_enum
+    values: [retrieval_calls, tool_calls, llm_calls, input_tokens, output_tokens, latency, dollar_cost, retrieval_rate, none]
+    description: Efficiency / cost metrics reported in the main results.
+  - name: calibration_metrics
+    type: multi_enum
+    values: [necessity_acc, necessity_f1, auroc, ece, abstention_rate, coverage_risk, none]
+    required: false
+  - name: seeds_reported
+    type: enum
+    values: ["true", "false"]
+    description: Multiple seeds / variance reported for main results.
+
+  # ---------------------------------------------------------------- artifacts
+  - name: has_code
+    type: string
+    description: '"yes (url)" | "no" | "unknown"'
+  - name: open_checkpoint
+    type: string
+    description: '"yes (url)" | "no" | "n/a (training-free)" | "unknown"'
+  - name: benchmark_reproducible
+    type: enum
+    values: ["yes", "partial", "no"]
+    required: false
+    description: Can this method be re-run inside our unified benchmark with <= 1 GPU-day on an A100/L4?
+
+  # ---------------------------------------------------------------- claims & decision
+  - name: headline_claim
+    type: string
+    description: One-sentence main empirical claim incl. numbers, e.g. "-40% retrieval calls at +1.2 EM on NQ".
+  - name: decision
+    type: enum
+    values: [include, exclude, background]
+    description: background = cited for context (surveys, non-LLM QPP) but not counted in synthesis.
+  - name: exclusion_reason
+    type: enum
+    values: [E1_always_retrieve, E2_tool_selection_no_none, E3_overthinking_no_external, E4_non_llm_qpp, E5_multimodal_only, E6_out_of_date_range, E7_not_scholarly, E8_duplicate, E9_no_decision_treatment, ""]
+    required: false
+    description: Required when decision != include. See protocol/PROTOCOL.md section 5.
+  - name: quality_score
+    type: integer
+    required: false
+    description: Sum of the risk-of-bias checklist (protocol section 8), 0-10. Empirical papers only.
+  - name: extractor
+    type: string
+    description: '"human" or "llm:<model>"; LLM extractions must be verified by the human author.'
+  - name: notes
+    type: string
+    required: false

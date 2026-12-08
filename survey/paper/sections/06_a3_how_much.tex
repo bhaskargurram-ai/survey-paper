@@ -1,0 +1,15 @@
+\section{A3: How Much to Search and When to Stop}
+\label{sec:a3}
+
+Agentic search policies issue a variable number of queries and decide when to emit an answer. Most are trained with reinforcement learning (C4) and expose the decision only through the policy itself (B6).
+
+\paragraph{Outline.}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Outcome-reward search agents.} RL to interleave reasoning and search with outcome-only reward \citep{searchr1_2025} and close variants. These are the common base for efficiency work. \todo{R1-Searcher, ReSearch, ZeroSearch}
+  \item \textbf{Defining and measuring sub-optimal search.} Over-search and under-search in RL agents; confidence-aware reward \citep{searchwisely_2025}. \todo{others}
+  \item \textbf{Efficiency-aware rewards (C4 with cost term).} Call penalties, knowledge-boundary-aware rewards, optimal-call-count rewards. \todo{cite IKEA etc.}
+  \item \textbf{Budgets and termination.} Explicit budget conditioning (D4), early stopping, sufficiency-based termination (B5). \todo{cite}
+  \item \textbf{Loops and redundancy.} Repeated queries, query diversity. \todo{cite}
+\end{itemize}
+
+\paragraph{Synthesis.} \todo{Does cost-penalised RL generalise across retrievers? Reward hacking (stopping early on hard questions). Controllability under budgets. Missing comparisons with A1/A2 training-free baselines at matched cost.}

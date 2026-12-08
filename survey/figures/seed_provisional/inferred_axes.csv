@@ -1,0 +1,180 @@
+id,title,category,axis_A,axis_B,axis_C,axis_D
+2212.10511,When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories,T1,A1,,C1,D1
+2307.10442,Thrust: Adaptively Propels Large Language Models with External Knowledge,T1,A1,,C1,D1
+2310.05002,Self-Knowledge Guided Retrieval Augmentation for Large Language Models,T1,A1,B3,C1,D1
+2402.10612,Rowen: Adaptive Retrieval-Augmented Generation for Hallucination Mitigation in LLMs,T1,A1,B2,C1,D1
+2402.11457,When Do LLMs Need Retrieval Augmentation? Mitigating LLMs' Overconfidence Helps Retrieval Augmentation,T1,A1,B2,C1,D1
+2402.12052,"Small Models, Big Insights: Leveraging Slim Proxy Models To Decide When and What to Retrieve for LLMs",T1,A1,,C1,D1
+2402.13514,Self-DC: When to Reason and When to Act? Self Divide-and-Conquer for Compositional Unknown Questions,T1,A1,B2,C1,D1
+2403.14403,Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity,T1,A1;A2,B1,C1,D1
+2404.19705,When to Retrieve: Teaching LLMs to Utilize Information Retrieval Effectively,T1,A1,,C1,D2
+2405.18727,CtrlA: Adaptive Retrieval-Augmented Generation via Inherent Control,T1,A1,B2;B4,C1,D1
+2406.12534,Unified Active Retrieval for Retrieval Augmented Generation,T1,A1;A2,B1,C1,D1
+2410.13339,Probing-RAG: Self-Probing to Guide Language Models in Selective Document Retrieval,T1,A1,B4,C1,D1
+2411.06207,KBM: Delineating Knowledge Boundary for Adaptive Retrieval in Large Language Models,T1,A1,,C1,D1
+2412.01572,MBA-RAG: a Bandit Approach for Adaptive Retrieval-Augmented Generation through Question Complexity,T1,A1,B1,C1,D2
+2412.11536,Let your LLM generate a few tokens and you will reduce the need for retrieval,T1,A1,B2,C1,D2
+2501.04899,SUGAR: Leveraging Contextual Confidence for Smarter Retrieval,T1,A1,B2,C1,D1
+2501.09292,To Retrieve or Not to Retrieve? Uncertainty Detection for Dynamic Retrieval Augmented Generation,T1,A1;A2,B2,C1,D1
+2502.12145,Fast or Better? Balancing Accuracy and Cost in Retrieval-Augmented Generation with Flexible User Control,T1,A1,,C1,D2
+2504.01018,Self-Routing RAG: Binding Selective Retrieval with Knowledge Verbalization,T1,A1,B3,C1,D1
+2504.10498,CCSK:Cognitive Convection of Self-Knowledge Based Retrieval Augmentation for Large Language Models,T1,A1;A2,B3,C1,D1
+2505.04253,LLM-Independent Adaptive RAG: Let the Question Speak for Itself,T1,A1,,C1,D1
+2506.07309,ConfRAG: Confidence-Guided Retrieval-Augmenting Generation,T1,A1,B2,C2,D2
+2508.04057,PAIRS: Parametric-Verified Adaptive Information Retrieval and Selection for Efficient RAG,T1,A1;A3,,C1,D2
+2509.06472,Rethinking LLM Parametric Knowledge as Post-retrieval Confidence for Dynamic Retrieval and Reranking,T1,A1;A2,B2,C1,D1
+2511.09803,Retrieval as a Decision: Training-Free Adaptive Gating for Efficient RAG,T1,A1;A3,B2,C1,D2
+2601.03908,Decide Then Retrieve: A Training-Free Framework with Uncertainty-Guided Triggering and Dual-Path Retrieval,T1,A1,B2,C1,D1
+2601.06551,L-RAG: Balancing Context and Retrieval with Entropy-Based Lazy Loading,T1,A1,B2,C1,D1
+2604.07985,Predicting the Benefit of Retrieval Augmentation in Open-Domain Question Answering,T1,A1,,C1,D1
+2606.29090,AB-RAG: Adaptive Budgeted Retrieval-Augmented Generation for Reliable Question Answering,T1,A1;A3,,C1,D4
+2607.05752,When Should LLMs Search? Counterfactual Supervision for Search Routing,T1,A1,,C1,D3
+2210.03350,Measuring and Narrowing the Compositionality Gap in Language Models,T2,A2,,C1,D1
+2210.03629,ReAct: Synergizing Reasoning and Acting in Language Models,T2,A2,,C1,D1
+2212.10509,Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions,T2,A2,,C1,D1
+2305.06983,Active Retrieval Augmented Generation,T2,A2,B2,C1,D2
+2310.11511,"Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",T2,A2,,C2,D2
+2402.11626,Metacognitive Retrieval-Augmented Large Language Models,T2,A2,,C1,D1
+2403.10081,DRAGIN: Dynamic Retrieval Augmented Generation based on the Information Needs of Large Language Models,T2,A2,,C1,D1
+2406.19215,SeaKR: Self-aware Knowledge Retrieval for Adaptive Retrieval Augmented Generation,T2,A2,B2;B4,C1,D1
+2411.19443,Auto-RAG: Autonomous Retrieval-Augmented Generation for Large Language Models,T2,A2;A3,,C1,D1
+2501.05366,Search-o1: Agentic Search-Enhanced Large Reasoning Models,T2,A2,,C1,D1
+2501.14342,Chain-of-Retrieval Augmented Generation,T2,A2,,C1,D1
+2502.01142,DeepRAG: Thinking to Retrieve Step by Step for Large Language Models,T2,A2,,C1,D1
+2504.21776,WebThinker: Empowering Large Reasoning Models with Deep Research Capability,T2,A2,,C1,D1
+2505.02811,Knowing You Don't Know: Learning When to Continue Search in Multi-round RAG through Self-Practicing,T2,A2,,C1,D1
+2510.14337,Stop-RAG: Value-Based Retrieval Control for Iterative RAG,T2,A2;A3,,C1,D1
+2511.09980,Modeling Uncertainty Trends for Timely Retrieval in Dynamic RAG,T2,A2,B2,C1,D1
+2512.19134,QuCo-RAG: Quantifying Uncertainty from the Pre-training Corpus for Dynamic Retrieval-Augmented Generation,T2,A2,B2,C1,D1
+2604.11407,Retrieval as Generation: A Unified Framework with Self-Triggered Information Planning,T2,A2,,C1,D2
+2604.26649,When to Retrieve During Reasoning: Adaptive Retrieval for Large Reasoning Models,T2,A2,,C1,D1
+2606.13814,TASR: Training-Free Adaptive Stopping for Iterative Retrieval,T2,A2;A3,B5,C1,D1
+2606.22681,Only Ask What You Don't Know: Grounded Delta Planning for Efficient Multi-step RAG,T2,A2;A3,,C1,D2
+2608.02009,HALT: Verification-Aware Stopping for Retrieval-Augmented Search Agents,T2,A2;A3,,C1,D1
+2608.13237,When Should Multi-Round RAG Stop? Structured Stopping Judgments and Retrieval Reduction in Search-R1,T2,A2;A3,B6,C4,D1
+2610.34684,Knowing When the Evidence Is Enough: Requirement-Directed Search with Horn-Closure Certificates,T2,A2,B5,C1,D3
+2503.05592,R1-Searcher: Incentivizing the Search Capability in LLMs via Reinforcement Learning,T3,A3,B6,C4,D1
+2503.09516,Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning,T3,A3;A2,B6,C4,D2
+2503.19470,ReSearch: Learning to Reason with Search for LLMs via Reinforcement Learning,T3,A3,B6,C4,D1
+2505.04588,ZeroSearch: Incentivize the Search Capability of LLMs without Searching,T3,A3,B6,C4,D2
+2505.07596,Reinforced Internal-External Knowledge Synergistic Reasoning for Efficient Adaptive Search Agent,T3,A3,B5;B6,C4,D2
+2505.07903,SEM: Reinforcement Learning for Search-Efficient Large Language Models,T3,A3,B6,C4,D2
+2505.14146,s3: You Don't Need That Much Data to Train a Search Agent via RL,T3,A3,B6,C4;C2,D2
+2505.15107,StepSearch: Igniting LLMs Search Ability via Step-Wise Proximal Policy Optimization,T3,A3;A2,B6,C4,D1
+2505.17005,R1-Searcher++: Incentivizing the Dynamic Knowledge Acquisition of LLMs via Reinforcement Learning,T3,A3;A2,B6,C4,D1
+2505.17281,Search Wisely: Mitigating Sub-optimal Agentic Searches By Reducing Uncertainty,T3,A3,B2;B6,C4,D2
+2505.17391,Curriculum Guided Reinforcement Learning for Efficient Multi Hop Retrieval Augmented Generation,T3,A3;A2,B6,C4,D2
+2506.20670,MMSearch-R1: Incentivizing LMMs to Search,T3,A3,B6,C4,D1
+2508.07976,Beyond Ten Turns: Unlocking Long-Horizon Agentic Search with Large-Scale Asynchronous RL,T3,A3,B6,C4,D1
+2508.09303,ParallelSearch: Train your LLMs to Decompose Query and Search Sub-queries in Parallel with Reinforcement Learning,T3,A3,B6,C4,D2
+2508.10874,SSRL: Self-Search Reinforcement Learning,T3,A3,B6,C4,D1
+2508.20368,AI-SearchPlanner: Modular Agentic Search via Pareto-Optimal Multi-Objective Reinforcement Learning,T3,A3,B6,C4,D2
+2510.04695,Beyond Outcome Reward: Decoupling Search and Answering Improves LLM Agents,T3,A3,B6,C4,D1
+2510.07794,HiPRAG: Hierarchical Process Rewards for Efficient Agentic Retrieval Augmented Generation,T3,A3;A2,B6,C4,D2
+2511.05385,TeaRAG: A Token-Efficient Agentic Retrieval-Augmented Generation Framework,T3,A3;A2,,,D2
+2511.17006,Budget-Aware Tool Use Enables Effective Agent Scaling,T3,A3;A4,,,D4
+2512.06653,LightSearcher: Efficient DeepSearch via Experiential Memory,T3,A3,,,D2
+2512.16883,AdaSearch: Balancing Parametric Knowledge and Search in Large Language Models via Reinforcement Learning,T3,A3;A2,B6,C4,D1
+2602.03304,To Search or Not to Search: Aligning the Decision Boundary of Deep Search Agents via Causal Intervention,T3,A3,,,D1
+2602.22675,"Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization",T3,A3,,,D2
+2604.15148,IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning,T3,A3;A2,B6,C4,D1
+2604.17337,AutoSearch: Adaptive Search Depth for Efficient Agentic RAG via Reinforcement Learning,T3,A3;A2,B6,C4,D2
+2605.05701,Inference-Time Budget Control for LLM Search Agents,T3,A3;A4,,,D2;D4
+2605.07177,HyperEyes: Dual-Grained Efficiency-Aware Reinforcement Learning for Parallel Multimodal Search Agents,T3,A3,B6,C4,D2
+2605.26952,Efficient Agentic Reinforcement Learning with On-Policy Intrinsic Knowledge Boundary Enhancement,T3,A3;A4,B6,C4,D2
+2605.29796,SAAS: Self-Aware Reinforcement Learning for Over-Search Mitigation in Agentic Search,T3,A3,B6,C4,D2
+2606.07074,SlimSearcher: Training Efficiency-Aware Web Agents via Adaptive Reward Gating,T3,A3,B6,C4,D2
+2608.01867,CRISP: Critical Step Perception for Training Efficient Deep Search Agents,T3,A3;A2,,,D2
+2608.24214,MetaRAG: Belief-Action Aligned Policy Optimization for Agentic RAG,T3,A3,B5,,D1
+2609.00813,"One Policy, Any Budget: Internalizing Budget-Aware Search via Reinforcement Learning",T3,A3,B6,C4,D4
+2610.28409,Rewards for Budget-Aware Multi-Turn Agents That Adapt to Arbitrary Test-Time Constraints,T3,A3,B6,C4,D4
+2610.41738,"Search When Needed, Proceed When Reliable: Metacognitive Reliability Supervision for Efficient Agentic Search",T3,A3,,,D2
+2302.04761,Toolformer: Language Models Can Teach Themselves to Use Tools,T4,A4,,,D1
+2310.03128,MetaTool Benchmark for Large Language Models: Deciding Whether to Use Tools and Which to Use,T4,A4;A1,,,D1
+2407.12823,WTU-EVAL: A Whether-or-Not Tool Usage Evaluation Benchmark for Large Language Models,T4,A4;A1,,,D1
+2412.04141,Reducing Tool Hallucination via Reliability Alignment,T4,A4,,,D2;D3
+2502.11435,SMART: Self-Aware Agent for Tool Overuse Mitigation,T4,A4,,,D2
+2502.12961,Adaptive Tool Use in Large Language Models with Meta-Cognition Trigger,T4,A4,B4,,D1
+2503.06708,Alignment for Efficient Tool Calling of Large Language Models,T4,A4;A3,,,D2
+2504.14870,Acting Less is Reasoning More! Teaching Model to Act Efficiently,T4,A4;A3,B6,C4,D2
+2504.18851,When2Call: When (not) to Call Tools,T4,A4,,,D1
+2506.00886,Position: Agent Should Invoke External Tools ONLY When Epistemically Necessary,T4,A4,,,D1
+2507.21836,AutoTIR: Autonomous Tools Integrated Reasoning via Reinforcement Learning,T4,A4;A1,B6,C4,D1
+2601.14696,AdaTIR: Adaptive Tool-Integrated Reasoning via Difficulty-Aware Policy Optimization,T4,A4,,,D1
+2604.08545,Act Wisely: Cultivating Meta-Cognitive Tool Use in Agentic Multimodal Models,T4,A4,,,D1
+2604.11322,Do LLMs Know Tool Irrelevance? Demystifying Structural Alignment Bias in Tool Invocations,T4,A4,,,D2
+2604.19749,The Tool-Overuse Illusion: Why Does LLM Prefer External Tools over Internal Knowledge?,T4,A4,,,D2
+2605.00737,To Call or Not to Call: A Framework to Assess and Optimize LLM Tool Calling,T4,A4;A1,,,D2
+2605.09252,LLM Agents Already Know When to Call Tools -- Even Without Reasoning,T4,A4,B4,,D2
+2605.09931,PruneTIR: Inference-Time Tool Call Pruning for Effective yet Efficient Tool-Integrated Reasoning,T4,A4;A3,,,D2
+2605.14038,Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use,T4,A4,,,D1
+2606.02132,Learning When Not to Act: Mitigating Tool Abuse in Agentic Reinforcement Learning,T4,A4,B6,C4,D1
+2606.03054,ToolGate: Token-Efficient Pre-Call Control for Tool-Augmented Vision-Language Agents,T4,A4;A3,,,D2
+2606.06976,Exploring Agentic Tool-Calling Decisions via Uncertainty-Aligned Reinforcement Learning,T4,A4,B2;B6,C4,D1
+2607.05790,Controlling Tool Use with Heading-Specific Activation Steering,T4,A4,,,D2
+2608.00218,A Few Neurons Reveal When LLMs Misuse Tools: Sparse Detection and Selective Steering for Reliable Tool Use,T4,A4,,,D2
+2608.25198,Tunable Tool-Call Rates in LLM Agents via Representation Steering,T4,A4,B4,,D1
+2609.00967,CoBRA: Learning Tool-Use Boundaries via Counterfactual Margins,T4,A4,,,D1
+2609.14157,When Tools Get in the Way: The Effect of Unnecessary Tool Availability on LLM Answering,T4,A4,,,D1
+2611.12125,CARE-PO: Controllable Tool-Call Efficiency for LLM Agents,T4,A4;A3,,,D2
+2611.22539,JET: Just-Enough Exploration Tuning for Efficient Tool-Calling Agents in Repository-Level Question Answering,T4,A4;A3,,,D2
+2307.11019,Investigating the Factual Knowledge Boundary of Large Language Models with Retrieval Augmentation,T5,,,,D1
+2311.09677,R-Tuning: Instructing Large Language Models to Say `I Don't Know',T5,,,C2,D3
+2409.11242,Measuring and Enhancing Trustworthiness of LLMs in RAG through Grounded Attributions and Learning to Refuse,T5,,,,D3
+2410.16843,Trustworthy Alignment of Retrieval-Augmented Large Language Models via Reinforcement Learning,T5,,B6,C4,D1
+2411.06037,Sufficient Context: A New Lens on Retrieval Augmented Generation Systems,T5,A1,B5,,D3
+2505.20871,Divide-Then-Align: Honest Alignment based on the Knowledge Boundary of RAG,T5,,,,D1
+2507.16727,Deliberative Searcher: Improving LLM Reliability via Reinforcement Learning with constraints,T5,,B6,C4,D1
+2509.01476,Do Retrieval Augmented Language Models Know When They Don't Know?,T5,,,,D3
+2510.01152,MASH: Modeling Abstention via Selective Help-Seeking,T5,,B6,C4,D3
+2511.11500,Honesty over Accuracy: Trustworthy Language Models through Reinforced Hesitation,T5,,B6,C4,D3
+2512.23836,Retrieval Augmented Question Answering: When Should LLMs Admit Ignorance?,T5,,,,D1
+2601.04525,GRACE: Reinforcement Learning for Grounded Response and Abstention under Contextual Evidence,T5,,B5;B6,C4,D3
+2601.11037,BAPO: Boundary-Aware Policy Optimization for Reliable Agentic Search,T5,,B6,C4,D1
+2604.17073,Abstain-R1: Calibrated Abstention and Post-Refusal Clarification via Verifiable RL,T5,,B6,C4,D3
+2604.20854,ERA: Evidence-based Reliability Alignment for Honest Retrieval-Augmented Generation,T5,,B5,,D1
+2604.22779,KARL: Mitigating Hallucinations in LLMs via Knowledge-Boundary-Aware Reinforcement Learning,T5,,B6,C4,D3
+2605.18792,Trust or Abstain? A Self-Aware RAG Approach,T5,,,,D3
+2606.28733,Agentic Abstention: Do Agents Know When to Stop Instead of Act?,T5,A3,,,D3
+2607.10738,To Answer or to Abstain: Mitigating Search-Agent Hallucinations via Abstention-Aware Reinforcement Learning,T5,,B6,C4,D3
+2610.35142,CalibraRL: Confidence-Calibrated Reinforcement Learning for Mitigating Hallucinations in RAG,T5,,B2;B6,C4,D3
+2402.13492,Retrieval Helps or Hurts? A Deeper Dive into the Efficacy of Retrieval Augmentation to Language Models,T6,,,,D1
+2402.16457,RetrievalQA: Assessing Adaptive Retrieval-Augmented Generation for Short-form Open-Domain Question Answering,T6,,,,D1
+2412.12300,Unanswerability Evaluation for Retrieval Augmented Generation,T6,,,,D1
+2501.12835,Adaptive Retrieval Without Self-Knowledge? Bringing Uncertainty Back Home,T6,A3,B2;B3,C1,D2
+2505.15117,An Empirical Study on Reinforcement Learning for Reasoning-Search Interleaved LLM Agents,T6,A2,B6,C4,D1
+2508.02694,Efficient Agents: Building Effective Agents While Reducing Cost,T6,A3,,,D2
+2511.02734,CostBench: Evaluating Multi-Turn Cost-Optimal Planning and Adaptation in Dynamic Environments for LLM Tool-Use Agents,T6,A3;A4;A2,,,D2
+2511.18931,Look It Up: Analysing Internal Web Search Capabilities of Modern LLMs,T6,,,,D1
+2601.05503,Over-Searching in Search-Augmented Large Language Models,T6,A3,,,D2
+2601.07711,Is Agentic RAG worth it? An experimental comparison of RAG approaches,T6,,,,D2
+2602.07213,Adaptive Retrieval helps Reasoning in LLMs -- but mostly if it's not used,T6,,,,D1
+2602.07549,When Is Enough Not Enough? Illusory Completion in Search Agents,T6,A3,,,D1
+2603.08877,Quantifying the Accuracy and Cost Impact of Design Decisions in Budget-Constrained Agentic LLM Search,T6,A3,,C2,D2;D4
+2604.15621,Rethinking the Necessity of Adaptive Retrieval-Augmented Generation through the Lens of Adaptive Listwise Ranking,T6,,,,D1
+2606.00198,BAGEN: Are LLM Agents Budget-Aware?,T6,A3,,,D4
+2606.20661,From Knowing to Acting: Benchmarking Self-Awareness Capability of LLM Agents,T6,A4,,,D1
+2606.29959,Know Before You Fetch: When Does Confidence-Based Retrieval-Budget Allocation Pay Off?,T6,A3,B2,,D4
+2607.14108,Eta Given Delta: Defining LLM Tool Efficiency With Marginal Tool Utility,T6,A3;A4,,,D2
+2607.24010,"When Should Active RAG Retrieve? A Budget-Aware Evaluation of Utility, Calibration, and Cost",T6,A3,,,D2;D4
+2608.01358,HopRefusalBench: Diagnosing Refusal Failures in Search-Augmented Agents for Multi-Hop Reasoning,T6,,,,D3
+2608.01913,Diagnosing Search Behavior and Failure Modes in Long-Horizon Search Agents,T6,,,,D1
+2610.05348,Search Engines Never Say No: How Frozen Agents React When the Retrieval Tool Refuses,T6,A3;A4,,,D3
+2610.06191,"Judged Useless, Queried Anyway: Tool-Using Agents Rarely Turn Their Own Evidence Judgments into Stopping Decisions",T6,A3;A4,B5,,D1
+2610.28340,DeclineCraft: A RAG Abstention Benchmark for Jointly Measuring Combined Retrieval and Parametric Knowledge,T6,,,,D3
+2610.37358,When Is Additional Retrieval Worthwhile? A Cost-Aware Study of Evidence Gain and Answer Reliability in RAG,T6,,B5,,D2
+2610.41124,Confident Fools or Careful Searchers? A Behavioural Study of When LLMs Search Beyond Their Static Internal Memory,T6,,,,D1
+2611.33210,Confidence-Based Adaptive Retrieval Fails Where It Matters Most: A Paradox in Biomedical Question Answering,T6,,B2,,D1
+2312.10997,Retrieval-Augmented Generation for Large Language Models: A Survey,T7,,,,D1
+2405.17935,Tool Learning with Large Language Models: A Survey,T7,A4,,,D1
+2407.18418,Know Your Limits: A Survey of Abstention in Large Language Models,T7,,,,D3
+2412.12472,Knowledge Boundary of Large Language Models: A Survey,T7,,,,D1
+2501.09136,Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG,T7,,,,D1
+2507.09477,Towards Agentic RAG with Deep Reasoning: A Survey of RAG-Reasoning Systems in LLMs,T7,,,,D1
+2508.05668,"A Survey of LLM-based Deep Search Agents: Paradigm, Optimization, Evaluation, and Challenges",T7,,,,D1
+2509.06733,Reinforcement Learning Foundations for Deep Research Systems: A Survey,T7,,B6,C4,D1
+2510.16724,"A Comprehensive Survey on Reinforcement Learning-based Agentic Search: Foundations, Roles, Optimizations, Evaluations, and Applications",T7,,B6,C4,D1
+2601.14192,"Toward Efficient Agents: Memory, Tool learning, and Planning",T7,A3;A4,,,D2
+2603.07379,"SoK: Agentic Retrieval-Augmented Generation (RAG): Taxonomy, Architectures, Evaluation, and Research Directions",T7,,,,D1
+2603.22862,The Evolution of Tool Use in LLM Agents: From Single-Tool Call to Multi-Tool Orchestration,T7,A4,,,D1
+2611.30181,"Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect",T7,,,,D1

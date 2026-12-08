@@ -1,0 +1,51 @@
+\section{Taxonomy}
+\label{sec:taxonomy}
+
+We classify each included paper on four orthogonal axes (multi-label). Figure~\ref{fig:heatmap} shows the coverage of Axis A $\times$ Axis C. Empty cells are the research gaps discussed in \S\ref{sec:open}.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Four-axis taxonomy. Codes are used throughout the paper, in the extracted corpus (\texttt{survey/corpus/extraction\_schema.yaml}) and in the companion paper list.}
+\label{tab:taxonomy}
+\begin{tabular}{@{}llp{8.2cm}@{}}
+\toprule
+Axis & Code & Description \\
+\midrule
+\multirow{4}{*}{A: granularity} & A1 & \emph{Whether}: one query-level gate before generation. \\
+ & A2 & \emph{When}: step-level triggers during generation or reasoning. \\
+ & A3 & \emph{How much / when to stop}: episode budgets and termination. \\
+ & A4 & \emph{Which-or-none}: tool-call necessity, including the option to call nothing. \\
+\midrule
+\multirow{6}{*}{B: signal} & B1 & External query classifier (e.g.\ complexity router). \\
+ & B2 & Internal uncertainty: token log-probabilities, entropy, sampling consistency. \\
+ & B3 & Verbalised self-knowledge (``do I know this?''). \\
+ & B4 & Hidden-state probes. \\
+ & B5 & Evidence-sufficiency feedback on retrieved context. \\
+ & B6 & Learned RL policy (decision emitted by the policy itself). \\
+\midrule
+\multirow{4}{*}{C: learning} & C1 & Training-free (prompting, thresholds). \\
+ & C2 & SFT on necessity labels or reflection tokens. \\
+ & C3 & Preference optimisation (DPO and variants). \\
+ & C4 & RL, with or without an efficiency-aware reward term. \\
+\midrule
+\multirow{4}{*}{D: objective} & D1 & Accuracy only. \\
+ & D2 & Accuracy + cost (calls, tokens, latency). \\
+ & D3 & Accuracy + abstention / selective answering. \\
+ & D4 & Budget-conditioned (budget given at inference). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \IfFileExists{../figures/heatmap_A_x_C.pdf}{\includegraphics[width=0.85\linewidth]{../figures/heatmap_A_x_C.pdf}}{\fbox{\parbox{0.8\linewidth}{\centering Run \texttt{tools/corpus\_stats.py} to generate \texttt{figures/heatmap\_A\_x\_C.pdf}.}}}
+  \caption{Coverage of decision granularity (Axis A) $\times$ learning paradigm (Axis C) over the \NumIncluded{} included papers. Hatched cells are empty.}
+  \label{fig:heatmap}
+\end{figure}
+
+\paragraph{Failure modes.} Orthogonal to the axes, we record which failure modes from Definition~\ref{def:failures} a paper defines, measures or mitigates: over-search, under-search, harmful search, search loops, premature stop and over-calling.
+
+\paragraph{Relation between axes.} \todo{Discuss correlations seen in the data, e.g.\ A3 is almost always B6/C4; A1 is dominated by C1 with B2/B3; D2 objectives became common only with RL agents. Cite counts from \texttt{figures/corpus\_stats.json}.}
+
+\paragraph{Corpus overview.} \todo{Papers-per-year figure (\texttt{figures/papers\_per\_year.pdf}); share peer-reviewed vs.\ arXiv; share with code / checkpoints; base model sizes; retrievers.}

@@ -1,0 +1,19 @@
+# E3: does search calibration survive a retriever change? Same methods, four retrievers.
+# Run once per retriever block by passing --retriever-variant (see notebook 06), which
+# swaps the `retriever` section and the experiment name suffix.
+exp: e3
+out_dir: /content/drive/MyDrive/wts/runs
+batch: 256
+data: {datasets: [nq, popqa, hotpotqa, musique], n: 500, seed: 0}
+retriever_variants:
+  bm25:      {kind: bm25, name: bm25, prebuilt: wikipedia-dpr-100w, cache: /content/drive/MyDrive/wts/cache/bm25.sqlite}
+  hybrid:    {kind: hybrid, name: bm25_e5rerank, n_candidates: 50, cache: /content/drive/MyDrive/wts/cache/hybrid.sqlite}
+  e5:        {kind: e5, name: e5, index: /content/drive/MyDrive/wts/index/e5_ivfpq.index, corpus: /content/wiki18/wiki18_100w.jsonl, cache: /content/drive/MyDrive/wts/cache/e5.sqlite}
+  e5_noisy:  {kind: e5, name: e5, index: /content/drive/MyDrive/wts/index/e5_ivfpq.index, corpus: /content/wiki18/wiki18_100w.jsonl, cache: /content/drive/MyDrive/wts/cache/e5.sqlite, degraded: 0.5}
+models:
+  - tag: qwen2.5-7b-it
+    hf: Qwen/Qwen2.5-7B-Instruct
+    methods: [single_rag, ircot, flare@0.5, prompted_searchr1]
+  - {tag: searchr1-7b,   hf: PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-7b-em-ppo, methods: [searchr1]}
+  - {tag: hiprag-7b,     hf: qualidea1217/Qwen2.5-7B-Instruct-GRPO-HiPRAG,            methods: [hiprag]}
+  - {tag: r1searcher-7b, hf: XXsongLALA/Qwen-2.5-7B-base-RAG-RL,                      methods: [r1searcher]}

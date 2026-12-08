@@ -1,0 +1,43 @@
+\section{Datasheet and Benchmark Documentation for \Bench{}}
+\label{app:datasheet}
+
+This appendix follows \emph{Datasheets for Datasets} \citep{gebru2021datasheets} and the NeurIPS Datasets \& Benchmarks documentation requirements. \todo{Fill every item before submission.}
+
+\subsection{Motivation}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Purpose.} Evaluate whether LLM-based systems make calibrated decisions about whether, when, how often and which external call (retrieval, search, tool) to make, under fixed retriever and cost accounting.
+  \item \textbf{Creators and funding.} \todo{}
+\end{itemize}
+
+\subsection{Composition}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Instances.} Question, gold answers, source dataset and split; per configuration $\theta$: closed-book and open-book samples, $\hat p_0$, $\hat p_1$, partition label ($\Known/\Fixable/\Hopeless$), harmed flag, $N^\star$ where computed; retrieved passage ids.
+  \item \textbf{Size.} \todo{questions per dataset $\times$ configurations.}
+  \item \textbf{Source data.} Derived from existing public QA benchmarks under their licences. \todo{list licences}
+  \item \textbf{Missing-evidence split (E5).} Construction: remove gold-evidence passages from the corpus snapshot. \todo{details}
+  \item \textbf{Personal or sensitive information.} None beyond what the source datasets contain. \todo{verify}
+\end{itemize}
+
+\subsection{Collection and labelling process}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item Oracle labels are computed automatically by running each model with and without retrieval ($m$ samples). They are model-relative and retriever-relative by design.
+  \item \textbf{Answer judging.} Normalised EM/F1; LLM judge for long-form answers, validated against \todo{n} human-labelled items (agreement \todo{}).
+\end{itemize}
+
+\subsection{Uses}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item Intended: evaluating and comparing retrieval/tool decision policies; training-free calibration studies.
+  \item \textbf{Not intended:} training on the test oracle labels; drawing conclusions about models or retrievers not covered by the released configurations without recomputing labels.
+\end{itemize}
+
+\subsection{Distribution, hosting and maintenance}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Hosting.} \todo{GitHub (code) + Hugging Face Datasets (data) with DOI.}
+  \item \textbf{Licence.} \todo{code: MIT / Apache-2.0; derived data: respecting source licences.}
+  \item \textbf{Metadata.} \todo{Croissant metadata file with responsible-AI fields.}
+  \item \textbf{Maintenance.} Versioned releases. The paper list is regenerated from the corpus CSV, and new methods are added by pull request.
+  \item \textbf{Author statement.} \todo{Responsibility for licence violations.}
+\end{itemize}
+
+\subsection{Reproducibility}
+Every experiment runs from a Colab notebook on a single GPU. Seeds, decoding parameters, retriever index versions and the corpus snapshot hash are recorded in each results file. \todo{compute budget per experiment.}

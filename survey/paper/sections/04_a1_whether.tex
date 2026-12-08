@@ -1,0 +1,18 @@
+\section{A1: Whether to Retrieve (Query-Level Gates)}
+\label{sec:a1}
+
+A query-level gate makes one decision per input: answer closed-book or run a retrieve-then-answer pipeline. In terms of Proposition~\ref{prop:value} it approximates the sign of $(1+\mu)(p_1 - p_0) - \lambda c$ from the question alone.
+
+\paragraph{Outline.}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Popularity and frequency heuristics.} Entity popularity as a proxy for $p_0$; evidence that retrieval hurts on popular facts \citep{adaptiveretrieval_popqa_2022}. \todo{other heuristic gates from T1}
+  \item \textbf{Self-knowledge elicitation (B3).} Asking the model or similar-question neighbours whether it knows the answer \citep{skr_2023}. \todo{verbalised-confidence follow-ups}
+  \item \textbf{Uncertainty thresholds (B2).} Logit, entropy and consistency based gates; the large comparative study of uncertainty estimators in T6. \todo{cite}
+  \item \textbf{Classifiers and routers (B1).} Query-complexity routing among no / single / multi-step retrieval \citep{adaptiverag_2024}. \todo{routers with answer/search/clarify/abstain}
+  \item \textbf{Probes (B4).} Hidden-state probes predicting knowledge boundaries. \todo{cite}
+  \item \textbf{Trained gates (C2/C3).} Confidence-calibrated fine-tuning; counterfactual supervision. \todo{cite}
+\end{itemize}
+
+\paragraph{Synthesis.} \todo{What signal works best at equal retrieval rate? Gates that estimate $p_0$ only vs.\ gates that estimate gain $p_1 - p_0$. Typical reported savings vs.\ accuracy cost. Common confound: retriever changes across compared methods.}
+
+\paragraph{Summary table.} \todo{Table: method, signal, learning, base model, retriever, datasets, cost metric reported, quality score.}

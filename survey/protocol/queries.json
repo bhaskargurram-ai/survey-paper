@@ -1,0 +1,57 @@
+{
+  "_comment": "Canonical query blocks for the systematic search. PROTOCOL.md section 4 is the human-readable version; tools/search_arxiv.py and tools/search_s2.py read this file. Do not edit after the freeze date without logging a protocol amendment (PROTOCOL.md section 12).",
+  "version": "1.0",
+  "date_from": "2022-01-01",
+  "date_to": "FREEZE_DATE",
+  "arxiv": {
+    "category_filter": "(cat:cs.CL OR cat:cs.AI OR cat:cs.IR OR cat:cs.LG)",
+    "blocks": {
+      "Q1_adaptive_retrieval": "(abs:\"adaptive retrieval\" OR abs:\"retrieval necessity\" OR abs:\"when to retrieve\" OR abs:\"whether to retrieve\" OR abs:\"dynamic retrieval\" OR abs:\"active retrieval\" OR abs:\"selective retrieval\" OR abs:\"on-demand retrieval\" OR abs:\"retrieval decision\") AND (abs:\"language model\" OR abs:LLM OR abs:LLMs)",
+      "Q2_self_knowledge": "(abs:\"knowledge boundary\" OR abs:\"knowledge boundaries\" OR abs:\"self-knowledge\" OR abs:\"self-aware\" OR abs:\"parametric knowledge\") AND (abs:retrieval OR abs:\"search engine\" OR abs:RAG)",
+      "Q3_search_agent_efficiency": "(abs:\"search agent\" OR abs:\"search agents\" OR abs:\"agentic search\" OR abs:\"agentic RAG\" OR abs:\"deep research\" OR abs:\"deep search\") AND (abs:\"over-search\" OR abs:oversearch OR abs:\"under-search\" OR abs:efficiency OR abs:efficient OR abs:\"search calls\" OR abs:\"number of searches\" OR abs:budget OR abs:redundant)",
+      "Q4_tool_necessity": "(abs:\"tool use\" OR abs:\"tool calling\" OR abs:\"tool call\" OR abs:\"tool calls\" OR abs:\"function calling\" OR abs:\"tool learning\") AND (abs:unnecessary OR abs:necessity OR abs:overuse OR abs:\"tool overuse\" OR abs:\"whether to use\" OR abs:\"when to use\" OR abs:\"over-calling\" OR abs:\"excessive\")",
+      "Q5_rag_abstention": "(abs:abstain OR abs:abstention OR abs:unanswerable OR abs:\"sufficient context\" OR abs:refusal OR abs:\"selective prediction\") AND (abs:\"retrieval-augmented\" OR abs:\"retrieval augmented\" OR abs:RAG)",
+      "Q6_rl_search_cost": "abs:\"reinforcement learning\" AND (abs:\"search engine\" OR abs:retrieval OR abs:\"web search\") AND (abs:\"search calls\" OR abs:\"retrieval calls\" OR abs:\"tool calls\" OR abs:cost OR abs:budget OR abs:\"over-search\")"
+    }
+  },
+  "semantic_scholar": {
+    "_comment": "Boolean syntax of /graph/v1/paper/search/bulk: + AND, | OR, - NOT, \"phrase\", ( ) grouping.",
+    "fields_of_study": "Computer Science",
+    "blocks": {
+      "Q1_adaptive_retrieval": "(\"adaptive retrieval\" | \"retrieval necessity\" | \"when to retrieve\" | \"whether to retrieve\" | \"dynamic retrieval\" | \"active retrieval\" | \"selective retrieval\") + (\"language model\" | \"language models\" | LLM | LLMs)",
+      "Q2_self_knowledge": "(\"knowledge boundary\" | \"self-knowledge\" | \"parametric knowledge\") + (retrieval | \"search engine\" | RAG)",
+      "Q3_search_agent_efficiency": "(\"search agent\" | \"search agents\" | \"agentic search\" | \"agentic RAG\" | \"deep research\") + (\"over-search\" | efficiency | efficient | \"search calls\" | budget | redundant)",
+      "Q4_tool_necessity": "(\"tool use\" | \"tool calling\" | \"tool calls\" | \"function calling\" | \"tool learning\") + (unnecessary | necessity | overuse | \"whether to use\" | excessive)",
+      "Q5_rag_abstention": "(abstain | abstention | unanswerable | \"sufficient context\" | refusal) + (\"retrieval-augmented\" | RAG)",
+      "Q6_rl_search_cost": "\"reinforcement learning\" + (\"search engine\" | retrieval | \"web search\") + (\"search calls\" | \"tool calls\" | cost | budget | \"over-search\")"
+    }
+  },
+  "dblp_title_queries": [
+    "adaptive retrieval",
+    "retrieval necessity",
+    "when to retrieve",
+    "dynamic retrieval augmented",
+    "active retrieval augmented",
+    "knowledge boundary retrieval",
+    "search agent reinforcement",
+    "over-search",
+    "tool overuse",
+    "unnecessary tool",
+    "abstention retrieval-augmented",
+    "sufficient context"
+  ],
+  "anchors": [
+    "2212.10511",
+    "2212.10509",
+    "2305.06983",
+    "2310.05002",
+    "2310.11511",
+    "2403.10081",
+    "2403.14403",
+    "2406.19215",
+    "2503.09516",
+    "2504.14870",
+    "2505.17281",
+    "2502.11435"
+  ]
+}

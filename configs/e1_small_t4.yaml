@@ -1,0 +1,22 @@
+# Small-scale track for a T4 (16 GB): 7-8B models do not fit in fp16 with vLLM, so use the
+# 3B checkpoints that exist. Report it as a separate "3B" table, not mixed with 7B results.
+exp: e1_3b
+out_dir: /content/drive/MyDrive/wts/runs
+batch: 128
+data: {datasets: [nq, triviaqa, popqa, hotpotqa, 2wiki, musique], n: 500, seed: 0}
+labels: {n: 8, temperature: 1.0}
+retriever:
+  kind: e5
+  name: e5
+  index: /content/drive/MyDrive/wts/index/e5_ivfpq.index
+  corpus: /content/wiki18/wiki18_100w.jsonl
+  cache: /content/drive/MyDrive/wts/cache/e5.sqlite
+models:
+  - tag: qwen2.5-3b-it
+    hf: Qwen/Qwen2.5-3B-Instruct
+    methods: [closed_book, single_rag, ircot, flare@0.3, flare@0.5, dragin_lite@1.0, prompted_searchr1]
+    engine_kwargs: {max_model_len: 6144, gpu_memory_utilization: 0.9}
+  - {tag: searchr1-3b,   hf: PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-3b-em-ppo, methods: [closed_book, searchr1]}
+  - {tag: zerosearch-3b, hf: Alibaba-NLP/ZeroSearch_wiki_V2_Qwen2.5_3B,               methods: [closed_book, zerosearch]}
+  - {tag: stepsearch-3b, hf: Zill1/StepSearch-3B-Base,                                methods: [closed_book, stepsearch]}
+  - {tag: hiprag-3b,     hf: qualidea1217/Qwen2.5-3B-Instruct-GRPO-HiPRAG,            methods: [closed_book, hiprag]}

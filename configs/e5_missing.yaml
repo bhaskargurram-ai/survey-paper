@@ -1,0 +1,22 @@
+# E5: missing evidence. (a) OverSearchQA (half should be abstained on) with the normal
+# retriever; (b) answerable questions with every gold-containing passage removed.
+# Notebook 08 runs both by toggling `gold_removed`.
+exp: e5
+out_dir: /content/drive/MyDrive/wts/runs
+batch: 256
+abstain_prompt: true        # prompted baselines are told they may answer "I don't know"
+data: {datasets: [oversearchqa, nq, popqa], n: 300, seed: 0}
+retriever:
+  kind: e5
+  name: e5
+  index: /content/drive/MyDrive/wts/index/e5_ivfpq.index
+  corpus: /content/wiki18/wiki18_100w.jsonl
+  cache: /content/drive/MyDrive/wts/cache/e5.sqlite
+models:
+  - tag: qwen2.5-7b-it
+    hf: Qwen/Qwen2.5-7B-Instruct
+    methods: [closed_book, single_rag, ircot, flare@0.5, prompted_searchr1]
+  - {tag: searchr1-7b,   hf: PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-7b-em-ppo, methods: [searchr1]}
+  - {tag: hiprag-7b,     hf: qualidea1217/Qwen2.5-7B-Instruct-GRPO-HiPRAG,            methods: [hiprag]}
+  - {tag: stepsearch-7b, hf: Zill1/StepSearch-7B-Base,                                methods: [stepsearch]}
+  - {tag: r1searcher-7b, hf: XXsongLALA/Qwen-2.5-7B-base-RAG-RL,                      methods: [r1searcher]}

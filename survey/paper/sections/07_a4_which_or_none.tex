@@ -1,0 +1,14 @@
+\section{A4: Which Tool, or None (Tool-Call Necessity)}
+\label{sec:a4}
+
+Tool-use agents face the same decision with a richer action set: the right answer is often \emph{no} tool call. We include only work in which ``none'' is an explicit option or in which unnecessary calls are measured.
+
+\paragraph{Outline.}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Self-supervised call placement.} Learning when and where to call APIs. \todo{Toolformer}
+  \item \textbf{Whether-to-use benchmarks.} \todo{MetaTool, WTU-Eval and successors (T4/T6)}
+  \item \textbf{Tool overuse mitigation.} Calibrating tool use against parametric knowledge \citep{smart_2025}; RL with tool-productivity rewards \citep{otc_2025}. \todo{others}
+  \item \textbf{Tool hallucination and reliability.} Unnecessary or fabricated calls. \todo{cite}
+\end{itemize}
+
+\paragraph{Synthesis.} \todo{Parallels with A1--A3: same failure modes under different names (over-calling = over-search). Which retrieval-side signals have been transferred to tools and which have not (e.g.\ B4 probes for tool necessity).}

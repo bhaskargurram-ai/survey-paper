@@ -1,0 +1,29 @@
+\section{Unified Empirical Study: \Bench{}}
+\label{sec:study}
+
+\Bench{} re-evaluates representative methods from each taxonomy cell under a single configuration $\theta$: fixed base models \todo{e.g.\ Qwen2.5-3B/7B-Instruct, Llama-3.1-8B-Instruct}, a fixed retriever \todo{BM25 and E5 over the Wikipedia-2018 dump}, fixed $k$, prompts and decoding, and identical cost accounting. All runs are reproducible from the released Colab notebooks. \todo{Link repo and notebooks.}
+
+\paragraph{Datasets.} \todo{Single-hop: NQ, TriviaQA, PopQA; multi-hop: HotpotQA, 2WikiMultiHopQA, MuSiQue, Bamboogle; necessity-labelled: RetrievalQA-style; unanswerable / missing-evidence split for E5; tool split for E6. Fixed evaluation subsets (e.g.\ 1{,}000 questions each) with released oracle labels.}
+
+\paragraph{Methods.} \todo{Never / always retrieve; A1: popularity gate, SKR-style self-knowledge, uncertainty thresholds, Adaptive-RAG classifier, probe; A2: FLARE, DRAGIN, SeaKR, IRCoT, Self-RAG (released checkpoint); A3: Search-R1 checkpoints and efficiency variants with released weights; A4: tool-use baselines. Only methods with code or reproducible prompts.}
+
+\subsection*{E1: Leaderboard and Pareto frontiers}
+\todo{Accuracy vs.\ calls/tokens/latency; frontier per method by sweeping thresholds; RNG and frontier AUC; table + figure.}
+
+\subsection*{E2: Over-/under-search decomposition}
+\todo{OSR, USR, HR, RH per method and dataset using the oracle partition $\Known/\Fixable/\Hopeless$; necessity AUROC for score-based methods.}
+
+\subsection*{E3: Retriever robustness}
+\todo{Swap BM25 $\leftrightarrow$ dense $\leftrightarrow$ noisy/adversarial corpus; do decisions adapt when $p_1$ drops? Change in HR and OSR.}
+
+\subsection*{E4: Budget controllability}
+\todo{For methods that accept a budget or threshold: requested vs.\ realised calls; violation rate; accuracy at matched budget.}
+
+\subsection*{E5: Missing evidence and abstention}
+\todo{Questions whose evidence is removed from the corpus; does the policy search, then abstain? Coverage--risk curves; $\mu$-weighted utility.}
+
+\subsection*{E6: Transfer to tool calling}
+\todo{Apply retrieval-necessity signals to a tool-necessity split; over-calling rate.}
+
+\subsection*{E7 (optional): Small efficiency-aware RL}
+\todo{GRPO on a 1.5--3B model with reward $U_{\lambda,\mu}$ for several $\lambda$; compare against training-free gates at matched cost.}

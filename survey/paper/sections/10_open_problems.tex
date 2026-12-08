@@ -1,0 +1,14 @@
+\section{Open Problems}
+\label{sec:open}
+
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item \textbf{Estimating gain, not confidence.} Gates should predict $p_1 - p_0$ (Proposition~\ref{prop:value}), which requires modelling retriever quality jointly with self-knowledge. \todo{evidence from E2/E3}
+  \item \textbf{Empty taxonomy cells.} \todo{e.g.\ preference optimisation (C3) for stopping (A3); probes (B4) for tool necessity (A4); budget-conditioned (D4) step-level triggers (A2) -- fill from heatmap.}
+  \item \textbf{Calibrated stopping in long-horizon agents.} Deep-research agents with hundreds of calls; sufficiency estimation; loops.
+  \item \textbf{Budget-conditioned policies} that honour user budgets at inference time without retraining.
+  \item \textbf{Joint search--abstain policies} under missing or conflicting evidence.
+  \item \textbf{Harmful retrieval and adversarial corpora} as a first-class cost.
+  \item \textbf{Beyond text.} Multimodal retrieval and tool decisions (excluded from synthesis).
+  \item \textbf{Relation to classical QPP and selective search} in IR. \todo{cite background}
+  \item \textbf{Evaluation hygiene.} Model-relative labels, matched retrievers, frontiers.
+\end{itemize}

@@ -1,0 +1,15 @@
+\section{A2: When to Retrieve (Step-Level Triggers)}
+\label{sec:a2}
+
+Step-level methods interleave retrieval with generation or chain-of-thought reasoning and decide at each step whether the next action is \act{search}.
+
+\paragraph{Outline.}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Fixed schedules as reference designs.} Retrieval at every reasoning step \citep{ircot_2022}; ReAct-style interleaving and self-ask. These define the always-retrieve upper bound on cost for A2.
+  \item \textbf{Token-level uncertainty triggers (B2, C1).} Forward-looking active retrieval triggered by low-confidence tokens \citep{flare_2023}; real-time information-need detection combining uncertainty, attention and semantics \citep{dragin_2024}. \todo{follow-ups}
+  \item \textbf{Internal-state triggers (B4).} Self-aware uncertainty from internal states \citep{seakr_2024}. \todo{others}
+  \item \textbf{Learned reflection tokens (C2).} On-demand retrieval decided by special tokens trained into the model \citep{selfrag_2023}. \todo{follow-ups}
+  \item \textbf{Evidence-sufficiency feedback (B5).} Deciding to retrieve again from the quality of what was retrieved. \todo{cite}
+\end{itemize}
+
+\paragraph{Synthesis.} \todo{Trigger frequency vs.\ accuracy; sensitivity of thresholds to model and dataset; lack of cost reporting (tokens vs.\ calls); interaction with query formulation.}

@@ -1,0 +1,20 @@
+# E4: hard caps on search calls. Notebook 07 loops max_calls over `budgets` and writes
+# each run with suffix _cap{b}. Gates need no extra runs (their curves already span budgets).
+exp: e4
+out_dir: /content/drive/MyDrive/wts/runs
+batch: 256
+budgets: [0, 1, 2, 4]
+data: {datasets: [nq, hotpotqa, musique], n: 500, seed: 0}
+retriever:
+  kind: e5
+  name: e5
+  index: /content/drive/MyDrive/wts/index/e5_ivfpq.index
+  corpus: /content/wiki18/wiki18_100w.jsonl
+  cache: /content/drive/MyDrive/wts/cache/e5.sqlite
+models:
+  - {tag: qwen2.5-7b-it, hf: Qwen/Qwen2.5-7B-Instruct, methods: [ircot, prompted_searchr1]}
+  - {tag: searchr1-7b,   hf: PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-7b-em-ppo, methods: [searchr1]}
+  - {tag: stepsearch-7b, hf: Zill1/StepSearch-7B-Base,                                methods: [stepsearch]}
+  - {tag: hiprag-7b,     hf: qualidea1217/Qwen2.5-7B-Instruct-GRPO-HiPRAG,            methods: [hiprag]}
+  - {tag: r1searcher-7b, hf: XXsongLALA/Qwen-2.5-7B-base-RAG-RL,                      methods: [r1searcher]}
+  - {tag: research-7b,   hf: agentrl/ReSearch-Qwen-7B-Instruct,                       methods: [research]}

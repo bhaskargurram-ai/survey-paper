@@ -1,0 +1,11 @@
+# Smoke test on Colab (any GPU, ~5 min): tiny model, toy corpus, toy questions.
+exp: smoke
+out_dir: /content/wts_smoke
+batch: 8
+data: {datasets: [toy]}
+retriever: {kind: toy}
+models:
+  - tag: qwen2.5-0.5b-it
+    hf: Qwen/Qwen2.5-0.5B-Instruct
+    methods: [closed_book, single_rag, ircot, flare@0.5, dragin_lite@1.0, prompted_searchr1]
+    engine_kwargs: {max_model_len: 4096, gpu_memory_utilization: 0.5}

@@ -1,0 +1,97 @@
+% =============================================================================
+% To Search or Not to Search: A Survey and Unified Benchmark of Retrieval and
+% Tool-Call Calibration, from Adaptive RAG to Agentic Search Agents
+%
+% Target: NeurIPS Datasets & Benchmarks track (arXiv preprint first).
+% Style file: the official neurips_2026.sty is NOT included in this repository.
+% See paper/README.md for how to drop it in. Until then this file falls back to
+% a plain article layout so the draft still compiles.
+% =============================================================================
+\documentclass{article}
+
+\IfFileExists{neurips_2026.sty}{%
+  % Official style. For the camera-ready / submission, change [preprint] to the
+  % option the D&B call specifies (check the 2026 CFP and the .sty header).
+  \usepackage[preprint]{neurips_2026}%
+}{%
+  \typeout{*** neurips_2026.sty not found: using fallback layout (see paper/README.md) ***}%
+  \usepackage[letterpaper,margin=1in]{geometry}%
+  \usepackage[numbers,sort&compress]{natbib}%
+}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{enumitem}
+
+% ---------------------------------------------------------------- theorem envs
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+
+% ---------------------------------------------------------------- macros
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\NumIncluded}{\todo{N}}          % filled from figures/prisma.json
+\newcommand{\NumScreened}{\todo{M}}
+\newcommand{\FreezeDate}{\todo{YYYY-MM-DD}}
+\newcommand{\Bench}{\textsc{SearchCal}}       % working name of the unified benchmark
+\newcommand{\act}[1]{\texttt{#1}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\1}{\mathbb{1}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\Known}{\mathsf{K}}
+\newcommand{\Fixable}{\mathsf{F}}
+\newcommand{\Hopeless}{\mathsf{H}}
+
+\title{To Search or Not to Search: A Survey and Unified Benchmark of\\
+Retrieval and Tool-Call Calibration, from Adaptive RAG to Agentic Search Agents}
+
+\author{%
+  \todo{Author Name}\\
+  \todo{Affiliation}\\
+  \texttt{\todo{email}}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Large language models increasingly decide for themselves whether to consult a retriever, a web search engine or a tool, and how many times to do so before answering. These decisions are calibration problems: searching when parametric knowledge already suffices wastes latency and money and can overwrite a correct answer with distracting evidence, while failing to search leaves hallucinations uncorrected. Research on the problem is fragmented across adaptive retrieval-augmented generation, RL-trained search agents, tool-use agents and abstention, each with its own metrics, retrievers and baselines. We present (i)~a PRISMA-2020 systematic review of \NumIncluded{} papers (2022--\FreezeDate) organized by a four-axis taxonomy of decision granularity, decision signal, learning paradigm and objective; (ii)~a decision-theoretic formalization that unifies the field's metrics, including model-relative oracle necessity labels and precise definitions of over-search, under-search and retrieval harm; and (iii)~\Bench{}, a unified benchmark and harness that re-evaluates representative methods under a fixed retriever, corpus and cost accounting, reporting accuracy--cost Pareto frontiers, over/under-search decompositions, retriever robustness, budget controllability, abstention under missing evidence and transfer to tool calling. \todo{one-sentence headline finding once E1--E6 are run.} Code, data, the extracted corpus and a living paper list are released.
+\end{abstract}
+
+\input{sections/01_introduction}
+\input{sections/02_formalization}
+\input{sections/03_taxonomy}
+\input{sections/04_a1_whether}
+\input{sections/05_a2_when}
+\input{sections/06_a3_how_much}
+\input{sections/07_a4_which_or_none}
+\input{sections/08_benchmarks_metrics}
+\input{sections/09_unified_study}
+\input{sections/10_open_problems}
+\input{sections/11_conclusion}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\newpage
+\appendix
+\input{sections/appendix_review_method}
+\input{sections/appendix_datasheet}
+
+\end{document}

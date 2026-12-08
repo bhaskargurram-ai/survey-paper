@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wts"
+version = "0.1.0"
+description = "To Search or Not to Search: a unified benchmark of retrieval and tool-call calibration"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy", "pandas", "pyyaml", "tqdm", "scikit-learn", "matplotlib",
+  "bm25s>=0.2", "huggingface_hub", "requests",
+]
+
+[project.optional-dependencies]
+gpu = ["vllm", "transformers", "torch", "sentence-transformers", "faiss-cpu"]
+bm25 = ["pyserini"]
+rl = ["peft", "transformers", "torch"]
+dev = ["pytest"]
+
+[project.scripts]
+wts-run = "wts.runner:main"
+wts-analyze = "wts.analysis:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
