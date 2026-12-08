@@ -43,6 +43,14 @@ else:
     !git -C /content/survey-paper pull -q
 %cd /content/survey-paper
 !pip install -q -e ".[gpu]"
+# make packages that register themselves through .pth files (e.g. nvidia-cutlass-dsl, needed by
+# vLLM 0.34) importable without restarting the runtime
+import site; [site.addsitedir(d) for d in site.getsitepackages()]
+try:
+    import cutlass  # noqa: F401
+except ImportError:
+    !pip install -q "nvidia-cutlass-dsl==4.8.0"
+    [site.addsitedir(d) for d in site.getsitepackages()]
 if _secret("HF_TOKEN"): os.environ["HF_TOKEN"] = _secret("HF_TOKEN")   # needed for gated Llama-3.1
 sys.path.insert(0, "/content/survey-paper/src")
 # run vLLM's engine in this process (Colab's spawned engine process tends to die silently)

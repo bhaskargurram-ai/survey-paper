@@ -95,6 +95,7 @@ class VLLMBackend(Backend):
         # Failed core proc(s): {}") and hides the real error. Running the engine in-process
         # avoids the spawn entirely and surfaces any real error in the notebook.
         os.environ.setdefault("VLLM_ENABLE_V1_MULTIPROCESSING", "0")
+        refresh_site_packages()
         from vllm import LLM
 
         cc = compute_capability()
@@ -263,6 +264,26 @@ class MockBackend(Backend):
         return res
 
 
+_VLLM_BROKEN: str | None = None   # set after a failed start; later loads go straight to HF
+
+
+def refresh_site_packages() -> None:
+    """Process .pth files of packages installed *after* the kernel started.
+
+    vLLM 0.34 imports ``cutlass`` from ``nvidia-cutlass-dsl``, which is only importable via a
+    ``.pth`` file. Python reads .pth files at start-up, so after ``pip install`` inside a
+    running Colab kernel ``import cutlass`` fails until the runtime restarts. Re-scanning the
+    site-packages directories fixes that without a restart.
+    """
+    import site
+
+    for d in site.getsitepackages() + [site.getusersitepackages()]:
+        try:
+            site.addsitedir(d)
+        except Exception:
+            pass
+
+
 _VLLM_ONLY = {"max_model_len", "gpu_memory_utilization", "max_logprobs", "enable_prefix_caching",
               "enforce_eager", "tensor_parallel_size", "swap_space", "kv_cache_dtype", "quantization"}
 
@@ -270,12 +291,18 @@ _VLLM_ONLY = {"max_model_len", "gpu_memory_utilization", "max_logprobs", "enable
 def load_backend(kind: str, model: str, fallback: bool = True, **kw) -> Backend:
     """``kind`` is "vllm", "hf" or "auto". With ``fallback`` a vLLM start-up failure
     falls back to the (slower) HF backend instead of stopping the notebook."""
+    global _VLLM_BROKEN
+    if kind in ("vllm", "auto") and _VLLM_BROKEN and fallback:
+        print(f"[wts] vLLM failed earlier in this session ({_VLLM_BROKEN}); using transformers. "
+              "Restart the runtime to retry vLLM.")
+        kind = "hf"
     if kind in ("vllm", "auto"):
         try:
             return VLLMBackend(model, **kw)
         except Exception as e:  # noqa: BLE001
             if not fallback:
                 raise
+            _VLLM_BROKEN = f"{type(e).__name__}: {str(e)[:120]}"
             import traceback
 
             print("[wts] vLLM failed to start; falling back to transformers (much slower).\n"
