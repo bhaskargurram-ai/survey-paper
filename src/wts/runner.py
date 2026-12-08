@@ -137,7 +137,7 @@ def run_config(cfg: dict, only_model=None, only_method=None, only_dataset=None, 
             continue
         log(f"== model {mcfg['tag']} ({mcfg['hf']})")
         llm = cfg.get("_llm_override") or build_llm(mcfg)
-        if retr is None and any(m != "closed_book" for m in methods) and rcfg:
+        if retr is None and not labels and any(m != "closed_book" for m in methods) and rcfg:
             retr = cfg.get("_retriever_override") or build_retriever(rcfg)
         for ds, exs in data.items():
             if only_dataset and ds != only_dataset:

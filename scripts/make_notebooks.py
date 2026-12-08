@@ -286,6 +286,7 @@ Cost: ~6 x 500 questions x 9 samples per model; about 5-10 min per 7B model on a
     code(r'''
 from wts.runner import load_config, run_config
 cfg = load_config("configs/e1_main.yaml")
+cfg.pop("retriever", None)       # labels are closed-book only: no retrieval index needed here
 run_config(cfg, labels=True)     # all models in the config; use only_model="..." to do one
 '''),
     code(r'''
