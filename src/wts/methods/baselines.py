@@ -11,8 +11,20 @@ from .base import Ctx, Method, Trajectory, fmt_docs_plain
 ANS_RE = re.compile(r"(?:so the answer is|the answer is|answer)\s*[:\-]?\s*(.+)", re.IGNORECASE)
 
 
+# Self-RAG reflection tokens. Text after "[Retrieval]"/"<paragraph>" is a hallucinated passage,
+# not the answer, so it is cut off before scoring (cover-match would otherwise credit it).
+_SELFRAG_CUT = re.compile(r"\[Retrieval\]|<paragraph>")
+_SELFRAG_TOK = re.compile(r"\[(No Retrieval|Utility:\d|Relevant|Irrelevant|Fully supported|Partially supported|"
+                          r"No support / Contradictory|Continue to Use Evidence)\]|</?paragraph>|</s>")
+
+
+def strip_selfrag(text: str) -> str:
+    t = _SELFRAG_CUT.split(text or "", maxsplit=1)[0]
+    return _SELFRAG_TOK.sub("", t)
+
+
 def clean_short(text: str) -> str:
-    t = (text or "").strip()
+    t = strip_selfrag(text).strip()
     t = re.sub(r"^(final )?answer\s*[:\-]\s*", "", t, flags=re.IGNORECASE)
     t = t.split("\n")[0].strip()
     return t.rstrip(".").strip()

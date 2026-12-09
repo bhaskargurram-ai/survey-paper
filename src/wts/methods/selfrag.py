@@ -29,7 +29,8 @@ _STRIP = re.compile(r"\[[^\]]*\]|</?paragraph>|</s>|<\|endoftext\|>")
 
 
 def strip_reflection(s: str) -> str:
-    return _STRIP.sub("", s or "").strip().split("\n")[0].strip()
+    s = re.split(r"\[Retrieval\]|<paragraph>", s or "", maxsplit=1)[0]   # the rest is a hallucinated passage
+    return _STRIP.sub("", s).strip().split("\n")[0].strip()
 
 
 def _group_probs(top: dict, names: list[str]) -> list[float] | None:
