@@ -74,16 +74,17 @@ def _install_tee(*_):
     if not isinstance(sys.stdout, _Tee): sys.stdout = _Tee(sys.stdout, _LOGF)
     if not isinstance(sys.stderr, _Tee): sys.stderr = _Tee(sys.stderr, _LOGF)
 if "_LOGF" not in globals():
-    # write locally (fast), copy to Drive every 60 s and after each cell: Drive only uploads closed files
+    # write locally (fast); every 5 min and after each cell, copy to Drive as a fresh file and rename it
+    # into place. (Drive defers uploading a file that keeps being rewritten in place.)
     import shutil, threading, time
     LOG = f"{LOG_DIR}/__NB___{datetime.datetime.now():%Y%m%d_%H%M%S}.log"
     _LOCAL_LOG = "/content/" + os.path.basename(LOG)
     _LOGF = open(_LOCAL_LOG, "a", buffering=1)
     def _sync_log(*_):
-        try: _LOGF.flush(); shutil.copyfile(_LOCAL_LOG, LOG)
-        except Exception: pass
+        try: _LOGF.flush(); shutil.copyfile(_LOCAL_LOG, LOG + ".tmp"); os.replace(LOG + ".tmp", LOG)
+        except Exception as e: sys.__stderr__.write(f"log sync to Drive failed: {e}\n")
     def _sync_loop():
-        while True: time.sleep(60); _sync_log()
+        while True: time.sleep(300); _sync_log()
     threading.Thread(target=_sync_loop, daemon=True).start()
     get_ipython().events.register("pre_run_cell", _install_tee)
     get_ipython().events.register("post_run_cell", _sync_log)

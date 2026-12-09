@@ -32,7 +32,7 @@ models:
   - tag: selfrag-7b
     hf: selfrag/selfrag_llama2_7b
     methods: [selfrag]
-    engine_kwargs: {max_logprobs: 32}
+    engine_kwargs: {max_logprobs: 32, tokenizer_base: NousResearch/Llama-2-7b-hf}   # Self-RAG has no tokenizer.json
   # ---- RL-trained search agents (closed_book on each checkpoint gives its own labels/gates) ----
   - {tag: searchr1-7b,   hf: PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-7b-em-ppo, methods: [closed_book, searchr1]}
   - {tag: zerosearch-7b, hf: Alibaba-NLP/ZeroSearch_wiki_V2_Qwen2.5_7B,               methods: [closed_book, zerosearch]}

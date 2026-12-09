@@ -107,6 +107,9 @@ class VLLMBackend(Backend):
 
         self.name = model
         max_model_len = min(max_model_len, native_context(model) or max_model_len)
+        base_tok = kw.pop("tokenizer_base", None)
+        if base_tok and "tokenizer" not in kw:
+            kw["tokenizer"] = rebuilt_tokenizer_dir(model, base_tok)
         self.llm = LLM(model=model, dtype=dtype, max_model_len=max_model_len,
                        gpu_memory_utilization=gpu_memory_utilization, max_logprobs=max_logprobs,
                        enable_prefix_caching=enable_prefix_caching, trust_remote_code=True, **kw)
@@ -300,7 +303,47 @@ def native_context(model: str) -> int | None:
         return None
 
 
-_VLLM_ONLY = {"max_model_len", "gpu_memory_utilization", "max_logprobs", "enable_prefix_caching",
+def rebuilt_tokenizer_dir(model: str, base: str) -> str:
+    """A fast tokenizer for ``model`` = ``base``'s tokenizer.json plus ``model``'s added tokens.
+
+    Self-RAG ships only a SentencePiece ``tokenizer.model``; converting it needs a protobuf
+    runtime newer than Colab's, which fails. Its vocabulary is Llama-2's 32,000 pieces plus the
+    reflection tokens in ``added_tokens.json``, so we rebuild it exactly from a Llama-2
+    tokenizer.json and check every added token lands on its original id.
+    """
+    import json
+    import os
+
+    from huggingface_hub import hf_hub_download
+    from tokenizers import AddedToken
+    from transformers import AutoTokenizer
+
+    out = f"/tmp/wts_tok/{model.replace('/', '__')}"
+    if os.path.exists(os.path.join(out, "tokenizer.json")):
+        return out
+    tok = AutoTokenizer.from_pretrained(base)
+    try:
+        added = json.load(open(hf_hub_download(model, "added_tokens.json")))
+    except Exception:
+        added = {}
+    vocab = tok.get_vocab()
+    for t, i in sorted(added.items(), key=lambda x: x[1]):
+        if t in vocab:
+            assert vocab[t] == i, f"{t}: id {vocab[t]} in base, {i} in {model}"
+            continue
+        assert i == len(tok), f"{t}: expected id {i}, next free id is {len(tok)}"
+        # not "special": vLLM strips special tokens from output text, and Self-RAG reads them there
+        tok.add_tokens([AddedToken(t, special=False, normalized=False)])
+    for t, i in added.items():
+        assert tok.convert_tokens_to_ids(t) == i, (t, i)
+    if tok.pad_token is None and "<pad>" in added:
+        tok.pad_token = "<pad>"
+    tok.save_pretrained(out)
+    print(f"[wts] rebuilt tokenizer for {model} from {base} (+{len(added)} added tokens) -> {out}")
+    return out
+
+
+_VLLM_ONLY = {"tokenizer_base", "tokenizer", "max_model_len", "gpu_memory_utilization", "max_logprobs", "enable_prefix_caching",
               "enforce_eager", "tensor_parallel_size", "swap_space", "kv_cache_dtype", "quantization"}
 
 
