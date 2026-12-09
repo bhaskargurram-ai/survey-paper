@@ -125,7 +125,14 @@ def run_method(method_name, examples, ctx: Ctx, path: str, batch: int = 256, met
         log(f"  {method_name}: {min(i + batch, len(todo))}/{len(todo)} ({time.time() - t0:.0f}s)")
 
 
-def run_config(cfg: dict, only_model=None, only_method=None, only_dataset=None, labels=False, log=print):
+def run_config(cfg: dict, only_model=None, only_method=None, only_dataset=None, labels=False, log=print,
+               isolate: bool = True):
+    """Run every (model, dataset, method) in ``cfg``; resumable.
+
+    With ``isolate`` (default) each model runs in its own Python subprocess. vLLM does not
+    reliably give GPU memory back inside one process, so the second model would run out of
+    memory; a fresh process per model also picks up packages upgraded after the kernel started.
+    """
     data = load_data(cfg["data"])
     rcfg = cfg.get("retriever")
     retr = None
@@ -139,12 +146,16 @@ def run_config(cfg: dict, only_model=None, only_method=None, only_dataset=None, 
         if labels and not cfg.get("_llm_override") and _labels_done(cfg, mcfg, data, only_dataset):
             log(f"== model {mcfg['tag']}: labels already complete, skipping")
             continue
+        if isolate and not cfg.get("_llm_override") and not cfg.get("_retriever_override"):
+            if not _run_isolated(cfg, mcfg, only_method, only_dataset, labels, log):
+                skipped.append(mcfg["tag"])
+            continue
         log(f"== model {mcfg['tag']} ({mcfg['hf']})")
         try:
             llm = cfg.get("_llm_override") or build_llm(mcfg)
         except Exception as e:  # e.g. gated repo without access: skip this model, keep the run going
             log(f"!! could not load {mcfg['tag']} ({mcfg['hf']}): {type(e).__name__}: {str(e)[:300]}")
-            log("   skipping it; fix access and re-run this cell, finished work is not redone")
+            log("   skipping it; fix the cause and re-run this cell, finished work is not redone")
             skipped.append(mcfg["tag"])
             _cleanup_gpu()
             continue
@@ -177,6 +188,38 @@ def run_config(cfg: dict, only_model=None, only_method=None, only_dataset=None, 
     if skipped:
         log(f"!! skipped models (could not load): {', '.join(skipped)}")
     return skipped
+
+
+def _run_isolated(cfg, mcfg, only_method, only_dataset, labels, log) -> bool:
+    import subprocess
+    import sys
+    import tempfile
+
+    with tempfile.NamedTemporaryFile("w", suffix=".yaml", delete=False) as f:
+        yaml.safe_dump({k: v for k, v in cfg.items() if not k.startswith("_")}, f)
+    cmd = [sys.executable, "-u", "-m", "wts.runner", "--config", f.name, "--only-model", mcfg["tag"]]
+    if only_method:
+        cmd += ["--only-method", only_method]
+    if only_dataset:
+        cmd += ["--only-dataset", only_dataset]
+    if labels:
+        cmd.append("--labels")
+    env = dict(os.environ)
+    src = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    env["PYTHONPATH"] = src + os.pathsep + env.get("PYTHONPATH", "")
+    env.setdefault("VLLM_ENABLE_V1_MULTIPROCESSING", "0")
+    p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1, env=env)
+    out_lines = []
+    for line in p.stdout:
+        line = line.rstrip("\n")
+        log(line)
+        out_lines.append(line)
+    rc = p.wait()
+    os.unlink(f.name)
+    if rc != 0:
+        log(f"!! {mcfg['tag']} subprocess exited with code {rc}; skipping it (re-run to retry, finished work is kept)")
+        return False
+    return not any(l.startswith(f"!! could not load {mcfg['tag']}") for l in out_lines)
 
 
 def _labels_done(cfg, mcfg, data, only_dataset=None) -> bool:
@@ -242,7 +285,7 @@ def main(argv=None):
     ap.add_argument("--suffix")
     a = ap.parse_args(argv)
     cfg = load_config(a.config, a.retriever_variant, out_dir=a.out_dir, max_calls=a.max_calls, suffix=a.suffix)
-    run_config(cfg, a.only_model, a.only_method, a.only_dataset, a.labels)
+    run_config(cfg, a.only_model, a.only_method, a.only_dataset, a.labels, isolate=False)
 
 
 if __name__ == "__main__":
