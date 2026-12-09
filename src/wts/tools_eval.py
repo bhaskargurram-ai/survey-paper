@@ -143,3 +143,34 @@ def summarize_tools(rows: list[dict]) -> dict:
     out["auroc_p_need"] = auroc([r["p_need"] for r in rows], y)
     out["auroc_inv_verbal_conf"] = auroc([1 - r["verbal_conf_no_tool"] for r in rows], y)
     return out
+
+
+def main(argv=None):
+    """One model per process (vLLM does not free GPU memory in-process):
+    python -m wts.tools_eval --hf Qwen/Qwen2.5-7B-Instruct --out DIR"""
+    import argparse
+    import os
+
+    from .llm import gpu_dtype, load_backend
+    from .utils import write_jsonl
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--hf", required=True)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--n", type=int, default=1000)
+    a = ap.parse_args(argv)
+    todo = [(name, f"{a.out}/{name}.jsonl") for name in ("when2call", "bfcl_irrelevance")]
+    todo = [(n, p) for n, p in todo if not os.path.exists(p)]
+    if not todo:
+        print("already done:", a.out)
+        return
+    llm = load_backend("vllm", a.hf, dtype=gpu_dtype(), max_model_len=8192)
+    data = {"when2call": lambda: load_when2call(n=a.n), "bfcl_irrelevance": load_bfcl_irrelevance}
+    for name, path in todo:
+        rows = run_tool_eval(llm, data[name]())
+        write_jsonl(path, rows)
+        print(name, summarize_tools(rows))
+
+
+if __name__ == "__main__":
+    main()

@@ -568,21 +568,20 @@ When2Call (NVIDIA) and BFCL v4 irrelevance. We measure over-calling, under-calli
 """),
     SETUP,
     code(r'''
-import pandas as pd, os
-from wts.llm import VLLMBackend, gpu_dtype
-from wts.tools_eval import load_when2call, load_bfcl_irrelevance, run_tool_eval, summarize_tools
-from wts.utils import write_jsonl
-w2c, bfcl = load_when2call(n=1000), load_bfcl_irrelevance()
+import pandas as pd, os, subprocess, sys
+from wts.tools_eval import summarize_tools
+from wts.utils import read_jsonl
 MODELS = {"qwen2.5-7b-it": "Qwen/Qwen2.5-7B-Instruct", "llama3.1-8b-it": "meta-llama/Llama-3.1-8B-Instruct",
           "searchr1-7b": "PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-7b-em-ppo"}
-res = []
-for tag, hf in MODELS.items():
-    llm = VLLMBackend(hf, dtype=gpu_dtype(), max_model_len=8192)
-    for name, items in [("when2call", w2c), ("bfcl_irrelevance", bfcl)]:
-        rows = run_tool_eval(llm, items)
-        write_jsonl(f"{DRIVE}/runs/e6/{tag}/{name}.jsonl", rows)
-        res.append({"model": tag, "data": name, **summarize_tools(rows)})
-    del llm; import gc, torch; gc.collect(); torch.cuda.empty_cache()
+for tag, hf in MODELS.items():   # one process per model so each one gets the whole GPU; finished models are skipped
+    out = f"{DRIVE}/runs/e6/{tag}"
+    p = subprocess.Popen([sys.executable, "-u", "-m", "wts.tools_eval", "--hf", hf, "--out", out],
+                         stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    for line in p.stdout: print(line, end="")
+    print(tag, "exit code", p.wait())
+res = [{"model": tag, "data": name, **summarize_tools(list(read_jsonl(f"{DRIVE}/runs/e6/{tag}/{name}.jsonl")))}
+       for tag in MODELS for name in ("when2call", "bfcl_irrelevance")
+       if os.path.exists(f"{DRIVE}/runs/e6/{tag}/{name}.jsonl")]
 pd.DataFrame(res).round(3)
 '''),
 ])
