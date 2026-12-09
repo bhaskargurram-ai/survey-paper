@@ -106,6 +106,7 @@ class VLLMBackend(Backend):
             kw.setdefault("enforce_eager", True)
 
         self.name = model
+        max_model_len = min(max_model_len, native_context(model) or max_model_len)
         self.llm = LLM(model=model, dtype=dtype, max_model_len=max_model_len,
                        gpu_memory_utilization=gpu_memory_utilization, max_logprobs=max_logprobs,
                        enable_prefix_caching=enable_prefix_caching, trust_remote_code=True, **kw)
@@ -284,6 +285,21 @@ def refresh_site_packages() -> None:
             pass
 
 
+def native_context(model: str) -> int | None:
+    """The model's trained context length from its config.json (e.g. 4096 for Llama-2 based Self-RAG)."""
+    try:
+        import json
+
+        from huggingface_hub import hf_hub_download
+
+        cfg = json.load(open(hf_hub_download(model, "config.json")))
+        cfg = cfg.get("text_config", cfg)
+        n = cfg.get("max_position_embeddings")
+        return int(n) if n else None
+    except Exception:
+        return None
+
+
 _VLLM_ONLY = {"max_model_len", "gpu_memory_utilization", "max_logprobs", "enable_prefix_caching",
               "enforce_eager", "tensor_parallel_size", "swap_space", "kv_cache_dtype", "quantization"}
 
@@ -302,7 +318,8 @@ def load_backend(kind: str, model: str, fallback: bool = True, **kw) -> Backend:
         except Exception as e:  # noqa: BLE001
             if not fallback:
                 raise
-            _VLLM_BROKEN = f"{type(e).__name__}: {str(e)[:120]}"
+            if not isinstance(e, ValueError):   # config/validation errors are per-model, not a broken vLLM
+                _VLLM_BROKEN = f"{type(e).__name__}: {str(e)[:120]}"
             import traceback
 
             print("[wts] vLLM failed to start; falling back to transformers (much slower).\n"

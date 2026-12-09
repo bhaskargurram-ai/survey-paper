@@ -43,6 +43,7 @@ else:
     !git -C /content/survey-paper pull -q
 %cd /content/survey-paper
 !pip install -q -e ".[gpu]"
+!pip install -q -U "protobuf>=7.36.1"   # transformers' sentencepiece conversion (Llama-2 / Self-RAG tokenizer) needs it
 # make packages that register themselves through .pth files (e.g. nvidia-cutlass-dsl, needed by
 # vLLM 0.34) importable without restarting the runtime
 import site; [site.addsitedir(d) for d in site.getsitepackages()]
@@ -73,9 +74,19 @@ def _install_tee(*_):
     if not isinstance(sys.stdout, _Tee): sys.stdout = _Tee(sys.stdout, _LOGF)
     if not isinstance(sys.stderr, _Tee): sys.stderr = _Tee(sys.stderr, _LOGF)
 if "_LOGF" not in globals():
+    # write locally (fast), copy to Drive every 60 s and after each cell: Drive only uploads closed files
+    import shutil, threading, time
     LOG = f"{LOG_DIR}/__NB___{datetime.datetime.now():%Y%m%d_%H%M%S}.log"
-    _LOGF = open(LOG, "a", buffering=1)
+    _LOCAL_LOG = "/content/" + os.path.basename(LOG)
+    _LOGF = open(_LOCAL_LOG, "a", buffering=1)
+    def _sync_log(*_):
+        try: _LOGF.flush(); shutil.copyfile(_LOCAL_LOG, LOG)
+        except Exception: pass
+    def _sync_loop():
+        while True: time.sleep(60); _sync_log()
+    threading.Thread(target=_sync_loop, daemon=True).start()
     get_ipython().events.register("pre_run_cell", _install_tee)
+    get_ipython().events.register("post_run_cell", _sync_log)
 _install_tee()
 print("this session's full log is saved to", LOG, "| results go to", f"{DRIVE}/runs")
 ''')
