@@ -1,0 +1,40 @@
+boot Thu Dec 10 22:25:40 UTC 2026 pod=wts-screen
+[notice] To update, run: python -m pip install --upgrade pip
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: python -m pip install --upgrade pip
+seed records 179
+  totalResults=201 (fetching up to 201)
+[Q6_rl_search_cost] 201 records
+wrote 1558 unique records to data/raw/arxiv.csv
+  "unique_not_in_seed": 1457
+}
+wrote 1636 unique records to data/merged.csv
+{"object":"list","data":[{"id":"Qwen/Qwen2.5-32B-Instruct-AWQ","object":"model","created":1796941918,"owned_by":"vllm","root":"Qwen/Qwen2.5-32B-Instruct-AWQ","parent":null,"max_model_len":8192,"permission":[{"id":"modelperm-8253eb77b1ec45a6","object":"model_permission","created":1796941918,"allow_create_engine":false,"allow_sampling":true,"allow_logprobs":true,"allow_search_indices":false,"allow_view":true,"allow_fine_tuning":false,"organization":"*","group":null,"is_blocking":false}]}]}  1200/1636
+  1225/1636
+  1250/1636
+  1275/1636
+  1300/1636
+  1325/1636
+  1350/1636
+  1375/1636
+  1400/1636
+  1425/1636
+  1450/1636
+  1475/1636
+  1500/1636
+  1525/1636
+  1550/1636
+  1575/1636
+  1600/1636
+  1625/1636
+  1636/1636
+wrote /workspace/pub/screen_llm.csv: {"exclude": 1286, "maybe": 243, "include": 107}
+total 5568
+drwxr-xr-x 2 root root     152 Dec 10 22:50 .
+drwxr-xr-x 1 root root      41 Dec 10 22:25 ..
+-rw-r--r-- 1 root root    1250 Dec 10 22:50 log.txt
+-rw-r--r-- 1 root root 2827502 Dec 10 22:29 merged.csv
+-rw-r--r-- 1 root root      10 Dec 10 22:31 phase
+-rw-r--r-- 1 root root  569145 Dec 10 22:50 screen_llm.csv
+-rw-r--r-- 1 root root 1310930 Dec 10 22:50 screen_llm.csv.cache.jsonl
+-rw-r--r-- 1 root root  170904 Dec 10 22:50 vllm.log
