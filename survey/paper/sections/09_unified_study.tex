@@ -1,29 +1,92 @@
 \section{Unified Empirical Study: \Bench{}}
 \label{sec:study}
 
-\Bench{} re-evaluates representative methods from each taxonomy cell under a single configuration $\theta$: fixed base models \todo{e.g.\ Qwen2.5-3B/7B-Instruct, Llama-3.1-8B-Instruct}, a fixed retriever \todo{BM25 and E5 over the Wikipedia-2018 dump}, fixed $k$, prompts and decoding, and identical cost accounting. All runs are reproducible from the released Colab notebooks. \todo{Link repo and notebooks.}
+\Bench{} re-evaluates representative methods from each taxonomy cell under a single configuration $\theta$: fixed readers (Qwen2.5-7B-Instruct and Llama-3.1-8B-Instruct for the prompted and training-free methods; each trained agent runs on its own released checkpoint), a fixed corpus (the Wikipedia-2018 dump, 21M passages) with a fixed default retriever (E5-base-v2, IVF-PQ index with exact re-ranking), greedy decoding, the prompts released with each method, and identical cost accounting (search calls and generated plus prompt tokens per question). All runs are reproducible from the released notebooks. \todo{Link repo and notebooks.}
 
-\paragraph{Datasets.} \todo{Single-hop: NQ, TriviaQA, PopQA; multi-hop: HotpotQA, 2WikiMultiHopQA, MuSiQue, Bamboogle; necessity-labelled: RetrievalQA-style; unanswerable / missing-evidence split for E5; tool split for E6. Fixed evaluation subsets (e.g.\ 1{,}000 questions each) with released oracle labels.}
+\paragraph{Datasets.} Single-hop: NQ, TriviaQA and PopQA; multi-hop: HotpotQA, 2WikiMultiHopQA and MuSiQue. Each contributes a fixed random subset of 500 questions (seed 0). E5 additionally uses OverSearchQA (1{,}188 questions, about half unanswerable) and a 300-question gold-removed split of NQ and PopQA (\S\ref{sec:e5}).
 
-\paragraph{Methods.} \todo{Never / always retrieve; A1: popularity gate, SKR-style self-knowledge, uncertainty thresholds, Adaptive-RAG classifier, probe; A2: FLARE, DRAGIN, SeaKR, IRCoT, Self-RAG (released checkpoint); A3: Search-R1 checkpoints and efficiency variants with released weights; A4: tool-use baselines. Only methods with code or reproducible prompts.}
+\paragraph{Methods.} Never retrieve (closed book) and always retrieve (one call, top-$k$ passages); A1 gates on top of the closed-book answer: random, popularity (PopQA only), verbal confidence, mean token log-probability, negative entropy, minimum token probability, self-consistency, a ``do you need to search?'' prompt, a linear probe on hidden states, and an oracle that searches exactly on the questions the reader does not know; an Adaptive-RAG-style complexity router; A2: FLARE, a re-implementation of DRAGIN's trigger (DRAGIN-lite), IRCoT and Self-RAG (released 7B checkpoint); A3: a prompted Search-R1-style agent on the base readers and seven released RL-trained search agents (Search-R1, R1-Searcher, ReSearch, ASearcher, StepSearch, ZeroSearch, HiPRAG). Gate thresholds are chosen by two-fold cross-fitting to maximise $U_\lambda$ with $\lambda=0.1$ (Eq.~\ref{eq:utility}).
+
+\paragraph{Metrics.} The main accuracy metric is cover match (a gold answer string occurs in the normalised prediction); exact match (EM) is reported alongside it. Over-search rate (OSR), under-search rate (USR) and harm rate (HR) follow Definition~\ref{def:failures}, using reader-relative oracle labels from eight closed-book samples at $T{=}1$: a question is \Known{} if at least six samples are correct and unknown if at most two are. Every agent is labelled with its own checkpoint. Paired bootstrap tests (10{,}000 resamples) compare methods on identical questions.
+
+\input{tables/e1_main}
 
 \subsection*{E1: Leaderboard and Pareto frontiers}
-\todo{Accuracy vs.\ calls/tokens/latency; frontier per method by sweeping thresholds; RNG and frontier AUC; table + figure.}
+\label{sec:e1}
+
+Table~\ref{tab:e1-main} reports the macro-averaged results; Figure~\ref{fig:pareto} shows accuracy against search calls per question.
+
+\paragraph{Trained agents help on multi-hop questions, not on single-hop ones.} The RL-trained agents beat single-shot retrieval on multi-hop questions by a wide margin (0.33--0.37 against 0.21 for always-retrieve with the Qwen reader; ZeroSearch, at 0.26, is the exception). On single-hop questions none does better than one retrieval call (0.48--0.54 against 0.54). The paired bootstrap confirms the split: Search-R1 versus one-call retrieval on the same Qwen backbone is $-0.022$ on NQ ($p{=}0.23$) and $+0.118$ on HotpotQA ($p{<}0.001$). The extra 1.5--2 search calls these agents spend per question buy accuracy only when the question needs composition.
+
+\paragraph{The oracle gate shows large headroom for calibration.} Searching only on the questions the reader does not know lifts accuracy over always-retrieve by 5--6 points (Qwen 0.42 vs.\ 0.37; Llama 0.45 vs.\ 0.39) while spending 0.55--0.62 calls per question instead of 1. With Llama-3.1-8B, the oracle-gated reader using a single call matches the best trained agents at about one fifth of their search calls. Retrieval is therefore not only wasted on \Known{} questions; it actively harms them.
+
+\paragraph{Training-free gates are not better than a random gate.} All uncertainty gates halve the number of calls relative to always-retrieve at a cost of at most two accuracy points, but a random gate at the same call rate does nearly as well: with Qwen every gate lands at 0.36 accuracy, as does the random gate, and with Llama the best gate (mean log-probability, 0.39) is 2 points above random. The gates do differ in \emph{which} questions they skip: verbal confidence and the probe have lower harm rates (0.19--0.21 for Qwen) than the random gate (0.25), but this does not translate into higher accuracy. The areas under the accuracy--calls frontiers tell the same story: every signal is within 0.02 of the random gate and 0.01--0.05 below the oracle.
+
+\paragraph{Adaptive A2 methods are not cheaper.} FLARE and DRAGIN-lite are designed to retrieve only when generation is uncertain, yet with Llama they fire on every question and make more than five calls per question; with Qwen they skip some searches but lose 2--4 points of accuracy relative to always-retrieve.
+
+\paragraph{Answer format confounds leaderboards.} HiPRAG tops the cover-match table but answers in full sentences (48 words on average against 2--4 for the other agents), so its EM is 0.00 and its cover-match score is inflated by long outputs. We report it for completeness and exclude it from the claims above. Self-RAG has the same problem to a lesser degree (EM 0.12). Leaderboards that use only cover match or only EM can reverse the ranking of agents with different output conventions; we recommend reporting both, together with answer length.
+
+\begin{figure}[t]
+  \centering
+  \IfFileExists{figures/pareto_nq.pdf}{\includegraphics[width=0.49\linewidth]{figures/pareto_nq.pdf}}{\fbox{pareto\_nq.pdf}}\hfill
+  \IfFileExists{figures/pareto_hotpotqa.pdf}{\includegraphics[width=0.49\linewidth]{figures/pareto_hotpotqa.pdf}}{\fbox{pareto\_hotpotqa.pdf}}
+  \caption{Accuracy against search calls per question on NQ (left) and HotpotQA (right), E5 retriever. Gate curves sweep the threshold; agents are single points. The remaining four datasets are in the appendix.}
+  \label{fig:pareto}
+\end{figure}
 
 \subsection*{E2: Over-/under-search decomposition}
-\todo{OSR, USR, HR, RH per method and dataset using the oracle partition $\Known/\Fixable/\Hopeless$; necessity AUROC for score-based methods.}
+\label{sec:e2}
+
+\paragraph{Trained agents never skip a search.} The OSR column of Table~\ref{tab:e1-main} is 0.96--1.00 for every trained agent and for every multi-step prompted method with Llama: they search on essentially every question the model already knows. None of the RL objectives we evaluate has learned to answer from memory, including HiPRAG, whose reward explicitly penalises unnecessary searches. The cost is not only latency: 13--29\% of the questions an agent answers correctly closed-book become wrong after it searches (HR). Only the gates and the router trade OSR against USR at all (Figure~\ref{fig:overunder}), and none of them reaches the oracle's combination of near-zero OSR and USR of about 0.2.
+
+\begin{figure}[t]
+  \centering
+  \IfFileExists{figures/over_under.pdf}{\includegraphics[width=0.7\linewidth]{figures/over_under.pdf}}{\fbox{over\_under.pdf}}
+  \caption{Over-search rate (searching on \Known{} questions) and under-search rate (not searching on unknown questions) per method, macro-averaged over the six datasets.}
+  \label{fig:overunder}
+\end{figure}
+
+\input{tables/e3_retrievers}
 
 \subsection*{E3: Retriever robustness}
-\todo{Swap BM25 $\leftrightarrow$ dense $\leftrightarrow$ noisy/adversarial corpus; do decisions adapt when $p_1$ drops? Change in HR and OSR.}
+\label{sec:e3}
+
+Table~\ref{tab:e3} swaps the retriever under fixed policies. Every method loses accuracy with BM25 relative to E5 (by up to 7 points), and every method loses 3--7 points when half of the E5 passages are replaced by topical distractors. The policies barely react: agents issue at most 0.2 additional calls per question under degraded retrieval, and IRCoT issues fewer. In terms of the decision model of \S\ref{sec:formal}, a lower retrieval success probability $p_1$ should shift the optimal policy either towards more calls (to compensate) or towards fewer (when search stops paying off); neither shift appears. The policies decide how much to search largely independently of whether search is working.
+
+\input{tables/e4_budget}
 
 \subsection*{E4: Budget controllability}
-\todo{For methods that accept a budget or threshold: requested vs.\ realised calls; violation rate; accuracy at matched budget.}
+\label{sec:e4}
+
+Hard caps on the number of search calls are always respected (Table~\ref{tab:e4}), and they cost little: two calls recover 94--98\% of the accuracy at $B{=}4$ for every method (Figure~\ref{fig:budget}). The first call is worth the most (for example +0.15 for Search-R1), and the step from two to four calls adds at most 0.03. Agents spend 2.0--2.8 calls when allowed four; capping them at two removes 10--30\% of those calls at a cost of at most two accuracy points. Budgets are therefore an effective and simple control knob for these agents, even though none of them was trained with one.
+
+\begin{figure}[t]
+  \centering
+  \IfFileExists{figures/budget_hotpotqa.pdf}{\includegraphics[width=0.49\linewidth]{figures/budget_hotpotqa.pdf}}{\fbox{budget\_hotpotqa.pdf}}\hfill
+  \IfFileExists{figures/budget_musique.pdf}{\includegraphics[width=0.49\linewidth]{figures/budget_musique.pdf}}{\fbox{budget\_musique.pdf}}
+  \caption{Accuracy against the cap on search calls on HotpotQA (left) and MuSiQue (right).}
+  \label{fig:budget}
+\end{figure}
+
+\input{tables/e5_abstention}
 
 \subsection*{E5: Missing evidence and abstention}
-\todo{Questions whose evidence is removed from the corpus; does the policy search, then abstain? Coverage--risk curves; $\mu$-weighted utility.}
+\label{sec:e5}
+
+When the answer is not in the corpus, the right decision is to search, find nothing, and abstain. Table~\ref{tab:e5} shows that search agents almost never do this. On the unanswerable half of OverSearchQA every agent and every multi-step method has an abstention F1 of at most 0.13, against 0.69--0.70 for the closed-book reader, one-call retrieval and the router, which were all given the same option to answer ``I don't know''. Agents instead spend 1--4 search calls per unanswerable question and then answer anyway. Removing every gold-containing passage from the corpus gives the same picture: agents keep searching (1.7--2.3 calls) and still answer, and the 10--17\% of questions they get right are presumably answered from parametric memory. The trained agents' prompts do not mention abstention, so part of the gap reflects their training format rather than a lack of capability; however, the prompted agent and IRCoT received the abstention instruction and still abstain on at most 7\% of unanswerable questions. Multi-step search appears to commit the model to producing an answer.
 
 \subsection*{E6: Transfer to tool calling}
 \todo{Apply retrieval-necessity signals to a tool-necessity split; over-calling rate.}
 
 \subsection*{E7 (optional): Small efficiency-aware RL}
 \todo{GRPO on a 1.5--3B model with reward $U_{\lambda,\mu}$ for several $\lambda$; compare against training-free gates at matched cost.}
+
+\subsection*{Summary of findings}
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+  \item Most RL-trained search agents improve multi-hop QA by 12--16 points over single-shot retrieval but give no gain on single-hop QA, while spending 2--3 calls per question.
+  \item Search calibration has large headroom: an oracle gate gains 5--6 points over always-retrieve with 38--45\% fewer calls, yet current training-free uncertainty signals are within two points of a random gate.
+  \item Every trained agent over-searches on essentially all questions it already knows, and searching turns 13--29\% of its own correct closed-book answers into wrong ones.
+  \item Search policies do not adapt to retriever quality, and they do not abstain when evidence is missing.
+  \item Hard budgets are an effective control: two calls recover 94--98\% of four-call accuracy.
+  \item Answer-format differences can reorder leaderboards; report EM, cover match and answer length together.
+\end{enumerate}

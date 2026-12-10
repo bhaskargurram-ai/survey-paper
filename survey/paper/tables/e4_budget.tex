@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\small
+\caption{E4: accuracy under a hard cap $B$ on search calls (NQ, HotpotQA, MuSiQue; 500 questions each). No run exceeded its cap. The last column gives the share of the $B{=}4$ accuracy already reached with two calls.}
+\label{tab:e4}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrr}
+\toprule
+Method & $B{=}0$ & $B{=}1$ & $B{=}2$ & $B{=}4$ & Calls@4 & Acc@2 / Acc@4 \\
+\midrule
+HiPRAG$^\dagger$ & 0.24 & 0.40 & 0.47 & 0.49 & 2.00 & 98\% \\
+ReSearch & 0.19 & 0.28 & 0.36 & 0.38 & 2.76 & 95\% \\
+R1-Searcher & 0.18 & 0.28 & 0.35 & 0.37 & 2.22 & 94\% \\
+Search-R1 & 0.17 & 0.32 & 0.36 & 0.37 & 2.58 & 96\% \\
+StepSearch & 0.19 & 0.27 & 0.34 & 0.36 & 2.17 & 96\% \\
+Prompted agent (Qwen) & 0.17 & 0.29 & 0.31 & 0.31 & 1.40 & 101\% \\
+IRCoT (Qwen) & 0.12 & 0.28 & 0.29 & 0.30 & 3.29 & 97\% \\
+\bottomrule
+\end{tabular}}
+\end{table}
