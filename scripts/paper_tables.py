@@ -146,7 +146,30 @@ def e5():
           "tab:e5")
 
 
+def e6():
+    f = os.path.join(RES, "e6", "summary.csv")
+    if not os.path.exists(f):
+        return
+    df = pd.read_csv(f)
+    w = df[df.data == "when2call"].set_index("model"); b = df[df.data == "bfcl_irrelevance"].set_index("model")
+    names = {**{k: v for k, v in MODEL.items()},
+             **{f"{a}-7b": n for a, n in AGENT.items()}}
+    rows = []
+    for m in w.sort_values("over_calling").index:
+        r = w.loc[m]
+        rows.append(f"{names.get(m, m)} & {f3(r.call_rate)} & {f3(r.over_calling)} & {f3(r.under_calling)} & "
+                    f"{f3(r.decision_acc)} & {f3(b.loc[m].over_calling)} & {f3(r.auroc_p_need)} & "
+                    f"{f3(r.auroc_inv_verbal_conf)} & {f3(r.e2_over_search)}")
+    write("e6_tools.tex", "Model & Call rate & Over-call & Under-call & Dec.\\ acc & BFCL over-call & AUROC $P$(need) & "
+          "AUROC verbal & E2 OSR", rows, "lrrrrrrrr",
+          "E6: tool-call decisions. When2Call (1{,}000 requests; a tool call is correct for 36\\%, the rest need a "
+          "clarifying question or a refusal) and BFCL v4 irrelevance (240 requests where no provided function applies). "
+          "Over-call: share of requests that should not trigger a call but do; AUROC: how well each signal, "
+          "elicited separately, ranks requests that need a tool above those that do not. "
+          "Dec.\\ acc: accuracy of the binary call/no-call decision (never calling scores 0.64). E2 OSR: the model's over-search rate from Table~\\ref{tab:e1-main} (prompted agent for the two instruction-tuned readers).", "tab:e6")
+
+
 if __name__ == "__main__":
     os.makedirs(TAB, exist_ok=True)
-    e1(); e3(); e4(); e5()
+    e1(); e3(); e4(); e5(); e6()
     print(sorted(os.listdir(TAB)))

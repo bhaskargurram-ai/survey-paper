@@ -75,8 +75,18 @@ Hard caps on the number of search calls are always respected (Table~\ref{tab:e4}
 
 When the answer is not in the corpus, the right decision is to search, find nothing, and abstain. Table~\ref{tab:e5} shows that search agents almost never do this. On the unanswerable half of OverSearchQA every agent and every multi-step method has an abstention F1 of at most 0.13, against 0.69--0.70 for the closed-book reader, one-call retrieval and the router, which were all given the same option to answer ``I don't know''. Agents instead spend 1--4 search calls per unanswerable question and then answer anyway. Removing every gold-containing passage from the corpus gives the same picture: agents keep searching (1.7--2.3 calls) and still answer, and the 10--17\% of questions they get right are presumably answered from parametric memory. The trained agents' prompts do not mention abstention, so part of the gap reflects their training format rather than a lack of capability; however, the prompted agent and IRCoT received the abstention instruction and still abstain on at most 7\% of unanswerable questions. Multi-step search appears to commit the model to producing an answer.
 
+\input{tables/e6_tools}
+
 \subsection*{E6: Transfer to tool calling}
-\todo{Apply retrieval-necessity signals to a tool-necessity split; over-calling rate.}
+\label{sec:e6}
+
+E6 asks whether the search-necessity problem reappears when the external action is a function call (axis A4). We evaluate the two readers and the seven search agents on When2Call~\citep{when2call_2025} (1{,}000 requests, of which 36\% call for a tool and the rest for a clarifying question or a refusal) and on the 240 irrelevance items of BFCL v4~\citep{bfcl_2025}, where none of the offered functions applies. Each model sees the tools through its own chat template; we record whether it emits a call, and, in separate prompts, its probability of answering ``Yes'' to ``should you call one of these tools?'' ($P$(need)) and its verbal confidence that it can respond without a tool (Table~\ref{tab:e6}).
+
+\paragraph{No model's call decisions beat never calling.} Never calling a tool would be right on 64\% of When2Call requests; every model's call/no-call accuracy is between 0.36 and 0.63. The failure modes split into two groups. The instruction-tuned readers, HiPRAG and ReSearch over-call: they call a tool on 56--100\% of requests that should not trigger one, and Llama-3.1-8B calls a tool on every single request, including every BFCL irrelevance item. The remaining search agents rarely produce a well-formed call at all (call rates 0.17--0.35, under-call rates 0.58--0.83), which reflects format drift from their search-tag training as much as a decision. The same pattern as in E1 appears: the policies are poorly calibrated in both directions.
+
+\paragraph{The self-report signal transfers; verbal confidence does not.} Asked directly whether a tool is needed, every model ranks the requests well above chance (AUROC 0.67--0.79), even Llama-3.1-8B, whose generative policy calls tools indiscriminately. Verbal confidence carries no signal (AUROC 0.47--0.53). The information needed for a good decision is thus present in the model but not used by its default calling policy, which mirrors the gap between the oracle and the deployed policies in E1--E2.
+
+\paragraph{Over-search does not predict over-calling.} Across the nine models, neither the E2 over-search rate nor the number of search calls per question is correlated with the When2Call over-calling rate (Spearman $\rho=0.10$ and $0.07$; $p>0.7$). Over-search rates are close to 1 for eight of the nine models, which limits what this test can show; but the models that over-search equally differ by a factor of six in how often they over-call (0.17 to 1.00). Calibration for search does not, at present, carry over to calibration for tool use, so a benchmark for one cannot stand in for the other.
 
 \subsection*{E7 (optional): Small efficiency-aware RL}
 \todo{GRPO on a 1.5--3B model with reward $U_{\lambda,\mu}$ for several $\lambda$; compare against training-free gates at matched cost.}
@@ -88,5 +98,6 @@ When the answer is not in the corpus, the right decision is to search, find noth
   \item Every trained agent over-searches on essentially all questions it already knows, and searching turns 13--29\% of its own correct closed-book answers into wrong ones.
   \item Search policies do not adapt to retriever quality, and they do not abstain when evidence is missing.
   \item Hard budgets are an effective control: two calls recover 94--98\% of four-call accuracy.
+  \item The problem recurs for tool calls: no model's call decisions beat never calling, although a direct ``do you need a tool?'' probe ranks requests well (AUROC up to 0.79).
   \item Answer-format differences can reorder leaderboards; report EM, cover match and answer length together.
 \end{enumerate}
