@@ -1,0 +1,67 @@
+{
+ "n": 179,
+ "datasets": {
+  "HotpotQA": 8,
+  "GSM8K / MATH / AIME": 7,
+  "MuSiQue": 6,
+  "GAIA": 5,
+  "BrowseComp": 5,
+  "2WikiMultiHopQA": 4,
+  "Natural Questions": 3,
+  "PopQA": 3,
+  "TriviaQA": 2,
+  "Bamboogle": 1,
+  "MMLU": 1,
+  "FEVER": 1,
+  "StrategyQA": 0
+ },
+ "metrics": {
+  "number of calls / retrieval frequency": 54,
+  "tokens": 31,
+  "over-/under-search or overuse": 30,
+  "latency / inference time": 27,
+  "abstention / refusal": 27,
+  "AUROC / calibration": 21,
+  "monetary cost": 12
+ },
+ "any_cost_in_abstract": 91,
+ "year_by_category": {
+  "2022": {
+   "T1": 1,
+   "T2": 3
+  },
+  "2023": {
+   "T1": 2,
+   "T2": 2,
+   "T4": 2,
+   "T5": 2,
+   "T7": 1
+  },
+  "2024": {
+   "T1": 12,
+   "T2": 4,
+   "T4": 2,
+   "T5": 3,
+   "T6": 3,
+   "T7": 3
+  },
+  "2025": {
+   "T1": 10,
+   "T2": 8,
+   "T3": 22,
+   "T4": 7,
+   "T5": 6,
+   "T6": 5,
+   "T7": 5
+  },
+  "2026": {
+   "T1": 5,
+   "T2": 7,
+   "T3": 14,
+   "T4": 18,
+   "T5": 9,
+   "T6": 19,
+   "T7": 4
+  }
+ }
+}

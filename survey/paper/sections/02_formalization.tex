@@ -53,7 +53,7 @@ For $m$ samples from $M$ at temperature $T_s$ (\Bench{}: $m = 5$, $T_s = 0.7$, p
   \hat p_0(x;\theta) = \tfrac{1}{m}\textstyle\sum_{j=1}^m \1[y^{(j)}_{\text{cb}} \in Y^\star(x)], \qquad
   \hat p_1(x;\theta) = \tfrac{1}{m}\textstyle\sum_{j=1}^m \1[y^{(j)}_{\text{rag}} \in Y^\star(x)],
 \]
-where $y_{\text{cb}}$ is generated without context and $y_{\text{rag}}$ with the top-$k$ passages $R(x)$. Hard labels are $a_0(x) = \1[\hat p_0 \ge \tfrac12]$ and $a_1(x) = \1[\hat p_1 \ge \tfrac12]$. Correctness is judged by normalised exact match, with an LLM judge for long-form answers; the judge is validated against human labels in Appendix~\ref{app:datasheet}.
+where $y_{\text{cb}}$ is generated without context and $y_{\text{rag}}$ with the top-$k$ passages $R(x)$. Hard labels are $a_0(x) = \1[\hat p_0 \ge \tfrac12]$ and $a_1(x) = \1[\hat p_1 \ge \tfrac12]$. Correctness is judged by string matching against the gold answers (cover match and normalised exact match, \S\ref{sec:study}); all questions in this paper have short answers.
 \end{definition}
 
 \begin{definition}[Necessity partition]
@@ -94,4 +94,4 @@ $\mathrm{Acc}(\pi) = \Prob[\Known]\,(1 - \mathrm{RH}(\pi)) + \Prob[\Fixable]\,\P
 \[
   \mathrm{RNG}(\pi) = \frac{\mathrm{Acc}(\pi) - \mathrm{Acc}(\pi_{\text{never}})}{\mathrm{Acc}(\pi_{\text{always}}) - \mathrm{Acc}(\pi_{\text{never}})} \quad\text{at retrieval rate}\quad \rho(\pi) = \E[S_\pi(x)],
 \]
-together with the area under the accuracy--cost frontier obtained by sweeping each method's threshold or $\lambda$. \todo{Define the frontier AUC normalisation (cost axis capped at $\pi_{\text{always}}$'s cost) and the selective-answering metrics (coverage--risk AUC) for E5.}
+together with the area under the accuracy--cost frontier obtained by sweeping each method's threshold or $\lambda$. The frontier is the set of non-dominated (calls, accuracy) points of a method, including every threshold of a gate. Its area is computed for a step function on $[0, c_{\max}]$ calls per question and divided by $c_{\max}$, so that it equals the mean accuracy the method can reach when the budget is drawn uniformly from $[0, c_{\max}]$; we use $c_{\max}=3$. For questions without an answer in the corpus (E5) we treat ``I don't know'' as the positive class and report abstention precision, recall and F1, together with accuracy on the answerable questions.

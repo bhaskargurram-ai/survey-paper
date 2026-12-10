@@ -1,43 +1,41 @@
-\section{Datasheet and Benchmark Documentation for \Bench{}}
+\section{Benchmark Documentation for \Bench{}}
 \label{app:datasheet}
 
-This appendix follows \emph{Datasheets for Datasets} \citep{gebru2021datasheets} and the NeurIPS Datasets \& Benchmarks documentation requirements. \todo{Fill every item before submission.}
+This appendix documents \Bench{} following the structure of \emph{Datasheets for Datasets}~\citep{gebru2021datasheets}. Items in square brackets will be completed for the public release.
 
 \subsection{Motivation}
 \begin{itemize}[leftmargin=*,itemsep=1pt]
-  \item \textbf{Purpose.} Evaluate whether LLM-based systems make calibrated decisions about whether, when, how often and which external call (retrieval, search, tool) to make, under fixed retriever and cost accounting.
-  \item \textbf{Creators and funding.} \todo{}
+  \item \textbf{Purpose.} To evaluate whether language-model systems make calibrated decisions about whether, when, how often and which external call (retrieval, search, tool) to make, under one retriever, corpus and cost accounting.
+  \item \textbf{Creators and funding.} [Authors; funding statement.]
 \end{itemize}
 
 \subsection{Composition}
 \begin{itemize}[leftmargin=*,itemsep=1pt]
-  \item \textbf{Instances.} Question, gold answers, source dataset and split; per configuration $\theta$: closed-book and open-book samples, $\hat p_0$, $\hat p_1$, partition label ($\Known/\Fixable/\Hopeless$), harmed flag, $N^\star$ where computed; retrieved passage ids.
-  \item \textbf{Size.} \todo{questions per dataset $\times$ configurations.}
-  \item \textbf{Source data.} Derived from existing public QA benchmarks under their licences. \todo{list licences}
-  \item \textbf{Missing-evidence split (E5).} Construction: remove gold-evidence passages from the corpus snapshot. \todo{details}
-  \item \textbf{Personal or sensitive information.} None beyond what the source datasets contain. \todo{verify}
+  \item \textbf{Questions.} Fixed random subsets (seed 0) of 500 questions each from Natural Questions~\citep{kwiatkowski2019natural}, TriviaQA~\citep{joshi2017triviaqa}, PopQA~\citep{adaptiveretrieval_popqa_2022}, HotpotQA~\citep{yang2018hotpotqa}, 2WikiMultiHopQA~\citep{ho2020constructing} and MuSiQue~\citep{trivedi2021musique}, 3{,}000 questions in total. E5 adds OverSearchQA~\citep{xie2026over} (1{,}188 questions, about half unanswerable) and 300 questions each from NQ and PopQA with the gold-containing passages removed from the corpus. E6 uses When2Call~\citep{when2call_2025} (1{,}000 requests) and the 240 irrelevance items of BFCL~\citep{bfcl_2025}.
+  \item \textbf{Per-question records.} For each question and configuration: the prediction, exact-match and cover-match scores, the number of search calls, generated and prompt tokens, the retrieved passage identifiers, and the oracle labels (closed-book correctness over eight samples and the resulting \Known{}/unknown assignment).
+  \item \textbf{Configurations.} Two instruction-tuned readers (Qwen2.5-7B-Instruct~\citep{qwen2024qwen}, Llama-3.1-8B-Instruct~\citep{grattafiori2024llama}) for the training-free and prompted methods, and the released checkpoints of Self-RAG and seven RL search agents. Retrievers: E5-base-v2~\citep{wang2022text} by default, BM25~\citep{robertson2009bm25} and a distractor-injected variant in E3. Corpus: the Wikipedia-2018 dump (21M passages) used by DPR~\citep{karpukhin2020dense}.
+  \item \textbf{Source licences.} The benchmark redistributes no source text; it releases question identifiers, predictions and labels and refers to the original datasets under their own licences. [Per-dataset licence table.]
+  \item \textbf{Personal or sensitive information.} None beyond what the source datasets contain.
 \end{itemize}
 
-\subsection{Collection and labelling process}
+\subsection{Collection and labelling}
 \begin{itemize}[leftmargin=*,itemsep=1pt]
-  \item Oracle labels are computed automatically by running each model with and without retrieval ($m$ samples). They are model-relative and retriever-relative by design.
-  \item \textbf{Answer judging.} Normalised EM/F1; LLM judge for long-form answers, validated against \todo{n} human-labelled items (agreement \todo{}).
+  \item Oracle labels are computed automatically by sampling each reader eight times without retrieval at temperature 1. A question is \Known{} if at least six samples are correct and unknown if at most two are. Labels are relative to the reader, retriever and corpus by design.
+  \item Answers are judged by string matching (cover match and normalised exact match). No human or LLM judge is used.
 \end{itemize}
 
 \subsection{Uses}
 \begin{itemize}[leftmargin=*,itemsep=1pt]
-  \item Intended: evaluating and comparing retrieval/tool decision policies; training-free calibration studies.
-  \item \textbf{Not intended:} training on the test oracle labels; drawing conclusions about models or retrievers not covered by the released configurations without recomputing labels.
+  \item \textbf{Intended.} Evaluating and comparing retrieval and tool-call decision policies; studying calibration signals at matched cost.
+  \item \textbf{Not intended.} Training on the test oracle labels; drawing conclusions about models or retrievers outside the released configurations without recomputing the labels.
 \end{itemize}
 
-\subsection{Distribution, hosting and maintenance}
+\subsection{Distribution and maintenance}
 \begin{itemize}[leftmargin=*,itemsep=1pt]
-  \item \textbf{Hosting.} \todo{GitHub (code) + Hugging Face Datasets (data) with DOI.}
-  \item \textbf{Licence.} \todo{code: MIT / Apache-2.0; derived data: respecting source licences.}
-  \item \textbf{Metadata.} \todo{Croissant metadata file with responsible-AI fields.}
-  \item \textbf{Maintenance.} Versioned releases. The paper list is regenerated from the corpus CSV, and new methods are added by pull request.
-  \item \textbf{Author statement.} \todo{Responsibility for licence violations.}
+  \item \textbf{Hosting.} Code, notebooks, results and the annotated corpus at \url{https://github.com/bhaskargurram-ai/survey-paper}.
+  \item \textbf{Licence.} [Code and derived-data licence.]
+  \item \textbf{Maintenance.} Versioned releases. New methods can be added by running the released notebooks and submitting the results files.
 \end{itemize}
 
-\subsection{Reproducibility}
-Every experiment runs from a Colab notebook on a single GPU. Seeds, decoding parameters, retriever index versions and the corpus snapshot hash are recorded in each results file. \todo{compute budget per experiment.}
+\subsection{Reproducibility and compute}
+Every experiment runs from a notebook on a single GPU. Seeds, decoding parameters, retriever and index versions are recorded in each results file. Experiments ran on Colab and on rented single GPUs (RTX 6000 Ada and A100); the rented-GPU part, including a dry run of the RL study described in \S\ref{sec:open}, cost about US\$28.

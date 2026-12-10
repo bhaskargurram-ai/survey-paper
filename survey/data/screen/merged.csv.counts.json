@@ -1,0 +1,11 @@
+{
+  "records_per_source": {
+    "arxiv": 1558,
+    "seed": 179
+  },
+  "total_raw": 1737,
+  "duplicates_removed": 101,
+  "unique_records": 1636,
+  "unique_in_seed": 179,
+  "unique_not_in_seed": 1457
+}

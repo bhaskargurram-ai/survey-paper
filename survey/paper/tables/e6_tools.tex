@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\small
+\caption{E6: tool-call decisions. When2Call (1{,}000 requests; a tool call is correct for 36\%, the rest need a clarifying question or a refusal) and BFCL v4 irrelevance (240 requests where no provided function applies). Over-call: share of requests that should not trigger a call but do; AUROC: how well each signal, elicited separately, ranks requests that need a tool above those that do not. Dec.\ acc: accuracy of the binary call/no-call decision (never calling scores 0.64). E2 OSR: the model's over-search rate from Table~\ref{tab:e1-main} (prompted agent for the two instruction-tuned readers).}
+\label{tab:e6}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrrrr}
+\toprule
+Model & Call rate & Over-call & Under-call & Dec.\ acc & BFCL over-call & AUROC $P$(need) & AUROC verbal & E2 OSR \\
+\midrule
+R1-Searcher & 0.17 & 0.17 & 0.83 & 0.59 & 0.21 & 0.71 & 0.49 & 0.99 \\
+ASearcher & 0.29 & 0.26 & 0.66 & 0.59 & 0.39 & 0.72 & 0.53 & 1.00 \\
+StepSearch & 0.30 & 0.28 & 0.65 & 0.59 & 0.19 & 0.73 & 0.47 & 1.00 \\
+ZeroSearch & 0.34 & 0.29 & 0.58 & 0.61 & 0.40 & 0.70 & 0.49 & 0.99 \\
+Search-R1 & 0.35 & 0.33 & 0.61 & 0.57 & 0.40 & 0.67 & 0.48 & 1.00 \\
+Qwen2.5-7B-It & 0.70 & 0.56 & 0.03 & 0.63 & 0.27 & 0.79 & 0.47 & 0.81 \\
+HiPRAG$^\dagger$ & 0.75 & 0.62 & 0.02 & 0.59 & 0.37 & 0.79 & 0.49 & 1.00 \\
+ReSearch & 0.75 & 0.62 & 0.02 & 0.59 & 0.35 & 0.79 & 0.49 & 1.00 \\
+Llama-3.1-8B-It & 1.00 & 1.00 & 0.00 & 0.36 & 1.00 & 0.79 & 0.50 & 1.00 \\
+\bottomrule
+\end{tabular}}
+\end{table}

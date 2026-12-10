@@ -1,6 +1,13 @@
 \section{Introduction}
 \label{sec:intro}
 
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.62\linewidth]{figures/teaser.pdf}
+  \caption{Accuracy against search calls per question, averaged over six QA datasets with the same retriever and corpus. Blue: a Llama-3.1-8B reader that answers closed-book or after one retrieval call, with the decision made by no gate, a random gate, the best uncertainty gate, or an oracle that retrieves only on questions the reader does not know. Orange: six released RL-trained search agents. The oracle gate (star) matches the best agent with 0.55 calls instead of 3.0; the uncertainty gate is close to the random gate. Details in \S\ref{sec:e1}.}
+  \label{fig:teaser}
+\end{figure}
+
 Retrieval augmentation was introduced to give language models access to knowledge they do not store, but it quietly turned a modelling question into a control question. A retrieval-augmented system that always retrieves never has to decide anything. Every system built since then has had to make decisions: an adaptive RAG pipeline decides \emph{whether} a query needs evidence, a dynamic RAG system decides \emph{when} during generation to fetch it, a search agent trained with reinforcement learning decides \emph{how many} searches to issue and \emph{when to stop}, and a tool-using agent decides \emph{which} tool to call, or \emph{none}. Each decision trades answer quality against cost. Each is also a calibration problem: the system has to estimate, before seeing the evidence, whether its own parametric knowledge will be enough.
 
 Getting these decisions wrong is costly in both directions. \emph{Over-searching} spends retrieval calls, context tokens and wall-clock latency on questions the model can already answer. It is also not neutral for accuracy. Retrieval can replace a correct parametric answer with a wrong one when the retrieved passages are noisy, outdated or adversarial, an effect documented as early as the analysis of popular versus long-tail entities by \citet{adaptiveretrieval_popqa_2022}. \emph{Under-searching} leaves the model to answer from memory on exactly the long-tail or time-sensitive questions where its memory is unreliable, which is the failure retrieval augmentation was meant to fix. Agentic search compounds both errors over many steps: recent RL-trained agents in the Search-R1 family \citep{searchr1_2025} learn to interleave reasoning with search, and follow-up work defines and quantifies both over-search and under-search in such agents and proposes rewarding confident decisions to reduce them \citep{searchwisely_2025}. Tool-using agents show the same pattern. Models call tools for questions they could answer directly \citep{smart_2025}, and penalising unnecessary calls during RL can cut tool usage substantially without hurting accuracy \citep{otc_2025}.
@@ -11,12 +18,37 @@ This paper takes the view that all of these methods approximate a single decisio
 
 \paragraph{Contributions.}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
-  \item \textbf{Systematic review.} A PRISMA-2020 review (protocol, queries and code released) of \NumIncluded{} papers from 2022 to \FreezeDate{} that propose, analyse or benchmark how LLMs decide whether, when, how much and which external call to make (\S\ref{sec:taxonomy}, Appendix~\ref{app:review}).
-  \item \textbf{Taxonomy.} A four-axis taxonomy: decision granularity (A1 whether, A2 when, A3 how much / when to stop, A4 which-or-none), decision signal (B1--B6), learning paradigm (C1--C4) and objective (D1--D4). The taxonomy exposes empty cells, for example preference optimisation for stopping decisions and hidden-state probes for tool necessity (\S\ref{sec:taxonomy}--\S\ref{sec:a4}).
+  \item \textbf{Structured review.} A review of 179 papers posted between October 2022 and November 2026 that propose, analyse or benchmark how language models decide whether, when, how much and which external call to make, with verified metadata and hand-coded taxonomy labels (\S\ref{sec:taxonomy}, Appendix~\ref{app:review}).
+  \item \textbf{Taxonomy.} A four-axis taxonomy: decision granularity (A1 whether, A2 when, A3 how much / when to stop, A4 which-or-none), decision signal (B1--B6), learning paradigm (C1--C4) and objective (D1--D4). The taxonomy shows which combinations are sparse, for example RL for query-level gates and preference optimisation at every granularity (\S\ref{sec:taxonomy}--\S\ref{sec:a4}).
   \item \textbf{Formalization and metrics.} A decision-theoretic framework with a utility that charges for cost and confident errors, model- and retriever-relative oracle necessity labels, and formal definitions of over-search, under-search and harm rate, together with a reporting checklist (\S\ref{sec:formal}, \S\ref{sec:benchmarks}).
-  \item \textbf{Unified benchmark.} \Bench{}, a harness that re-runs representative methods under a fixed retriever, corpus and cost accounting, with seven studies: leaderboard and Pareto frontiers (E1), error decomposition (E2), retriever robustness (E3), budget controllability (E4), missing evidence and abstention (E5), transfer to tool calling (E6) and a small efficiency-aware RL study (E7) (\S\ref{sec:study}).
-  \item \textbf{Open problems} grounded in the empty cells of the taxonomy and in the benchmark's failure analysis (\S\ref{sec:open}).
+  \item \textbf{Unified benchmark.} \Bench{}, a harness that re-runs representative methods under a fixed retriever, corpus and cost accounting, with six studies: leaderboard and Pareto frontiers (E1), error decomposition (E2), retriever robustness (E3), budget controllability (E4), missing evidence and abstention (E5) and transfer to tool calling (E6) (\S\ref{sec:study}). Figure~\ref{fig:teaser} summarises the main result.
+  \item \textbf{Open problems} grounded in the sparse cells of the taxonomy and in the benchmark's failure analysis (\S\ref{sec:open}).
 \end{enumerate}
 
 \paragraph{Scope.} We cover LLM-based systems whose decision concerns an \emph{external} call: a retriever, a web search engine or a tool. We exclude retrieval-quality work under an always-retrieve regime (rerankers, chunking, compression), tool selection without a ``no tool'' option, and reasoning-length efficiency without external calls, and we treat non-LLM query performance prediction and multimodal-only systems as background (\S\ref{sec:open}). Existing surveys of RAG, agentic RAG, deep-research agents, tool learning, knowledge boundaries and abstention each touch part of this problem. None of them takes the decision itself as the organising object, and none provides a controlled benchmark for it.
-\todo{Add a related-surveys table contrasting scope with the T7 surveys in the corpus.}
+Table~\ref{tab:surveys} lists the 13 surveys in our corpus and their primary scope.
+
+\begin{table}[t]
+\centering\small
+\caption{Surveys in the corpus and their primary scope. Each covers part of the decision studied here; none organises the literature around it or evaluates methods under one configuration.}
+\label{tab:surveys}
+\begin{tabular}{@{}lp{9.6cm}@{}}
+\toprule
+Survey & Primary scope \\
+\midrule
+\citet{gao2023retrieval} & RAG paradigms and components \\
+\citet{qu2024tool} & Tool learning: why and how models use tools \\
+\citet{wen2024know} & Abstention, from the query, model and human-value perspectives \\
+\citet{li2024knowledge} & Definition and taxonomy of LLM knowledge boundaries \\
+\citet{singh2025agentic} & Agentic RAG architectures \\
+\citet{li2025towards} & Combinations of RAG and reasoning \\
+\citet{xi2025survey} & LLM-based deep search agents \\
+\citet{li2025reinforcement} & RL training of deep research systems \\
+\citet{lin2025comprehensive} & RL-based agentic search \\
+\citet{yang2026toward} & Efficiency of agents: memory, tool learning and planning \\
+\citet{mishra2026sok} & Agentic RAG as sequential decision making (systematisation of knowledge) \\
+\citet{xu2026evolution} & From single tool calls to multi-tool orchestration \\
+\citet{tang2026retrieval} & RAG lifecycle in the agentic era \\
+\bottomrule
+\end{tabular}
+\end{table}

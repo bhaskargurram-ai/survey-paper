@@ -1,0 +1,1180 @@
+\begin{thebibliography}{167}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Asai et~al.(2023)Asai, Wu, Wang, Sil, and Hajishirzi]{selfrag_2023}
+Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, and Hannaneh Hajishirzi.
+\newblock {Self-RAG: Learning to Retrieve, Generate, and Critique through
+  Self-Reflection}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2310.11511}.
+
+\bibitem[Baek et~al.(2024)Baek, Chang, Kim, Lee, and Lee]{baek2024probing}
+Ingeol Baek, Hwan Chang, Byeongjeong Kim, Jimin Lee, and Hwanhee Lee.
+\newblock {Probing-RAG: Self-Probing to Guide Language Models in Selective
+  Document Retrieval}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2410.13339}.
+
+\bibitem[Chen et~al.(2026{\natexlab{a}})Chen, Zong, Ma, Luo, Li, Li, Chen, and
+  Jiang]{chen2026efficient}
+Dingwei Chen, Zefang Zong, Zhipeng Ma, Leo Luo, Yang Li, Chengming Li, Peng
+  Chen, and Jie Jiang.
+\newblock {Efficient Agentic Reinforcement Learning with On-Policy Intrinsic
+  Knowledge Boundary Enhancement}, 2026{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2605.26952}.
+
+\bibitem[Chen et~al.(2026{\natexlab{b}})Chen, Tang, Shi, Chen, Liu, Wu, and
+  Wang]{chen2026learning}
+Liuji Chen, Dianxing Tang, Xing Shi, Dingshuo Chen, Qiang Liu, Shu Wu, and
+  Liang Wang.
+\newblock {Learning When Not to Act: Mitigating Tool Abuse in Agentic
+  Reinforcement Learning}, 2026{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2606.02132}.
+
+\bibitem[Chen et~al.(2025{\natexlab{a}})Chen, Sun, Li, Sun, Zhou, Zhu,
+  et~al.]{chen2025research}
+Mingyang Chen, Linzhuang Sun, Tianpeng Li, Haoze Sun, Yijie Zhou, Chenzheng
+  Zhu, et~al.
+\newblock {ReSearch: Learning to Reason with Search for LLMs via Reinforcement
+  Learning}, 2025{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2503.19470}.
+
+\bibitem[Chen et~al.(2026{\natexlab{c}})Chen, Qin, Zhu, Wang, Yu, Xu,
+  et~al.]{chen2026search}
+Qianben Chen, Tianrui Qin, King Zhu, Qiexiang Wang, Chengjun Yu, Shu Xu, et~al.
+\newblock {Search More, Think Less: Rethinking Long-Horizon Agentic Search for
+  Efficiency and Generalization}, 2026{\natexlab{c}}.
+\newblock URL \url{https://arxiv.org/abs/2602.22675}.
+
+\bibitem[Chen et~al.(2025{\natexlab{b}})Chen, Qi, Li, Li, Xia, and
+  Huang]{chen2025pairs}
+Wang Chen, Guanqiang Qi, Weikang Li, Yang Li, Deguo Xia, and Jizhou Huang.
+\newblock {PAIRS: Parametric-Verified Adaptive Information Retrieval and
+  Selection for Efficient RAG}, 2025{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2508.04057}.
+
+\bibitem[Chen et~al.(2026{\natexlab{d}})Chen, Qi, Li, Li, Xia, and
+  Huang]{chen2026decide}
+Wang Chen, Guanqiang Qi, Weikang Li, Yang Li, Deguo Xia, and Jizhou Huang.
+\newblock {Decide Then Retrieve: A Training-Free Framework with
+  Uncertainty-Guided Triggering and Dual-Path Retrieval}, 2026{\natexlab{d}}.
+\newblock URL \url{https://arxiv.org/abs/2601.03908}.
+
+\bibitem[Chen et~al.(2026{\natexlab{e}})Chen, Siu, Liu, Song, and
+  Wang]{chen2026controlling}
+Yuqi Chen, Vincent Siu, Yang Liu, Dawn Song, and Chenguang Wang.
+\newblock {Controlling Tool Use with Heading-Specific Activation Steering},
+  2026{\natexlab{e}}.
+\newblock URL \url{https://arxiv.org/abs/2607.05790}.
+
+\bibitem[Chen et~al.(2026{\natexlab{f}})Chen, Siu, Liu, Song, and
+  Wang]{chen2026tunable}
+Yuqi Chen, Vincent Siu, Yang Liu, Dawn Song, and Chenguang Wang.
+\newblock {Tunable Tool-Call Rates in LLM Agents via Representation Steering},
+  2026{\natexlab{f}}.
+\newblock URL \url{https://arxiv.org/abs/2608.25198}.
+
+\bibitem[Cheng et~al.(2024)Cheng, Li, Li, Zhu, Yin, Shao, Li, Sun, Yan, and
+  Qiu]{cheng2024unified}
+Qinyuan Cheng, Xiaonan Li, Shimin Li, Qin Zhu, Zhangyue Yin, Yunfan Shao,
+  Linyang Li, Tianxiang Sun, Hang Yan, and Xipeng Qiu.
+\newblock {Unified Active Retrieval for Retrieval Augmented Generation}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2406.12534}.
+
+\bibitem[Cheng et~al.(2026)Cheng, Fan, JafariRaviz, Rezaei, and
+  Feizi]{cheng2026model}
+Yize Cheng, Chenrui Fan, Mahdi JafariRaviz, Keivan Rezaei, and Soheil Feizi.
+\newblock {Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM
+  Tool Use}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2605.14038}.
+
+\bibitem[Choi et~al.(2026)Choi, Han, and Lee]{choi2026jet}
+Yoonho Choi, Taehyeon Han, and Seonghyeon Lee.
+\newblock {JET: Just-Enough Exploration Tuning for Efficient Tool-Calling
+  Agents in Repository-Level Question Answering}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.22539}.
+
+\bibitem[Chou et~al.(2026)Chou, Chen, Lin, Lin, yi~Lee, and Jang]{chou2026only}
+Wei-Chieh Chou, Xuanjun Chen, Jian-Ren Lin, Claire Lin, Hung yi~Lee, and
+  Jyh-Shing~Roger Jang.
+\newblock {Only Ask What You Don't Know: Grounded Delta Planning for Efficient
+  Multi-step RAG}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2606.22681}.
+
+\bibitem[Dado et~al.(2026)Dado, Carmel, and Kurland]{dado2026predicting}
+Or~Dado, David Carmel, and Oren Kurland.
+\newblock {Predicting the Benefit of Retrieval Augmentation in Open-Domain
+  Question Answering}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.07985}.
+
+\bibitem[Dhole(2025)]{dhole2025retrieve}
+Kaustubh~D. Dhole.
+\newblock {To Retrieve or Not to Retrieve? Uncertainty Detection for Dynamic
+  Retrieval Augmented Generation}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2501.09292}.
+
+\bibitem[Ding et~al.(2024)Ding, Pang, Wei, Shen, and Cheng]{ding2024rowen}
+Hanxing Ding, Liang Pang, Zihao Wei, Huawei Shen, and Xueqi Cheng.
+\newblock {Rowen: Adaptive Retrieval-Augmented Generation for Hallucination
+  Mitigation in LLMs}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.10612}.
+
+\bibitem[Dong et~al.(2026)Dong, Qin, and Shah]{dong2026know}
+Zhe Dong, Fang Qin, and Manish Shah.
+\newblock {Know Before You Fetch: When Does Confidence-Based Retrieval-Budget
+  Allocation Pay Off?}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2606.29959}.
+
+\bibitem[Déjean(2024)]{dejean2024let}
+Hervé Déjean.
+\newblock {Let your LLM generate a few tokens and you will reduce the need for
+  retrieval}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2412.11536}.
+
+\bibitem[Fan et~al.(2025)Fan, Zhang, Zhou, Zuo, Chen, Fu, et~al.]{fan2025ssrl}
+Yuchen Fan, Kaiyan Zhang, Heng Zhou, Yuxin Zuo, Yanxu Chen, Yu~Fu, et~al.
+\newblock {SSRL: Self-Search Reinforcement Learning}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2508.10874}.
+
+\bibitem[Fang and Sun(2026)]{fang2026adatir}
+Zhaiyu Fang and Ruipeng Sun.
+\newblock {AdaTIR: Adaptive Tool-Integrated Reasoning via Difficulty-Aware
+  Policy Optimization}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2601.14696}.
+
+\bibitem[Fang et~al.(2026)Fang, Hu, Chang, Guo, Tao, Liu, Ruan, Huang, and
+  Fang]{fang2026inference}
+Zhengru Fang, Senkang~Forest Hu, Zhonghao Chang, Yu~Guo, Yihang Tao, Hongyao
+  Liu, Mengzhe Ruan, Jun Huang, and Yuguang Fang.
+\newblock {Inference-Time Budget Control for LLM Search Agents}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2605.05701}.
+
+\bibitem[Gao et~al.(2026)Gao, Huang, Luo, Qiao, Si, Chen, Xiao, and
+  Sun]{gao2026karl}
+Cheng Gao, Cheng Huang, Kangyang Luo, Ziqing Qiao, Shuzheng Si, Huimin Chen,
+  Chaojun Xiao, and Maosong Sun.
+\newblock {KARL: Mitigating Hallucinations in LLMs via Knowledge-Boundary-Aware
+  Reinforcement Learning}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.22779}.
+
+\bibitem[Gao et~al.(2025)Gao, Fu, Xie, Xu, He, Mei, Zhu, and Wu]{gao2025beyond}
+Jiaxuan Gao, Wei Fu, Minyang Xie, Shusheng Xu, Chuyi He, Zhiyu Mei, Banghua
+  Zhu, and Yi~Wu.
+\newblock {Beyond Ten Turns: Unlocking Long-Horizon Agentic Search with
+  Large-Scale Asynchronous RL}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2508.07976}.
+
+\bibitem[Gao et~al.(2023)Gao, Xiong, Gao, Jia, Pan, Bi, Dai, Sun, Wang, and
+  Wang]{gao2023retrieval}
+Yunfan Gao, Yun Xiong, Xinyu Gao, Kangxiang Jia, Jinliu Pan, Yuxi Bi, Yi~Dai,
+  Jiawei Sun, Meng Wang, and Haofen Wang.
+\newblock {Retrieval-Augmented Generation for Large Language Models: A Survey},
+  2023.
+\newblock URL \url{https://arxiv.org/abs/2312.10997}.
+
+\bibitem[Gebru et~al.(2021)Gebru, Morgenstern, Vecchione, Vaughan, Wallach,
+  Daum{\'e}~III, and Crawford]{gebru2021datasheets}
+Timnit Gebru, Jamie Morgenstern, Briana Vecchione, Jennifer~Wortman Vaughan,
+  Hanna Wallach, Hal Daum{\'e}~III, and Kate Crawford.
+\newblock Datasheets for datasets.
+\newblock \emph{Communications of the ACM}, 64\penalty0 (12):\penalty0 86--92,
+  2021.
+
+\bibitem[Grattafiori et~al.(2024)Grattafiori, Dubey, Jauhri, Pandey, Kadian,
+  Al-Dahle, et~al.]{grattafiori2024llama}
+Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek
+  Kadian, Ahmad Al-Dahle, et~al.
+\newblock {The Llama 3 Herd of Models}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2407.21783}.
+
+\bibitem[Guan et~al.(2025)Guan, Zeng, Meng, Xin, Lu, Lin, Han, Sun, and
+  Zhou]{guan2025deeprag}
+Xinyan Guan, Jiali Zeng, Fandong Meng, Chunlei Xin, Yaojie Lu, Hongyu Lin,
+  Xianpei Han, Le~Sun, and Jie Zhou.
+\newblock {DeepRAG: Thinking to Retrieve Step by Step for Large Language
+  Models}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2502.01142}.
+
+\bibitem[Gul et~al.(2025)Gul, Cardie, and Goyal]{gul2025mash}
+Mustafa~Omer Gul, Claire Cardie, and Tanya Goyal.
+\newblock {MASH: Modeling Abstention via Selective Help-Seeking}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2510.01152}.
+
+\bibitem[Guo et~al.(2026)Guo, Wu, and Yiu]{guo2026when}
+Dongxin Guo, Jikun Wu, and Siu~Ming Yiu.
+\newblock {When to Retrieve During Reasoning: Adaptive Retrieval for Large
+  Reasoning Models}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.26649}.
+
+\bibitem[Ho et~al.(2020)Ho, Nguyen, Sugawara, and Aizawa]{ho2020constructing}
+Xanh Ho, Anh-Khoa~Duong Nguyen, Saku Sugawara, and Akiko Aizawa.
+\newblock {Constructing A Multi-hop QA Dataset for Comprehensive Evaluation of
+  Reasoning Steps}, 2020.
+\newblock URL \url{https://arxiv.org/abs/2011.01060}.
+
+\bibitem[Huang et~al.(2025{\natexlab{a}})Huang, Xu, Sun, Yan, Sun, Khan,
+  et~al.]{huang2025confrag}
+Yin Huang, Yifan~Ethan Xu, Kai Sun, Vera Yan, Alicia Sun, Haidar Khan, et~al.
+\newblock {ConfRAG: Confidence-Guided Retrieval-Augmenting Generation},
+  2025{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2506.07309}.
+
+\bibitem[Huang et~al.(2023)Huang, Shi, Li, Fan, Wu, Zhang,
+  et~al.]{huang2023metatool}
+Yue Huang, Jiawen Shi, Yuan Li, Chenrui Fan, Siyuan Wu, Qihui Zhang, et~al.
+\newblock {MetaTool Benchmark for Large Language Models: Deciding Whether to
+  Use Tools and Which to Use}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2310.03128}.
+
+\bibitem[Huang et~al.(2025{\natexlab{b}})Huang, Yuan, Ju, Zhao, and
+  Liu]{huang2025reinforced}
+Ziyang Huang, Xiaowei Yuan, Yiming Ju, Jun Zhao, and Kang Liu.
+\newblock {Reinforced Internal-External Knowledge Synergistic Reasoning for
+  Efficient Adaptive Search Agent}, 2025{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2505.07596}.
+
+\bibitem[Iskandar and Gamez(2026)]{iskandar2026eta}
+Nyx Iskandar and Perla Gamez.
+\newblock {Eta Given Delta: Defining LLM Tool Efficiency With Marginal Tool
+  Utility}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2607.14108}.
+
+\bibitem[Jeong et~al.(2024)Jeong, Baek, Cho, Hwang, and Park]{adaptiverag_2024}
+Soyeong Jeong, Jinheon Baek, Sukmin Cho, Sung~Ju Hwang, and Jong~C. Park.
+\newblock {Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language
+  Models through Question Complexity}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2403.14403}.
+
+\bibitem[Ji et~al.(2025)Ji, Meng, Li, and He]{ji2025curriculum}
+Yuelyu Ji, Rui Meng, Zhuochun Li, and Daqing He.
+\newblock {Curriculum Guided Reinforcement Learning for Efficient Multi Hop
+  Retrieval Augmented Generation}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2505.17391}.
+
+\bibitem[Jiang et~al.(2025)Jiang, Xu, Lin, Xiao, Wang, Sun, and
+  Han]{jiang2025s}
+Pengcheng Jiang, Xueqiang Xu, Jiacheng Lin, Jinfeng Xiao, Zifeng Wang, Jimeng
+  Sun, and Jiawei Han.
+\newblock {s3: You Don't Need That Much Data to Train a Search Agent via RL},
+  2025.
+\newblock URL \url{https://arxiv.org/abs/2505.14146}.
+
+\bibitem[Jiang et~al.(2023)Jiang, Xu, Gao, Sun, Liu, Dwivedi-Yu, Yang, Callan,
+  and Neubig]{flare_2023}
+Zhengbao Jiang, Frank~F. Xu, Luyu Gao, Zhiqing Sun, Qian Liu, Jane Dwivedi-Yu,
+  Yiming Yang, Jamie Callan, and Graham Neubig.
+\newblock {Active Retrieval Augmented Generation}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2305.06983}.
+
+\bibitem[Jin et~al.(2025)Jin, Zeng, Yue, Yoon, Arik, Wang, Zamani, and
+  Han]{searchr1_2025}
+Bowen Jin, Hansi Zeng, Zhenrui Yue, Jinsung Yoon, Sercan Arik, Dong Wang, Hamed
+  Zamani, and Jiawei Han.
+\newblock {Search-R1: Training LLMs to Reason and Leverage Search Engines with
+  Reinforcement Learning}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2503.09516}.
+
+\bibitem[Joren et~al.(2024)Joren, Zhang, Ferng, Juan, Taly, and
+  Rashtchian]{joren2024sufficient}
+Hailey Joren, Jianyi Zhang, Chun-Sung Ferng, Da-Cheng Juan, Ankur Taly, and
+  Cyrus Rashtchian.
+\newblock {Sufficient Context: A New Lens on Retrieval Augmented Generation
+  Systems}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2411.06037}.
+
+\bibitem[Joshi et~al.(2017)Joshi, Choi, Weld, and
+  Zettlemoyer]{joshi2017triviaqa}
+Mandar Joshi, Eunsol Choi, Daniel~S. Weld, and Luke Zettlemoyer.
+\newblock {TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for
+  Reading Comprehension}, 2017.
+\newblock URL \url{https://arxiv.org/abs/1705.03551}.
+
+\bibitem[Kale(2025)]{kale2025look}
+Sahil Kale.
+\newblock {Look It Up: Analysing Internal Web Search Capabilities of Modern
+  LLMs}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2511.18931}.
+
+\bibitem[Karpukhin et~al.(2020)Karpukhin, Oğuz, Min, Lewis, Wu, Edunov, Chen,
+  and tau Yih]{karpukhin2020dense}
+Vladimir Karpukhin, Barlas Oğuz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey
+  Edunov, Danqi Chen, and Wen tau Yih.
+\newblock {Dense Passage Retrieval for Open-Domain Question Answering}, 2020.
+\newblock URL \url{https://arxiv.org/abs/2004.04906}.
+
+\bibitem[Ke et~al.(2026)Ke, Yin, Zhao, and Huang]{ke2026few}
+Yutong Ke, Ming Yin, Chongwen Zhao, and Kaizhu Huang.
+\newblock {A Few Neurons Reveal When LLMs Misuse Tools: Sparse Detection and
+  Selective Steering for Reliable Tool Use}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2608.00218}.
+
+\bibitem[Kieback et~al.(2026)Kieback, Amadasun, Chadha, and
+  Elkins]{kieback2026tasr}
+Adrian Kieback, Uyiosa~Philip Amadasun, Aman Chadha, and Aaron Elkins.
+\newblock {TASR: Training-Free Adaptive Stopping for Iterative Retrieval},
+  2026.
+\newblock URL \url{https://arxiv.org/abs/2606.13814}.
+
+\bibitem[Kim(2026)]{kim2026when}
+Minho Kim.
+\newblock {When Should LLMs Search? Counterfactual Supervision for Search
+  Routing}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2607.05752}.
+
+\bibitem[Ko et~al.(2026)Ko, Kim, Kim, Park, Lee, Kim, Lee, and Lee]{ko2026when}
+Dayoon Ko, Jihyuk Kim, Sohyeon Kim, Haeju Park, Dahyun Lee, Gunhee Kim, Moontae
+  Lee, and Kyungjae Lee.
+\newblock {When Is Enough Not Enough? Illusory Completion in Search Agents},
+  2026.
+\newblock URL \url{https://arxiv.org/abs/2602.07549}.
+
+\bibitem[Kwiatkowski et~al.(2019)Kwiatkowski, Palomaki, Redfield, Collins,
+  Parikh, Alberti, Epstein, Polosukhin, Devlin, Lee, Toutanova, Jones, Kelcey,
+  Chang, Dai, Uszkoreit, Le, and Petrov]{kwiatkowski2019natural}
+Tom Kwiatkowski, Jennimaria Palomaki, Olivia Redfield, Michael Collins, Ankur
+  Parikh, Chris Alberti, Danielle Epstein, Illia Polosukhin, Jacob Devlin,
+  Kenton Lee, Kristina Toutanova, Llion Jones, Matthew Kelcey, Ming-Wei Chang,
+  Andrew~M. Dai, Jakob Uszkoreit, Quoc Le, and Slav Petrov.
+\newblock Natural questions: A benchmark for question answering research.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  7:\penalty0 452--466, 2019.
+
+\bibitem[Labruna et~al.(2024)Labruna, Campos, and Azkune]{labruna2024when}
+Tiziano Labruna, Jon~Ander Campos, and Gorka Azkune.
+\newblock {When to Retrieve: Teaching LLMs to Utilize Information Retrieval
+  Effectively}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2404.19705}.
+
+\bibitem[Lamb et~al.(2026)Lamb, Golinski, Gualdoni, Williamson, and
+  Kirchhof]{lamb2026rewards}
+Tom~A. Lamb, Adam Golinski, Eleonora Gualdoni, Sinead Williamson, and Michael
+  Kirchhof.
+\newblock {Rewards for Budget-Aware Multi-Turn Agents That Adapt to Arbitrary
+  Test-Time Constraints}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2610.28409}.
+
+\bibitem[Lan et~al.(2025)Lan, Yu, Qian, Peng, Wu, Liu, Luan, and
+  Bai]{lan2025lightsearcher}
+Hengzhi Lan, Yue Yu, Li~Qian, Li~Peng, Jie Wu, Wei Liu, Jian Luan, and Ting
+  Bai.
+\newblock {LightSearcher: Efficient DeepSearch via Experiential Memory}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2512.06653}.
+
+\bibitem[Li et~al.(2025{\natexlab{a}})Li, Tian, Xu, Cheng, Zhang, and
+  Ye]{li2025modeling}
+Bo~Li, Tian Tian, Zhenghua Xu, Hao Cheng, Shikun Zhang, and Wei Ye.
+\newblock {Modeling Uncertainty Trends for Timely Retrieval in Dynamic RAG},
+  2025{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2511.09980}.
+
+\bibitem[Li et~al.(2026{\natexlab{a}})Li, Wang, Fang, Zhang, and
+  Ye]{li2026retrieval}
+Bo~Li, Mingda Wang, Gexiang Fang, Shikun Zhang, and Wei Ye.
+\newblock {Retrieval as Generation: A Unified Framework with Self-Triggered
+  Information Planning}, 2026{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2604.11407}.
+
+\bibitem[Li et~al.(2026{\natexlab{b}})Li, Chen, Xu, Zhang, and
+  Lu]{li2026hypereyes}
+Guankai Li, Jiabin Chen, Yi~Xu, Xichen Zhang, and Yuan Lu.
+\newblock {HyperEyes: Dual-Grained Efficiency-Aware Reinforcement Learning for
+  Parallel Multimodal Search Agents}, 2026{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2605.07177}.
+
+\bibitem[Li et~al.(2024)Li, Zhao, Zhang, Li, Xie, Ng, Chua, and
+  Deng]{li2024knowledge}
+Moxin Li, Yong Zhao, Wenxuan Zhang, Shuaiyi Li, Wenya Xie, See-Kiong Ng,
+  Tat-Seng Chua, and Yang Deng.
+\newblock {Knowledge Boundary of Large Language Models: A Survey}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2412.12472}.
+
+\bibitem[Li et~al.(2025{\natexlab{b}})Li, Chen, Lin, Cao, Han, Liang,
+  et~al.]{li2025reinforcement}
+Wenjun Li, Zhi Chen, Jingru Lin, Hannan Cao, Wei Han, Sheng Liang, et~al.
+\newblock {Reinforcement Learning Foundations for Deep Research Systems: A
+  Survey}, 2025{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2509.06733}.
+
+\bibitem[Li et~al.(2025{\natexlab{c}})Li, Li, Dong, Zhang, Zhang, Liu, Wang,
+  Tang, and Liu]{li2025adaptive}
+Wenjun Li, Dexun Li, Kuicai Dong, Cong Zhang, Hao Zhang, Weiwen Liu, Yasheng
+  Wang, Ruiming Tang, and Yong Liu.
+\newblock {Adaptive Tool Use in Large Language Models with Meta-Cognition
+  Trigger}, 2025{\natexlab{c}}.
+\newblock URL \url{https://arxiv.org/abs/2502.12961}.
+
+\bibitem[Li et~al.(2025{\natexlab{d}})Li, Dong, Jin, Zhang, Zhou, Zhu, Zhang,
+  and Dou]{li2025search}
+Xiaoxi Li, Guanting Dong, Jiajie Jin, Yuyao Zhang, Yujia Zhou, Yutao Zhu,
+  Peitian Zhang, and Zhicheng Dou.
+\newblock {Search-o1: Agentic Search-Enhanced Large Reasoning Models},
+  2025{\natexlab{d}}.
+\newblock URL \url{https://arxiv.org/abs/2501.05366}.
+
+\bibitem[Li et~al.(2025{\natexlab{e}})Li, Jin, Dong, Qian, Wu, Wen, Zhu, and
+  Dou]{li2025webthinker}
+Xiaoxi Li, Jiajie Jin, Guanting Dong, Hongjin Qian, Yongkang Wu, Ji-Rong Wen,
+  Yutao Zhu, and Zhicheng Dou.
+\newblock {WebThinker: Empowering Large Reasoning Models with Deep Research
+  Capability}, 2025{\natexlab{e}}.
+\newblock URL \url{https://arxiv.org/abs/2504.21776}.
+
+\bibitem[Li et~al.(2025{\natexlab{f}})Li, Zhang, Yang, Huang, Wu, Luo,
+  et~al.]{li2025towards}
+Yangning Li, Weizhi Zhang, Yuyao Yang, Wei-Chieh Huang, Yaozu Wu, Junyu Luo,
+  et~al.
+\newblock {Towards Agentic RAG with Deep Reasoning: A Survey of RAG-Reasoning
+  Systems in LLMs}, 2025{\natexlab{f}}.
+\newblock URL \url{https://arxiv.org/abs/2507.09477}.
+
+\bibitem[Li et~al.(2026{\natexlab{c}})Li, Yue, Feng, Qi, Ke, Song, Wang, Wei,
+  and King]{li2026from}
+Yifan Li, Shengbin Yue, Boyu Feng, Jinhu Qi, Bo~Ke, Zixing Song, Hongru Wang,
+  Zhongyu Wei, and Irwin King.
+\newblock {From Knowing to Acting: Benchmarking Self-Awareness Capability of
+  LLM Agents}, 2026{\natexlab{c}}.
+\newblock URL \url{https://arxiv.org/abs/2606.20661}.
+
+\bibitem[Liang et~al.(2026)Liang, Ma, Chen, Qian, Dai, Mao, Zhang, Lei, and
+  Ou]{liang2026ig}
+Zihan Liang, Yufei Ma, Ben Chen, Zhipeng Qian, Huangyu Dai, Lingtao Mao, Xuxin
+  Zhang, Chenyi Lei, and Wenwu Ou.
+\newblock {IG-Search: Step-Level Information Gain Rewards for Search-Augmented
+  Reasoning}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.15148}.
+
+\bibitem[Lin et~al.(2025{\natexlab{a}})Lin, Wu, Xu, Liu, Tang, He, Aggarwal,
+  Liu, Zhang, and Wang]{lin2025comprehensive}
+Minhua Lin, Zongyu Wu, Zhichao Xu, Hui Liu, Xianfeng Tang, Qi~He, Charu
+  Aggarwal, Hui Liu, Xiang Zhang, and Suhang Wang.
+\newblock {A Comprehensive Survey on Reinforcement Learning-based Agentic
+  Search: Foundations, Roles, Optimizations, Evaluations, and Applications},
+  2025{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2510.16724}.
+
+\bibitem[Lin et~al.(2025{\natexlab{b}})Lin, Chen, Li, yi~Lee, Chen, and
+  Meng]{lin2025adasearch}
+Tzu-Han Lin, Wei-Lin Chen, Chen-An Li, Hung yi~Lee, Yun-Nung Chen, and Yu~Meng.
+\newblock {AdaSearch: Balancing Parametric Knowledge and Search in Large
+  Language Models via Reinforcement Learning}, 2025{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2512.16883}.
+
+\bibitem[Liu et~al.(2026{\natexlab{a}})Liu, Song, Chen, Gong, Yu, and
+  Wang]{liu2026toolgate}
+Anjie Liu, Yan Song, Zhixun Chen, Ziqin Gong, Zhongwei Yu, and Jun Wang.
+\newblock {ToolGate: Token-Efficient Pre-Call Control for Tool-Augmented
+  Vision-Language Agents}, 2026{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2606.03054}.
+
+\bibitem[Liu et~al.(2024)Liu, Zhang, Guo, Wang, Dong, Li, Lee, Zhang, and
+  Liu]{liu2024ctrla}
+Huanshuo Liu, Hao Zhang, Zhijiang Guo, Jing Wang, Kuicai Dong, Xiangyang Li,
+  Yi~Quan Lee, Cong Zhang, and Yong Liu.
+\newblock {CtrlA: Adaptive Retrieval-Augmented Generation via Inherent
+  Control}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2405.18727}.
+
+\bibitem[Liu et~al.(2026{\natexlab{b}})Liu, Mao, Zhu, and
+  Chua]{liu2026diagnosing}
+Qi~Liu, Jiaxin Mao, Fengbin Zhu, and Tat-Seng Chua.
+\newblock {Diagnosing Search Behavior and Failure Modes in Long-Horizon Search
+  Agents}, 2026{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2608.01913}.
+
+\bibitem[Liu et~al.(2026{\natexlab{c}})Liu, Yin, Yan, Tang, Zhang, Li, Chen,
+  Wang, Cai, and Su]{liu2026bapo}
+Shiyu Liu, Yongjing Yin, Jianhao Yan, Yunbo Tang, Qinggang Zhang, Bei Li, Xin
+  Chen, Jingang Wang, Xunliang Cai, and Jinsong Su.
+\newblock {BAPO: Boundary-Aware Policy Optimization for Reliable Agentic
+  Search}, 2026{\natexlab{c}}.
+\newblock URL \url{https://arxiv.org/abs/2601.11037}.
+
+\bibitem[Liu et~al.(2025)Liu, Wang, Miao, Hsu, Yan, Chen,
+  et~al.]{liu2025budget}
+Tengxiao Liu, Zifeng Wang, Jin Miao, I-Hung Hsu, Jun Yan, Jiefeng Chen, et~al.
+\newblock {Budget-Aware Tool Use Enables Effective Agent Scaling}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2511.17006}.
+
+\bibitem[Liu et~al.(2026{\natexlab{d}})Liu, Lin, Cao, Zhang, Fang, and
+  Cao]{liu2026do}
+Yilong Liu, Xixun Lin, Pengfei Cao, Ge~Zhang, Fang Fang, and Yanan Cao.
+\newblock {Do LLMs Know Tool Irrelevance? Demystifying Structural Alignment
+  Bias in Tool Invocations}, 2026{\natexlab{d}}.
+\newblock URL \url{https://arxiv.org/abs/2604.11322}.
+
+\bibitem[Luo et~al.(2026)Luo, Wen, and Wang]{luo2026agentic}
+Han Luo, Bingbing Wen, and Lucy~Lu Wang.
+\newblock {Agentic Abstention: Do Agents Know When to Stop Instead of Act?},
+  2026.
+\newblock URL \url{https://arxiv.org/abs/2606.28733}.
+
+\bibitem[Luo(2026)]{luo2026when}
+Weimeng Luo.
+\newblock {When Should Multi-Round RAG Stop? Structured Stopping Judgments and
+  Retrieval Reduction in Search-R1}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2608.13237}.
+
+\bibitem[Maekawa et~al.(2024)Maekawa, Iso, Gurajada, and
+  Bhutani]{maekawa2024retrieval}
+Seiji Maekawa, Hayate Iso, Sairam Gurajada, and Nikita Bhutani.
+\newblock {Retrieval Helps or Hurts? A Deeper Dive into the Efficacy of
+  Retrieval Augmentation to Language Models}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.13492}.
+
+\bibitem[Mallen et~al.(2022)Mallen, Asai, Zhong, Das, Khashabi, and
+  Hajishirzi]{adaptiveretrieval_popqa_2022}
+Alex Mallen, Akari Asai, Victor Zhong, Rajarshi Das, Daniel Khashabi, and
+  Hannaneh Hajishirzi.
+\newblock {When Not to Trust Language Models: Investigating Effectiveness of
+  Parametric and Non-Parametric Memories}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2212.10511}.
+
+\bibitem[Marina et~al.(2025)Marina, Ivanov, Pletenev, Salnikov, Galimzianova,
+  Krayko, Konovalov, Panchenko, and Moskvoretskii]{marina2025llm}
+Maria Marina, Nikolay Ivanov, Sergey Pletenev, Mikhail Salnikov, Daria
+  Galimzianova, Nikita Krayko, Vasily Konovalov, Alexander Panchenko, and
+  Viktor Moskvoretskii.
+\newblock {LLM-Independent Adaptive RAG: Let the Question Speak for Itself},
+  2025.
+\newblock URL \url{https://arxiv.org/abs/2505.04253}.
+
+\bibitem[Mei et~al.(2025)Mei, Yang, Yu, Zhang, and Chen]{mei2025ai}
+Lang Mei, Zhihan Yang, Xiaohan Yu, Huanyao Zhang, and Chong Chen.
+\newblock {AI-SearchPlanner: Modular Agentic Search via Pareto-Optimal
+  Multi-Objective Reinforcement Learning}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2508.20368}.
+
+\bibitem[Min et~al.(2025)Min, Zhang, Wu, and Cheng]{min2025quco}
+Dehai Min, Kailin Zhang, Tongtong Wu, and Lu~Cheng.
+\newblock {QuCo-RAG: Quantifying Uncertainty from the Pre-training Corpus for
+  Dynamic Retrieval-Augmented Generation}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2512.19134}.
+
+\bibitem[Mishra et~al.(2026)Mishra, Niroula, Yadav, Thakur, Gyawali, and
+  Gaire]{mishra2026sok}
+Saroj Mishra, Suman Niroula, Umesh Yadav, Dilip Thakur, Srijan Gyawali, and
+  Shiva Gaire.
+\newblock {SoK: Agentic Retrieval-Augmented Generation (RAG): Taxonomy,
+  Architectures, Evaluation, and Research Directions}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2603.07379}.
+
+\bibitem[Mo et~al.(2026)Mo, Yan, Zhang, Li, Deng, Liu, and Zhang]{mo2026crisp}
+Haosi Mo, Zihao Yan, Ruiqing Zhang, Zhongli Li, Hexuan Deng, Xuebo Liu, and Min
+  Zhang.
+\newblock {CRISP: Critical Step Perception for Training Efficient Deep Search
+  Agents}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2608.01867}.
+
+\bibitem[Mohamadi et~al.(2025)Mohamadi, Wang, and Li]{mohamadi2025honesty}
+Mohamad~Amin Mohamadi, Tianhao Wang, and Zhiyuan Li.
+\newblock {Honesty over Accuracy: Trustworthy Language Models through
+  Reinforced Hesitation}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2511.11500}.
+
+\bibitem[Moskvoretskii et~al.(2025)Moskvoretskii, Lysyuk, Salnikov, Ivanov,
+  Pletenev, Galimzianova, Krayko, Konovalov, Nikishina, and
+  Panchenko]{moskvoretskii2025adaptive}
+Viktor Moskvoretskii, Maria Lysyuk, Mikhail Salnikov, Nikolay Ivanov, Sergey
+  Pletenev, Daria Galimzianova, Nikita Krayko, Vasily Konovalov, Irina
+  Nikishina, and Alexander Panchenko.
+\newblock {Adaptive Retrieval Without Self-Knowledge? Bringing Uncertainty Back
+  Home}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2501.12835}.
+
+\bibitem[Ni et~al.(2024)Ni, Bi, Guo, and Cheng]{ni2024when}
+Shiyu Ni, Keping Bi, Jiafeng Guo, and Xueqi Cheng.
+\newblock {When Do LLMs Need Retrieval Augmentation? Mitigating LLMs'
+  Overconfidence Helps Retrieval Augmentation}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.11457}.
+
+\bibitem[Ning et~al.(2024)Ning, Su, Lv, Zhang, Liu, Liu, and Xu]{ning2024wtu}
+Kangyun Ning, Yisong Su, Xueqiang Lv, Yuanzhe Zhang, Jian Liu, Kang Liu, and
+  Jinan Xu.
+\newblock {WTU-EVAL: A Whether-or-Not Tool Usage Evaluation Benchmark for Large
+  Language Models}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2407.12823}.
+
+\bibitem[Park et~al.(2025)Park, Cho, and Lee]{park2025stop}
+Jaewan Park, Solbee Cho, and Jay-Yoon Lee.
+\newblock {Stop-RAG: Value-Based Retrieval Control for Iterative RAG}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2510.14337}.
+
+\bibitem[Pathirage and Srijomkwan(2026)]{pathirage2026confident}
+Nipun~D. Pathirage and Kwan Srijomkwan.
+\newblock {Confident Fools or Careful Searchers? A Behavioural Study of When
+  LLMs Search Beyond Their Static Internal Memory}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2610.41124}.
+
+\bibitem[Patil et~al.(2025)Patil, Mao, Yan, Ji, Suresh, Stoica, and
+  Gonzalez]{bfcl_2025}
+Shishir~G. Patil, Huanzhi Mao, Fanjia Yan, Charlie Cheng-Jie Ji, Vishnu Suresh,
+  Ion Stoica, and Joseph~E. Gonzalez.
+\newblock The berkeley function calling leaderboard ({BFCL}): From tool use to
+  agentic evaluation of large language models.
+\newblock In \emph{Proceedings of the 42nd International Conference on Machine
+  Learning}, volume 267 of \emph{PMLR}, pages 48371--48392, 2025.
+
+\bibitem[Paturi et~al.(2026)Paturi, Kenzhebayev, Sethi, Raina, Sheth, and
+  Raina]{paturi2026when}
+Saanvi Paturi, Arsen Kenzhebayev, Arham Sethi, Vyas Raina, Ivaxi Sheth, and
+  Vatsal Raina.
+\newblock {When Tools Get in the Way: The Effect of Unnecessary Tool
+  Availability on LLM Answering}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2609.14157}.
+
+\bibitem[Peng et~al.(2024)Peng, Choubey, Xiong, and
+  Wu]{peng2024unanswerability}
+Xiangyu Peng, Prafulla~Kumar Choubey, Caiming Xiong, and Chien-Sheng Wu.
+\newblock {Unanswerability Evaluation for Retrieval Augmented Generation},
+  2024.
+\newblock URL \url{https://arxiv.org/abs/2412.12300}.
+
+\bibitem[Press et~al.(2022)Press, Zhang, Min, Schmidt, Smith, and
+  Lewis]{press2022measuring}
+Ofir Press, Muru Zhang, Sewon Min, Ludwig Schmidt, Noah~A. Smith, and Mike
+  Lewis.
+\newblock {Measuring and Narrowing the Compositionality Gap in Language
+  Models}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2210.03350}.
+
+\bibitem[Qi et~al.(2026)Qi, Liang, Wang, Zhang, Zhou, Zhu, Mo, Kong, Liu, and
+  Zhu]{qi2026metarag}
+Qiuyi Qi, Tian Liang, Jiamu Wang, Jinjian Zhang, Wei Zhou, Pengcheng Zhu,
+  Linjian Mo, Ming Kong, Jie Liu, and Qiang Zhu.
+\newblock {MetaRAG: Belief-Action Aligned Policy Optimization for Agentic RAG},
+  2026.
+\newblock URL \url{https://arxiv.org/abs/2608.24214}.
+
+\bibitem[Qian et~al.(2025)Qian, Acikgoz, Wang, Chen, Sil, Hakkani-Tür, Tur,
+  and Ji]{smart_2025}
+Cheng Qian, Emre~Can Acikgoz, Hongru Wang, Xiusi Chen, Avirup Sil, Dilek
+  Hakkani-Tür, Gokhan Tur, and Heng Ji.
+\newblock {SMART: Self-Aware Agent for Tool Overuse Mitigation}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2502.11435}.
+
+\bibitem[Qian et~al.(2026)Qian, Wang, Peng, You, Liu, Yu, Chen, and
+  Jiang]{qian2026when}
+Pin Qian, Su~Wang, Chong Peng, Junxian You, Lifei Liu, Haoran Yu, Yihang Chen,
+  and Xiaochong Jiang.
+\newblock {When Should Active RAG Retrieve? A Budget-Aware Evaluation of
+  Utility, Calibration, and Cost}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2607.24010}.
+
+\bibitem[Qu et~al.(2024)Qu, Dai, Wei, Cai, Wang, Yin, Xu, and Wen]{qu2024tool}
+Changle Qu, Sunhao Dai, Xiaochi Wei, Hengyi Cai, Shuaiqiang Wang, Dawei Yin,
+  Jun Xu, and Ji-Rong Wen.
+\newblock {Tool Learning with Large Language Models: A Survey}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2405.17935}.
+
+\bibitem[Qwen et~al.(2024)Qwen, :, Yang, Yang, Zhang, Hui,
+  et~al.]{qwen2024qwen}
+Qwen, :, An~Yang, Baosong Yang, Beichen Zhang, Binyuan Hui, et~al.
+\newblock {Qwen2.5 Technical Report}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2412.15115}.
+
+\bibitem[Ren et~al.(2023)Ren, Wang, Qu, Zhao, Liu, Tian, Wu, Wen, and
+  Wang]{ren2023investigating}
+Ruiyang Ren, Yuhao Wang, Yingqi Qu, Wayne~Xin Zhao, Jing Liu, Hao Tian, Hua Wu,
+  Ji-Rong Wen, and Haifeng Wang.
+\newblock {Investigating the Factual Knowledge Boundary of Large Language
+  Models with Retrieval Augmentation}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2307.11019}.
+
+\bibitem[Robertson and Zaragoza(2009)]{robertson2009bm25}
+Stephen Robertson and Hugo Zaragoza.
+\newblock The probabilistic relevance framework: {BM25} and beyond.
+\newblock \emph{Foundations and Trends in Information Retrieval}, 3\penalty0
+  (4):\penalty0 333--389, 2009.
+
+\bibitem[Roh and Han(2026)]{roh2026halt}
+Daeyoung Roh and Donghee Han.
+\newblock {HALT: Verification-Aware Stopping for Retrieval-Augmented Search
+  Agents}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2608.02009}.
+
+\bibitem[Ross et~al.(2025)Ross, Mahabaleshwarkar, and Suhara]{when2call_2025}
+Hayley Ross, Ameya~Sunil Mahabaleshwarkar, and Yoshi Suhara.
+\newblock {When2Call: When (not) to Call Tools}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2504.18851}.
+
+\bibitem[Schick et~al.(2023)Schick, Dwivedi-Yu, Dessì, Raileanu, Lomeli,
+  Zettlemoyer, Cancedda, and Scialom]{schick2023toolformer}
+Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, Roberta Raileanu, Maria Lomeli,
+  Luke Zettlemoyer, Nicola Cancedda, and Thomas Scialom.
+\newblock {Toolformer: Language Models Can Teach Themselves to Use Tools},
+  2023.
+\newblock URL \url{https://arxiv.org/abs/2302.04761}.
+
+\bibitem[Sha et~al.(2025)Sha, Cui, and Wang]{sha2025sem}
+Zeyang Sha, Shiwen Cui, and Weiqiang Wang.
+\newblock {SEM: Reinforcement Learning for Search-Efficient Large Language
+  Models}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2505.07903}.
+
+\bibitem[Shakya et~al.(2026)Shakya, Hartl, Hochreiter, and
+  Pöppel]{shakya2026adaptive}
+Srijan Shakya, Anamaria-Roberta Hartl, Sepp Hochreiter, and Korbinian Pöppel.
+\newblock {Adaptive Retrieval helps Reasoning in LLMs -- but mostly if it's not
+  used}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2602.07213}.
+
+\bibitem[She et~al.(2026)She, Deng, Ge, and Liu]{she2026confidence}
+Chengying She, Siyu Deng, Haiyan Ge, and Lizhuang Liu.
+\newblock {Confidence-Based Adaptive Retrieval Fails Where It Matters Most: A
+  Paradox in Biomedical Question Answering}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.33210}.
+
+\bibitem[Singh et~al.(2025)Singh, Ehtesham, Kumar, Khoei, and
+  Vasilakos]{singh2025agentic}
+Aditi Singh, Abul Ehtesham, Saket Kumar, Tala~Talaei Khoei, and Athanasios~V.
+  Vasilakos.
+\newblock {Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG},
+  2025.
+\newblock URL \url{https://arxiv.org/abs/2501.09136}.
+
+\bibitem[Song et~al.(2025{\natexlab{a}})Song, Jiang, Min, Chen, Chen, Zhao,
+  Fang, and Wen]{song2025r}
+Huatong Song, Jinhao Jiang, Yingqian Min, Jie Chen, Zhipeng Chen, Wayne~Xin
+  Zhao, Lei Fang, and Ji-Rong Wen.
+\newblock {R1-Searcher: Incentivizing the Search Capability in LLMs via
+  Reinforcement Learning}, 2025{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2503.05592}.
+
+\bibitem[Song et~al.(2025{\natexlab{b}})Song, Jiang, Tian, Chen, Wu, Zhao, Min,
+  Zhao, Fang, and Wen]{song2025rb}
+Huatong Song, Jinhao Jiang, Wenqing Tian, Zhipeng Chen, Yuhuan Wu, Jiahao Zhao,
+  Yingqian Min, Wayne~Xin Zhao, Lei Fang, and Ji-Rong Wen.
+\newblock {R1-Searcher++: Incentivizing the Dynamic Knowledge Acquisition of
+  LLMs via Reinforcement Learning}, 2025{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2505.17005}.
+
+\bibitem[Su et~al.(2025)Su, Healey, Nakov, and Cardie]{su2025fast}
+Jinyan Su, Jennifer Healey, Preslav Nakov, and Claire Cardie.
+\newblock {Fast or Better? Balancing Accuracy and Cost in Retrieval-Augmented
+  Generation with Flexible User Control}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2502.12145}.
+
+\bibitem[Su et~al.(2024)Su, Tang, Ai, Wu, and Liu]{dragin_2024}
+Weihang Su, Yichen Tang, Qingyao Ai, Zhijing Wu, and Yiqun Liu.
+\newblock {DRAGIN: Dynamic Retrieval Augmented Generation based on the
+  Information Needs of Large Language Models}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2403.10081}.
+
+\bibitem[Sun et~al.(2026{\natexlab{a}})Sun, Liu, Yan, Wang, and
+  Weng]{sun2026llm}
+Chung-En Sun, Linbo Liu, Ge~Yan, Zimo Wang, and Tsui-Wei Weng.
+\newblock {LLM Agents Already Know When to Call Tools -- Even Without
+  Reasoning}, 2026{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2605.09252}.
+
+\bibitem[Sun et~al.(2025)Sun, Qiao, Guo, Fan, Hou, Jiang, Xie, Zhang, Huang,
+  and Zhou]{sun2025zerosearch}
+Hao Sun, Zile Qiao, Jiayan Guo, Xuanbo Fan, Yingyan Hou, Yong Jiang, Pengjun
+  Xie, Yan Zhang, Fei Huang, and Jingren Zhou.
+\newblock {ZeroSearch: Incentivize the Search Capability of LLMs without
+  Searching}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2505.04588}.
+
+\bibitem[Sun et~al.(2026{\natexlab{b}})Sun, Chong, Tu, Zhang, Zhang, Chai,
+  Wang, Lin, Yin, and Zhao]{sun2026autosearch}
+Jingbo Sun, Wenyue Chong, Songjun Tu, Qichao Zhang, Yaocheng Zhang, Jiajun
+  Chai, Xiaohan Wang, Wei Lin, Guojun Yin, and Dongbin Zhao.
+\newblock {AutoSearch: Adaptive Search Depth for Efficient Agentic RAG via
+  Reinforcement Learning}, 2026{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2604.17337}.
+
+\bibitem[Sun et~al.(2026{\natexlab{c}})Sun, Wu, and Mao]{sun2026search}
+Minhao Sun, Zhijing Wu, and Xian-Ling Mao.
+\newblock {Search When Needed, Proceed When Reliable: Metacognitive Reliability
+  Supervision for Efficient Agentic Search}, 2026{\natexlab{c}}.
+\newblock URL \url{https://arxiv.org/abs/2610.41738}.
+
+\bibitem[Sun et~al.(2026{\natexlab{d}})Sun, Li, Hong, Fu, and Xiao]{sun2026one}
+Xiaowei Sun, Jin Li, Yili Hong, Yikun Fu, and Yanghua Xiao.
+\newblock {One Policy, Any Budget: Internalizing Budget-Aware Search via
+  Reinforcement Learning}, 2026{\natexlab{d}}.
+\newblock URL \url{https://arxiv.org/abs/2609.00813}.
+
+\bibitem[Tan et~al.(2024)Tan, Dou, Zhu, Guo, Fang, and Wen]{tan2024small}
+Jiejun Tan, Zhicheng Dou, Yutao Zhu, Peidong Guo, Kun Fang, and Ji-Rong Wen.
+\newblock {Small Models, Big Insights: Leveraging Slim Proxy Models To Decide
+  When and What to Retrieve for LLMs}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.12052}.
+
+\bibitem[Tang et~al.(2026{\natexlab{a}})Tang, Li, Li, Yang, Zhai, Sun, Huang,
+  and Wu]{tang2026retrieval}
+Chenming Tang, Haolin Li, Yiran Li, Zixian Yang, Lizhu Zhai, Rui Sun, Qizhou
+  Huang, and Yunfang Wu.
+\newblock {Retrieval-Augmented Generation in the Agentic Era: Tradition,
+  Present, and Prospect}, 2026{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2611.30181}.
+
+\bibitem[Tang et~al.(2024)Tang, Gao, Li, Du, Li, and Xie]{tang2024mba}
+Xiaqiang Tang, Qiang Gao, Jian Li, Nan Du, Qi~Li, and Sihong Xie.
+\newblock {MBA-RAG: a Bandit Approach for Adaptive Retrieval-Augmented
+  Generation through Question Complexity}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2412.01572}.
+
+\bibitem[Tang et~al.(2026{\natexlab{b}})Tang, Yang, Liu, Xiang, Chen, Zhang,
+  and Su]{tang2026saas}
+Yunbo Tang, Chengyi Yang, Shiyu Liu, Zhishang Xiang, Zerui Chen, Qinggang
+  Zhang, and Jinsong Su.
+\newblock {SAAS: Self-Aware Reinforcement Learning for Over-Search Mitigation
+  in Agentic Search}, 2026{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2605.29796}.
+
+\bibitem[Thakur et~al.(2026)Thakur, Saparov, and
+  Ribeiro]{thakur2026declinecraft}
+Atharva Thakur, Abulhair Saparov, and Bruno Ribeiro.
+\newblock {DeclineCraft: A RAG Abstention Benchmark for Jointly Measuring
+  Combined Retrieval and Parametric Knowledge}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2610.28340}.
+
+\bibitem[Trivedi et~al.(2021)Trivedi, Balasubramanian, Khot, and
+  Sabharwal]{trivedi2021musique}
+Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, and Ashish Sabharwal.
+\newblock {MuSiQue: Multihop Questions via Single-hop Question Composition},
+  2021.
+\newblock URL \url{https://arxiv.org/abs/2108.00573}.
+
+\bibitem[Trivedi et~al.(2022)Trivedi, Balasubramanian, Khot, and
+  Sabharwal]{ircot_2022}
+Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, and Ashish Sabharwal.
+\newblock {Interleaving Retrieval with Chain-of-Thought Reasoning for
+  Knowledge-Intensive Multi-Step Questions}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2212.10509}.
+
+\bibitem[Voloshyn(2026)]{voloshyn2026l}
+Sergii Voloshyn.
+\newblock {L-RAG: Balancing Context and Retrieval with Entropy-Based Lazy
+  Loading}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2601.06551}.
+
+\bibitem[Wang et~al.(2024)Wang, Xue, Zhou, Zhang, Wang, Wang, Chen, and fai
+  Wong]{wang2024self}
+Hongru Wang, Boyang Xue, Baohang Zhou, Tianhua Zhang, Cunxiang Wang, Huimin
+  Wang, Guanhua Chen, and Kam fai Wong.
+\newblock {Self-DC: When to Reason and When to Act? Self Divide-and-Conquer for
+  Compositional Unknown Questions}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.13514}.
+
+\bibitem[Wang et~al.(2025{\natexlab{a}})Wang, Qian, Li, Qiu, Xue, Wang, Ji,
+  Storkey, and Wong]{wang2025position}
+Hongru Wang, Cheng Qian, Manling Li, Jiahao Qiu, Boyang Xue, Mengdi Wang, Heng
+  Ji, Amos Storkey, and Kam-Fai Wong.
+\newblock {Position: Agent Should Invoke External Tools ONLY When Epistemically
+  Necessary}, 2025{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2506.00886}.
+
+\bibitem[Wang et~al.(2025{\natexlab{b}})Wang, Qian, Zhong, Chen, Qiu, Huang,
+  Jin, Wang, Wong, and Ji]{otc_2025}
+Hongru Wang, Cheng Qian, Wanjun Zhong, Xiusi Chen, Jiahao Qiu, Shijue Huang,
+  Bowen Jin, Mengdi Wang, Kam-Fai Wong, and Heng Ji.
+\newblock {Acting Less is Reasoning More! Teaching Model to Act Efficiently},
+  2025{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2504.14870}.
+
+\bibitem[Wang et~al.(2022)Wang, Yang, Huang, Jiao, Yang, Jiang, Majumder, and
+  Wei]{wang2022text}
+Liang Wang, Nan Yang, Xiaolong Huang, Binxing Jiao, Linjun Yang, Daxin Jiang,
+  Rangan Majumder, and Furu Wei.
+\newblock {Text Embeddings by Weakly-Supervised Contrastive Pre-training},
+  2022.
+\newblock URL \url{https://arxiv.org/abs/2212.03533}.
+
+\bibitem[Wang et~al.(2025{\natexlab{c}})Wang, Chen, Yang, Huang, Dou, and
+  Wei]{wang2025chain}
+Liang Wang, Haonan Chen, Nan Yang, Xiaolong Huang, Zhicheng Dou, and Furu Wei.
+\newblock {Chain-of-Retrieval Augmented Generation}, 2025{\natexlab{c}}.
+\newblock URL \url{https://arxiv.org/abs/2501.14342}.
+
+\bibitem[Wang et~al.(2025{\natexlab{d}})Wang, Hu, Liu, Zhu, Hou, Huang,
+  et~al.]{wang2025efficient}
+Ningning Wang, Xavier Hu, Pai Liu, He~Zhu, Yue Hou, Heyuan Huang, et~al.
+\newblock {Efficient Agents: Building Effective Agents While Reducing Cost},
+  2025{\natexlab{d}}.
+\newblock URL \url{https://arxiv.org/abs/2508.02694}.
+
+\bibitem[Wang et~al.(2025{\natexlab{e}})Wang, Wei, Zhu, and
+  Meng]{wang2025beyond}
+Yiding Wang, Zhepei Wei, Xinyu Zhu, and Yu~Meng.
+\newblock {Beyond Outcome Reward: Decoupling Search and Answering Improves LLM
+  Agents}, 2025{\natexlab{e}}.
+\newblock URL \url{https://arxiv.org/abs/2510.04695}.
+
+\bibitem[Wang et~al.(2023)Wang, Li, Sun, and Liu]{skr_2023}
+Yile Wang, Peng Li, Maosong Sun, and Yang Liu.
+\newblock {Self-Knowledge Guided Retrieval Augmentation for Large Language
+  Models}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2310.05002}.
+
+\bibitem[Wang et~al.(2025{\natexlab{f}})Wang, wei, and Ling]{wang2025retrieval}
+Yufeng Wang, Lu~wei, and Haibin Ling.
+\newblock {Retrieval as a Decision: Training-Free Adaptive Gating for Efficient
+  RAG}, 2025{\natexlab{f}}.
+\newblock URL \url{https://arxiv.org/abs/2511.09803}.
+
+\bibitem[Wang et~al.(2025{\natexlab{g}})Wang, Zheng, An, Ouyang, Cai, Wang, and
+  Wu]{wang2025stepsearch}
+Ziliang Wang, Xuhui Zheng, Kang An, Cijun Ouyang, Jialu Cai, Yuhang Wang, and
+  Yichao Wu.
+\newblock {StepSearch: Igniting LLMs Search Ability via Step-Wise Proximal
+  Policy Optimization}, 2025{\natexlab{g}}.
+\newblock URL \url{https://arxiv.org/abs/2505.15107}.
+
+\bibitem[Wei et~al.(2025)Wei, Yu, Weng, Pan, Li, and Du]{wei2025autotir}
+Yifan Wei, Xiaoyan Yu, Yixuan Weng, Tengfei Pan, Angsheng Li, and Li~Du.
+\newblock {AutoTIR: Autonomous Tools Integrated Reasoning via Reinforcement
+  Learning}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2507.21836}.
+
+\bibitem[Wen et~al.(2024)Wen, Yao, Feng, Xu, Tsvetkov, Howe, and
+  Wang]{wen2024know}
+Bingbing Wen, Jihan Yao, Shangbin Feng, Chenjun Xu, Yulia Tsvetkov, Bill Howe,
+  and Lucy~Lu Wang.
+\newblock {Know Your Limits: A Survey of Abstention in Large Language Models},
+  2024.
+\newblock URL \url{https://arxiv.org/abs/2407.18418}.
+
+\bibitem[Wu et~al.(2025{\natexlab{a}})Wu, Gu, Chang, and Peng]{wu2025self}
+Di~Wu, Jia-Chen Gu, Kai-Wei Chang, and Nanyun Peng.
+\newblock {Self-Routing RAG: Binding Selective Retrieval with Knowledge
+  Verbalization}, 2025{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2504.01018}.
+
+\bibitem[Wu et~al.(2025{\natexlab{b}})Wu, Deng, Li, Liu, You, Li, Ma, and
+  Liu]{wu2025mmsearch}
+Jinming Wu, Zihao Deng, Wei Li, Yiding Liu, Bo~You, Bo~Li, Zejun Ma, and Ziwei
+  Liu.
+\newblock {MMSearch-R1: Incentivizing LMMs to Search}, 2025{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2506.20670}.
+
+\bibitem[Wu et~al.(2025{\natexlab{c}})Wu, Zhang, Wan, Zhao, He, Du, and
+  Chen]{wu2025hiprag}
+Peilin Wu, Mian Zhang, Kun Wan, Wentian Zhao, Kaiyu He, Xinya Du, and Zhiyu
+  Chen.
+\newblock {HiPRAG: Hierarchical Process Rewards for Efficient Agentic Retrieval
+  Augmented Generation}, 2025{\natexlab{c}}.
+\newblock URL \url{https://arxiv.org/abs/2510.07794}.
+
+\bibitem[Wu et~al.(2025{\natexlab{d}})Wu, Zhang, Zhang, Du, and
+  Chen]{searchwisely_2025}
+Peilin Wu, Mian Zhang, Xinlu Zhang, Xinya Du, and Zhiyu~Zoey Chen.
+\newblock {Search Wisely: Mitigating Sub-optimal Agentic Searches By Reducing
+  Uncertainty}, 2025{\natexlab{d}}.
+\newblock URL \url{https://arxiv.org/abs/2505.17281}.
+
+\bibitem[Wu et~al.(2026)Wu, Das, Amani, Nag, Lee, Gummadi, Ravichander, and
+  Zafar]{wu2026call}
+Qinyuan Wu, Soumi Das, Mahsa Amani, Arijit Nag, Seungeon Lee, Krishna~P.
+  Gummadi, Abhilasha Ravichander, and Muhammad~Bilal Zafar.
+\newblock {To Call or Not to Call: A Framework to Assess and Optimize LLM Tool
+  Calling}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2605.00737}.
+
+\bibitem[Xi et~al.(2025)Xi, Lin, Xiao, Zhou, Shan, Gao, Zhu, Liu, Yu, and
+  Zhang]{xi2025survey}
+Yunjia Xi, Jianghao Lin, Yongzhao Xiao, Zheli Zhou, Rong Shan, Te~Gao, Jiachen
+  Zhu, Weiwen Liu, Yong Yu, and Weinan Zhang.
+\newblock {A Survey of LLM-based Deep Search Agents: Paradigm, Optimization,
+  Evaluation, and Challenges}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2508.05668}.
+
+\bibitem[Xie et~al.(2026{\natexlab{a}})Xie, Sun, Chen, Zheng, Liu, and
+  Song]{xie2026hoprefusalbench}
+Jianan Xie, Xin Sun, Zhongqi Chen, Xing Zheng, Qiang Liu, and Bowen Song.
+\newblock {HopRefusalBench: Diagnosing Refusal Failures in Search-Augmented
+  Agents for Multi-Hop Reasoning}, 2026{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2608.01358}.
+
+\bibitem[Xie et~al.(2026{\natexlab{b}})Xie, Gopinath, Qiu, Lin, Sun, Potdar,
+  and Dhingra]{xie2026over}
+Roy Xie, Deepak Gopinath, David Qiu, Dong Lin, Haitian Sun, Saloni Potdar, and
+  Bhuwan Dhingra.
+\newblock {Over-Searching in Search-Augmented Large Language Models},
+  2026{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2601.05503}.
+
+\bibitem[Xie et~al.(2026{\natexlab{c}})Xie, Wang, Yang, Feng, Shen, Wang, and
+  Gu]{xie2026slimsearcher}
+Zequn Xie, Junjie Wang, Dan Yang, Jie Feng, Yue Shen, Jian Wang, and Jinjie Gu.
+\newblock {SlimSearcher: Training Efficiency-Aware Web Agents via Adaptive
+  Reward Gating}, 2026{\natexlab{c}}.
+\newblock URL \url{https://arxiv.org/abs/2606.07074}.
+
+\bibitem[Xu et~al.(2026)Xu, Li, Ma, Ou, Zhang, He, et~al.]{xu2026evolution}
+Haoyuan Xu, Chang Li, Xinyan Ma, Xianhao Ou, Zihan Zhang, Tao He, et~al.
+\newblock {The Evolution of Tool Use in LLM Agents: From Single-Tool Call to
+  Multi-Tool Orchestration}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2603.22862}.
+
+\bibitem[Xu et~al.(2024)Xu, Zhu, Pan, Wang, Zhu, Ma, Cao, Chen, and
+  Yu]{xu2024reducing}
+Hongshen Xu, Zichen Zhu, Lei Pan, Zihan Wang, Su~Zhu, Da~Ma, Ruisheng Cao,
+  Lu~Chen, and Kai Yu.
+\newblock {Reducing Tool Hallucination via Reliability Alignment}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2412.04141}.
+
+\bibitem[Xu et~al.(2025)Xu, Wang, Zhu, Pan, Chen, Chen, and
+  Yu]{xu2025alignment}
+Hongshen Xu, Zihan Wang, Zichen Zhu, Lei Pan, Xingyu Chen, Lu~Chen, and Kai Yu.
+\newblock {Alignment for Efficient Tool Calling of Large Language Models},
+  2025.
+\newblock URL \url{https://arxiv.org/abs/2503.06708}.
+
+\bibitem[Yan et~al.(2026)Yan, Tong, Xue, Tang, Wang, Shi, Zhang, Li, and
+  Zou]{yan2026act}
+Shilin Yan, Jintao Tong, Hongwei Xue, Xiaojun Tang, Yangyang Wang, Kunyu Shi,
+  Guannan Zhang, Ruixuan Li, and Yixiong Zou.
+\newblock {Act Wisely: Cultivating Meta-Cognitive Tool Use in Agentic
+  Multimodal Models}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.08545}.
+
+\bibitem[Yang et~al.(2025)Yang, Zeng, Rao, and Zhang]{yang2025knowing}
+Diji Yang, Linda Zeng, Jinmeng Rao, and Yi~Zhang.
+\newblock {Knowing You Don't Know: Learning When to Continue Search in
+  Multi-round RAG through Self-Practicing}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2505.02811}.
+
+\bibitem[Yang et~al.(2026)Yang, Li, Zhou, Zhu, Qu, Fan, et~al.]{yang2026toward}
+Xiaofang Yang, Lijun Li, Heng Zhou, Tong Zhu, Xiaoye Qu, Yuchen Fan, et~al.
+\newblock {Toward Efficient Agents: Memory, Tool learning, and Planning}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2601.14192}.
+
+\bibitem[Yang et~al.(2018)Yang, Qi, Zhang, Bengio, Cohen, Salakhutdinov, and
+  Manning]{yang2018hotpotqa}
+Zhilin Yang, Peng Qi, Saizheng Zhang, Yoshua Bengio, William~W. Cohen, Ruslan
+  Salakhutdinov, and Christopher~D. Manning.
+\newblock {HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question
+  Answering}, 2018.
+\newblock URL \url{https://arxiv.org/abs/1809.09600}.
+
+\bibitem[Yao et~al.(2022)Yao, Zhao, Yu, Du, Shafran, Narasimhan, and
+  Cao]{yao2022react}
+Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan,
+  and Yuan Cao.
+\newblock {ReAct: Synergizing Reasoning and Acting in Language Models}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2210.03629}.
+
+\bibitem[Yao et~al.(2024)Yao, Qi, Pan, Cao, Hu, Liu, Hou, and Li]{seakr_2024}
+Zijun Yao, Weijian Qi, Liangming Pan, Shulin Cao, Linmei Hu, Weichuan Liu, Lei
+  Hou, and Juanzi Li.
+\newblock {SeaKR: Self-aware Knowledge Retrieval for Adaptive Retrieval
+  Augmented Generation}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2406.19215}.
+
+\bibitem[Ye et~al.(2026)Ye, Yao, Zhu, Yang, Gan, Lu, Weng, Yao, and
+  Jiang]{ye2026care}
+Xiaoyang Ye, Xiao Yao, Hairui Zhu, Yiying Yang, Bei Gan, Jinliang Lu, Tengjin
+  Weng, Yuan Yao, and Wenhao Jiang.
+\newblock {CARE-PO: Controllable Tool-Call Efficiency for LLM Agents}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.12125}.
+
+\bibitem[Yu et~al.(2024)Yu, Zhang, and Feng]{yu2024auto}
+Tian Yu, Shaolei Zhang, and Yang Feng.
+\newblock {Auto-RAG: Autonomous Retrieval-Augmented Generation for Large
+  Language Models}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2411.19443}.
+
+\bibitem[Zeng et~al.(2026)Zeng, You, Liu, Du, Ding, Hou, et~al.]{zeng2026tool}
+Yirong Zeng, Shen You, Yufei Liu, Qunyao Du, Xiao Ding, Yutai Hou, et~al.
+\newblock {The Tool-Overuse Illusion: Why Does LLM Prefer External Tools over
+  Internal Knowledge?}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.19749}.
+
+\bibitem[Zhang et~al.(2025)Zhang, Wang, Xu, Zhang, Lyu, Chen,
+  et~al.]{zhang2025tearag}
+Chao Zhang, Yuhao Wang, Derong Xu, Haoxin Zhang, Yuanjie Lyu, Yuhao Chen,
+  et~al.
+\newblock {TeaRAG: A Token-Efficient Agentic Retrieval-Augmented Generation
+  Framework}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2511.05385}.
+
+\bibitem[Zhang et~al.(2026{\natexlab{a}})Zhang, Wan, Yu, Wu, Zhou, Tsang, and
+  An]{zhang2026judged}
+Chubin Zhang, Zhenglin Wan, Xingrui Yu, Jingxuan Wu, Yaxin Zhou, Ivor Tsang,
+  and Bo~An.
+\newblock {Judged Useless, Queried Anyway: Tool-Using Agents Rarely Turn Their
+  Own Evidence Judgments into Stopping Decisions}, 2026{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2610.06191}.
+
+\bibitem[Zhang et~al.(2026{\natexlab{b}})Zhang, Fan, Zheng, Niu, Huang, Keung,
+  and Chen]{zhang2026answer}
+Fengji Zhang, Tianyu Fan, Yuxiang Zheng, Xinyao Niu, Chengen Huang, Jacky
+  Keung, and Bei Chen.
+\newblock {To Answer or to Abstain: Mitigating Search-Agent Hallucinations via
+  Abstention-Aware Reinforcement Learning}, 2026{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2607.10738}.
+
+\bibitem[Zhang et~al.(2026{\natexlab{c}})Zhang, Song, Wu, Chen, Zhang, Tian,
+  et~al.]{zhang2026prunetir}
+Luan Zhang, Dandan Song, Zhijing Wu, Zhengyu Chen, Chen Zhang, Yuhang Tian,
+  et~al.
+\newblock {PruneTIR: Inference-Time Tool Call Pruning for Effective yet
+  Efficient Tool-Integrated Reasoning}, 2026{\natexlab{c}}.
+\newblock URL \url{https://arxiv.org/abs/2605.09931}.
+
+\bibitem[Zhang et~al.(2026{\natexlab{d}})Zhang, Dong, Li, Zhang, Li, Jia,
+  et~al.]{zhang2026search}
+Wenlin Zhang, Kuicai Dong, Junyi Li, Yingyi Zhang, Xiaopeng Li, Pengyue Jia,
+  et~al.
+\newblock {To Search or Not to Search: Aligning the Decision Boundary of Deep
+  Search Agents via Causal Intervention}, 2026{\natexlab{d}}.
+\newblock URL \url{https://arxiv.org/abs/2602.03304}.
+
+\bibitem[Zhang and Sun(2026)]{zhang2026knowing}
+Xinyu Zhang and Weiwei Sun.
+\newblock {Knowing When the Evidence Is Enough: Requirement-Directed Search
+  with Horn-Closure Certificates}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2610.34684}.
+
+\bibitem[Zhang et~al.(2024{\natexlab{a}})Zhang, Wang, Jiang, Qiao, Chen, Li,
+  Mu, Hu, Xie, and Huang]{zhang2024kbm}
+Zhen Zhang, Xinyu Wang, Yong Jiang, Zile Qiao, Zhuo Chen, Guangyu Li, Feiteng
+  Mu, Mengting Hu, Pengjun Xie, and Fei Huang.
+\newblock {KBM: Delineating Knowledge Boundary for Adaptive Retrieval in Large
+  Language Models}, 2024{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2411.06207}.
+
+\bibitem[Zhang et~al.(2024{\natexlab{b}})Zhang, Fang, and
+  Chen]{zhang2024retrievalqa}
+Zihan Zhang, Meng Fang, and Ling Chen.
+\newblock {RetrievalQA: Assessing Adaptive Retrieval-Augmented Generation for
+  Short-form Open-Domain Question Answering}, 2024{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2402.16457}.
+
+\bibitem[Zhao et~al.(2025)Zhao, Yu, Xu, Singh, Shukla, and
+  Akkiraju]{zhao2025parallelsearch}
+Shu Zhao, Tan Yu, Anbang Xu, Japinder Singh, Aaditya Shukla, and Rama Akkiraju.
+\newblock {ParallelSearch: Train your LLMs to Decompose Query and Search
+  Sub-queries in Parallel with Reinforcement Learning}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2508.09303}.
+
+\bibitem[Zhou et~al.(2026)Zhou, Zeng, Lu, Xie, Liu, Yan, and
+  Shao]{zhou2026exploring}
+Yijin Zhou, Linqian Zeng, Xiaoya Lu, Wenyuan Xie, Dongrui Liu, Junchi Yan, and
+  Jing Shao.
+\newblock {Exploring Agentic Tool-Calling Decisions via Uncertainty-Aligned
+  Reinforcement Learning}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2606.06976}.
+
+\bibitem[Zhou et~al.(2024)Zhou, Liu, Jin, Nie, and Dou]{zhou2024metacognitive}
+Yujia Zhou, Zheng Liu, Jiajie Jin, Jian-Yun Nie, and Zhicheng Dou.
+\newblock {Metacognitive Retrieval-Augmented Large Language Models}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.11626}.
+
+\bibitem[Zou et~al.(2026)Zou, Liu, Bi, Wang, Zhao, and Zhi]{zou2026cobra}
+Wenhao Zou, Xianglong Liu, Wendong Bi, Hanjie Wang, Simin Zhao, and Gong Zhi.
+\newblock {CoBRA: Learning Tool-Use Boundaries via Counterfactual Margins},
+  2026.
+\newblock URL \url{https://arxiv.org/abs/2609.00967}.
+
+\bibitem[Zubkova et~al.(2025)Zubkova, Park, and Lee]{zubkova2025sugar}
+Hanna Zubkova, Ji-Hoon Park, and Seong-Whan Lee.
+\newblock {SUGAR: Leveraging Contextual Confidence for Smarter Retrieval},
+  2025.
+\newblock URL \url{https://arxiv.org/abs/2501.04899}.
+
+\end{thebibliography}
