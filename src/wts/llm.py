@@ -110,6 +110,7 @@ class VLLMBackend(Backend):
         base_tok = kw.pop("tokenizer_base", None)
         if base_tok and "tokenizer" not in kw:
             kw["tokenizer"] = rebuilt_tokenizer_dir(model, base_tok)
+        self.max_model_len = max_model_len
         self.llm = LLM(model=model, dtype=dtype, max_model_len=max_model_len,
                        gpu_memory_utilization=gpu_memory_utilization, max_logprobs=max_logprobs,
                        enable_prefix_caching=enable_prefix_caching, trust_remote_code=True, **kw)
@@ -142,10 +143,23 @@ class VLLMBackend(Backend):
         if logprob_token_ids is not None and "logprob_token_ids" in self._sp_args:
             kw["logprob_token_ids"] = list(logprob_token_ids)
             kw["logprobs"] = len(kw["logprob_token_ids"])   # vLLM requires the two to agree
-        sp = self._SP(**kw)
-        outs = self.llm.generate(list(prompts), sp, use_tqdm=len(prompts) > 64)
+        # Context guard: a long agent transcript must not crash the whole batch. Each request gets
+        # max_tokens clipped to the room left; a prompt with no room returns an empty "length" output.
+        prompts = list(prompts)
+        limit = getattr(self, "max_model_len", None)
+        lens = [len(x) for x in self.tokenizer(prompts, add_special_tokens=True)["input_ids"]] if limit else None
+        ok = [i for i in range(len(prompts)) if not limit or limit - lens[i] - 1 >= 1]
+        sps = [self._SP(**{**kw, "max_tokens": max_tokens if not limit else min(max_tokens, limit - lens[i] - 1)})
+               for i in ok]
+        outs_ok = self.llm.generate([prompts[i] for i in ok], sps, use_tqdm=len(ok) > 64) if ok else []
+        outs = [None] * len(prompts)
+        for i, o in zip(ok, outs_ok):
+            outs[i] = o
         res = []
-        for o in outs:
+        for i, o in enumerate(outs):
+            if o is None:
+                res.append([Gen(text="", n_prompt=lens[i], finish_reason="length") for _ in range(n)])
+                continue
             gens = []
             for c in o.outputs:
                 g = Gen(text=c.text, n_prompt=len(o.prompt_token_ids or []), n_gen=len(c.token_ids),

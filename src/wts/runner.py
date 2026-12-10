@@ -216,10 +216,32 @@ def _run_isolated(cfg, mcfg, only_method, only_dataset, labels, log) -> bool:
         out_lines.append(line)
     rc = p.wait()
     os.unlink(f.name)
+    _drop_model_cache(mcfg["hf"], log)
     if rc != 0:
         log(f"!! {mcfg['tag']} subprocess exited with code {rc}; skipping it (re-run to retry, finished work is kept)")
         return False
     return not any(l.startswith(f"!! could not load {mcfg['tag']}") for l in out_lines)
+
+
+def _drop_model_cache(hf_id: str, log, min_free_gb: float = 60.0) -> None:
+    """Delete a finished model's weights from the HF cache when local disk runs low.
+
+    Colab's disk also holds the 65 GB exact e5 vectors, so ten 15 GB checkpoints do not fit.
+    Results are on Drive; a rerun simply downloads the model again (~1 min).
+    """
+    import shutil
+
+    try:
+        if shutil.disk_usage("/").free / 1e9 >= min_free_gb:
+            return
+        from huggingface_hub.constants import HF_HUB_CACHE
+
+        d = os.path.join(HF_HUB_CACHE, "models--" + hf_id.replace("/", "--"))
+        if os.path.isdir(d):
+            shutil.rmtree(d, ignore_errors=True)
+            log(f"  (freed disk: removed cached weights of {hf_id})")
+    except Exception:
+        pass
 
 
 def _labels_done(cfg, mcfg, data, only_dataset=None) -> bool:

@@ -334,6 +334,8 @@ class TagAgent(Method):
                     else:
                         to_search.append(e)
                         queries.append(q.replace('"', "").replace("\t", " ") if sp.name == "r1searcher" else q)
+                elif g.finish_reason == "length" and g.n_gen == 0:
+                    pass   # context full: leave the loop; an answer is forced below
                 elif g.finish_reason == "length" and sp.no_query_suffix:
                     s["ctx"] += sp.no_query_suffix
                     nxt.append(e)
@@ -360,7 +362,11 @@ class TagAgent(Method):
             for e, o in zip(left, outs):
                 s = st[e.id]
                 s["t"].add_gen(o[0])
-                s["t"].answer = _strip_answer(sp.answer_post(o[0].text.replace("</answer>", "")))
+                forced = _strip_answer(sp.answer_post(o[0].text.replace("</answer>", "")))
+                if not forced and o[0].n_gen == 0:   # context full: no room to force an answer
+                    forced = _strip_answer(sp.answer_post(_fallback_answer(s["gen"])))
+                    s["t"].extra["context_full"] = True
+                s["t"].answer = forced
                 s["t"].forced = True
         for e in examples:
             st[e.id]["t"].transcript = st[e.id]["gen"]
