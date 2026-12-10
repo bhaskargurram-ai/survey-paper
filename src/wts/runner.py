@@ -240,6 +240,9 @@ def _drop_model_cache(hf_id: str, log, min_free_gb: float = 60.0) -> None:
         if os.path.isdir(d):
             shutil.rmtree(d, ignore_errors=True)
             log(f"  (freed disk: removed cached weights of {hf_id})")
+        xet = os.path.join(os.path.dirname(HF_HUB_CACHE), "xet")   # hf-xet chunk cache grows with every download
+        if os.path.isdir(xet):
+            shutil.rmtree(xet, ignore_errors=True)
     except Exception:
         pass
 
