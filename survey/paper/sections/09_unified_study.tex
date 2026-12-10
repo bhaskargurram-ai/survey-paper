@@ -1,7 +1,7 @@
 \section{Unified Empirical Study: \Bench{}}
 \label{sec:study}
 
-\Bench{} re-evaluates representative methods from each taxonomy cell under a single configuration $\theta$: fixed readers (Qwen2.5-7B-Instruct and Llama-3.1-8B-Instruct for the prompted and training-free methods; each trained agent runs on its own released checkpoint), a fixed corpus (the Wikipedia-2018 dump, 21M passages) with a fixed default retriever (E5-base-v2, IVF-PQ index with exact re-ranking), greedy decoding, the prompts released with each method, and identical cost accounting (search calls and generated plus prompt tokens per question). All runs are reproducible from the released notebooks ([repository URL]).
+\Bench{} re-evaluates representative methods from each taxonomy cell under a single configuration $\theta$: fixed readers (Qwen2.5-7B-Instruct and Llama-3.1-8B-Instruct for the prompted and training-free methods; each trained agent runs on its own released checkpoint), a fixed corpus (the Wikipedia-2018 dump, 21M passages) with a fixed default retriever (E5-base-v2, IVF-PQ index with exact re-ranking), greedy decoding, the prompts released with each method, and identical cost accounting (search calls and generated plus prompt tokens per question). All runs are reproducible from the released notebooks (\url{https://github.com/bhaskargurram-ai/survey-paper}).
 
 \paragraph{Datasets.} Single-hop: NQ, TriviaQA and PopQA; multi-hop: HotpotQA, 2WikiMultiHopQA and MuSiQue. Each contributes a fixed random subset of 500 questions (seed 0). E5 additionally uses OverSearchQA (1{,}188 questions, about half unanswerable) and gold-removed splits of NQ and PopQA (300 questions each) (\S\ref{sec:e5}).
 
