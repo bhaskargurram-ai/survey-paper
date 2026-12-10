@@ -1,6 +1,6 @@
 % =============================================================================
-% To Search or Not to Search: A Survey and Unified Benchmark of Retrieval and
-% Tool-Call Calibration, from Adaptive RAG to Agentic Search Agents
+% Know When to Search: A Survey and Benchmark of Search Calibration in
+% Language Models
 %
 % Target: NeurIPS Datasets & Benchmarks track (arXiv preprint first).
 % Style file: the official neurips_2026.sty is NOT included in this repository.
@@ -21,6 +21,7 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{times}
 \usepackage{hyperref}
 \usepackage{url}
 \usepackage{booktabs}
@@ -42,9 +43,9 @@
 
 % ---------------------------------------------------------------- macros
 \newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
-\newcommand{\NumIncluded}{\todo{N}}          % filled from figures/prisma.json
+\newcommand{\NumIncluded}{179}
 \newcommand{\NumScreened}{\todo{M}}
-\newcommand{\FreezeDate}{\todo{YYYY-MM-DD}}
+\newcommand{\FreezeDate}{2026-11-30}
 \newcommand{\Bench}{\textsc{SearchCal}}       % working name of the unified benchmark
 \newcommand{\act}[1]{\texttt{#1}}
 \newcommand{\E}{\mathbb{E}}
@@ -53,17 +54,16 @@
 \newcommand{\cA}{\mathcal{A}}
 \newcommand{\cT}{\mathcal{T}}
 \newcommand{\cD}{\mathcal{D}}
-\newcommand{\Known}{\mathsf{K}}
-\newcommand{\Fixable}{\mathsf{F}}
-\newcommand{\Hopeless}{\mathsf{H}}
+\newcommand{\Known}{\ensuremath{\mathsf{K}}}
+\newcommand{\Fixable}{\ensuremath{\mathsf{F}}}
+\newcommand{\Hopeless}{\ensuremath{\mathsf{H}}}
 
-\title{To Search or Not to Search: A Survey and Unified Benchmark of\\
-Retrieval and Tool-Call Calibration, from Adaptive RAG to Agentic Search Agents}
+\title{Know When to Search: A Survey and Benchmark of\\Search Calibration in Language Models}
 
 \author{%
-  \todo{Author Name}\\
-  \todo{Affiliation}\\
-  \texttt{\todo{email}}
+  {[Author names]}\\
+  {[Affiliations]}\\
+  \texttt{[contact email]}
 }
 
 \begin{document}
@@ -71,7 +71,7 @@ Retrieval and Tool-Call Calibration, from Adaptive RAG to Agentic Search Agents}
 \maketitle
 
 \begin{abstract}
-Large language models increasingly decide for themselves whether to consult a retriever, a web search engine or a tool, and how many times to do so before answering. These decisions are calibration problems: searching when parametric knowledge already suffices wastes latency and money and can overwrite a correct answer with distracting evidence, while failing to search leaves hallucinations uncorrected. Research on the problem is fragmented across adaptive retrieval-augmented generation, RL-trained search agents, tool-use agents and abstention, each with its own metrics, retrievers and baselines. We present (i)~a PRISMA-2020 systematic review of \NumIncluded{} papers (2022--\FreezeDate) organized by a four-axis taxonomy of decision granularity, decision signal, learning paradigm and objective; (ii)~a decision-theoretic formalization that unifies the field's metrics, including model-relative oracle necessity labels and precise definitions of over-search, under-search and retrieval harm; and (iii)~\Bench{}, a unified benchmark and harness that re-evaluates representative methods under a fixed retriever, corpus and cost accounting, reporting accuracy--cost Pareto frontiers, over/under-search decompositions, retriever robustness, budget controllability, abstention under missing evidence and transfer to tool calling. Across seven RL-trained search agents and a broad set of adaptive-retrieval baselines, trained agents gain 12--16 points on multi-hop QA but search on essentially every question they could already answer, turning 13--29\% of their correct closed-book answers into errors; current uncertainty gates are within two points of a random gate, an oracle gate shows 5--6 points of headroom with about 40\% fewer calls, and no search policy abstains when evidence is missing. Code, data, the extracted corpus and a living paper list are released.
+Language models increasingly decide for themselves whether to query a retriever, a search engine or a tool, and how many times to do so before answering. Searching on a question the model can already answer costs latency and can replace a correct answer with a wrong one; not searching leaves errors uncorrected. Work on this decision is split across adaptive retrieval-augmented generation, reinforcement-learning (RL) search agents, tool-use agents and abstention, and each line uses its own metrics, retrievers and baselines. We review 179 papers from 2022 to 2026 and organise them by decision granularity, decision signal, learning paradigm and objective. We formalise the decision with a utility that charges for calls and confident errors, define oracle necessity labels relative to a fixed model and retriever, and from them derive over-search, under-search and harm rates. We then re-evaluate 25 methods and baselines, including seven released RL search agents, under one retriever, corpus and cost accounting on six QA datasets. RL agents gain 12--16 points over single-call retrieval on multi-hop questions but none on single-hop questions, search on 96--100\% of the questions they could answer without search, and turn 13--29\% of their correct closed-book answers into errors. Uncertainty-based gates come within two points of a random gate at the same call rate, whereas an oracle gate gains 5--6 points over always retrieving with about 40\% fewer calls. No multi-step method abstains when the evidence is missing, and in tool calling no model's call decisions beat never calling. Code, data and the annotated corpus are released.
 \end{abstract}
 
 \input{sections/01_introduction}

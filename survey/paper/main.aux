@@ -1,0 +1,526 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{adaptiveretrieval_popqa_2022}
+\citation{searchr1_2025}
+\citation{searchwisely_2025}
+\citation{smart_2025}
+\citation{otc_2025}
+\citation{skr_2023}
+\citation{adaptiverag_2024}
+\citation{flare_2023,dragin_2024}
+\citation{seakr_2024}
+\citation{selfrag_2023}
+\citation{ircot_2022}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\newlabel{sec:intro}{{1}{1}{Introduction}{section.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Accuracy against search calls per question, averaged over six QA datasets with the same retriever and corpus. Blue: a Llama-3.1-8B reader that answers closed-book or after one retrieval call, with the decision made by no gate, a random gate, the best uncertainty gate, or an oracle that retrieves only on questions the reader does not know. Orange: six released RL-trained search agents. The oracle gate (star) matches the best agent with 0.55 calls instead of 3.0; the uncertainty gate is close to the random gate. Details in \S  \ref {sec:e1}.}}{2}{figure.1}\protected@file@percent }
+\newlabel{fig:teaser}{{1}{2}{Accuracy against search calls per question, averaged over six QA datasets with the same retriever and corpus. Blue: a Llama-3.1-8B reader that answers closed-book or after one retrieval call, with the decision made by no gate, a random gate, the best uncertainty gate, or an oracle that retrieves only on questions the reader does not know. Orange: six released RL-trained search agents. The oracle gate (star) matches the best agent with 0.55 calls instead of 3.0; the uncertainty gate is close to the random gate. Details in \S \ref {sec:e1}}{figure.1}{}}
+\@writefile{toc}{\contentsline {paragraph}{Contributions.}{2}{section*.1}\protected@file@percent }
+\citation{gao2023retrieval}
+\citation{qu2024tool}
+\citation{wen2024know}
+\citation{li2024knowledge}
+\citation{singh2025agentic}
+\citation{li2025towards}
+\citation{xi2025survey}
+\citation{li2025reinforcement}
+\citation{lin2025comprehensive}
+\citation{yang2026toward}
+\citation{mishra2026sok}
+\citation{xu2026evolution}
+\citation{tang2026retrieval}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Surveys in the corpus and their primary scope. Each covers part of the decision studied here; none organises the literature around it or evaluates methods under one configuration.}}{3}{table.1}\protected@file@percent }
+\newlabel{tab:surveys}{{1}{3}{Surveys in the corpus and their primary scope. Each covers part of the decision studied here; none organises the literature around it or evaluates methods under one configuration}{table.1}{}}
+\@writefile{toc}{\contentsline {paragraph}{Scope.}{3}{section*.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2}Problem Formalization}{3}{section.2}\protected@file@percent }
+\newlabel{sec:formal}{{2}{3}{Problem Formalization}{section.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}Decision model}{3}{subsection.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Cost.}{4}{section*.3}\protected@file@percent }
+\newlabel{eq:utility}{{1}{4}{Utility}{equation.2.1}{}}
+\newlabel{prop:value}{{1}{4}{Single-decision value of retrieval}{proposition.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Oracle necessity labels}{4}{subsection.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3}Failure modes}{5}{subsection.2.3}\protected@file@percent }
+\newlabel{def:failures}{{5}{5}{Over-search, under-search, harm}{definition.5}{}}
+\@writefile{toc}{\contentsline {paragraph}{Aggregate efficiency metrics.}{5}{section*.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3}Taxonomy}{5}{section.3}\protected@file@percent }
+\newlabel{sec:taxonomy}{{3}{5}{Taxonomy}{section.3}{}}
+\@writefile{toc}{\contentsline {paragraph}{Failure modes.}{5}{section*.5}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Four-axis taxonomy. Codes are used throughout the paper, in the extracted corpus (\texttt  {survey/corpus/extraction\_schema.yaml}) and in the companion paper list.}}{6}{table.2}\protected@file@percent }
+\newlabel{tab:taxonomy}{{2}{6}{Four-axis taxonomy. Codes are used throughout the paper, in the extracted corpus (\texttt {survey/corpus/extraction\_schema.yaml}) and in the companion paper list}{table.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Method papers by decision granularity (rows) and learning paradigm (columns). Codes were assigned by hand from titles and abstracts (\texttt  {corpus/axis\_C\_manual.txt}); a paper can have several C codes, so rows can sum to more than the number of papers.}}{6}{table.3}\protected@file@percent }
+\newlabel{tab:axc}{{3}{6}{Method papers by decision granularity (rows) and learning paradigm (columns). Codes were assigned by hand from titles and abstracts (\texttt {corpus/axis\_C\_manual.txt}); a paper can have several C codes, so rows can sum to more than the number of papers}{table.3}{}}
+\@writefile{toc}{\contentsline {paragraph}{Relation between axes.}{6}{section*.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Corpus overview.}{6}{section*.7}\protected@file@percent }
+\citation{adaptiveretrieval_popqa_2022}
+\citation{marina2025llm}
+\citation{adaptiverag_2024}
+\citation{tang2024mba}
+\citation{su2025fast}
+\citation{skr_2023}
+\citation{ni2024when}
+\citation{wang2024self}
+\citation{wu2025self}
+\citation{ding2024rowen}
+\citation{dejean2024let}
+\citation{wang2025retrieval}
+\citation{zubkova2025sugar}
+\citation{voloshyn2026l}
+\citation{chen2026decide}
+\citation{dhole2025retrieve}
+\citation{moskvoretskii2025adaptive}
+\citation{chen2025pairs}
+\citation{liu2024ctrla}
+\citation{baek2024probing}
+\citation{zhang2024kbm}
+\citation{dado2026predicting}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Papers in the corpus by half-year of first arXiv version and by group. Numbers above the bars are totals. The last bar covers July to November 2026 only.}}{7}{figure.2}\protected@file@percent }
+\newlabel{fig:growth}{{2}{7}{Papers in the corpus by half-year of first arXiv version and by group. Numbers above the bars are totals. The last bar covers July to November 2026 only}{figure.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}A1: Whether to Retrieve (Query-Level Gates)}{7}{section.4}\protected@file@percent }
+\newlabel{sec:a1}{{4}{7}{A1: Whether to Retrieve (Query-Level Gates)}{section.4}{}}
+\@writefile{toc}{\contentsline {paragraph}{Popularity and question features (B1, external).}{7}{section*.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Self-knowledge elicitation (B3).}{7}{section*.9}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Uncertainty of a draft answer (B2).}{7}{section*.10}\protected@file@percent }
+\citation{labruna2024when}
+\citation{huang2025confrag}
+\citation{tan2024small}
+\citation{cheng2024unified}
+\citation{kim2026when}
+\citation{press2022measuring}
+\citation{yao2022react}
+\citation{ircot_2022}
+\citation{flare_2023}
+\citation{dragin_2024}
+\citation{li2025modeling}
+\citation{guo2026when}
+\citation{min2025quco}
+\@writefile{toc}{\contentsline {paragraph}{Probes on hidden states (B4).}{8}{section*.11}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Trained gates (C2, C3).}{8}{section*.12}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Synthesis.}{8}{section*.13}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5}A2: When to Retrieve (Step-Level Triggers)}{8}{section.5}\protected@file@percent }
+\newlabel{sec:a2}{{5}{8}{A2: When to Retrieve (Step-Level Triggers)}{section.5}{}}
+\@writefile{toc}{\contentsline {paragraph}{Fixed schedules as reference designs.}{8}{section*.14}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Token-level uncertainty triggers (B2, C1).}{8}{section*.15}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Corpus statistics instead of model confidence (B1).}{8}{section*.16}\protected@file@percent }
+\citation{seakr_2024}
+\citation{selfrag_2023}
+\citation{li2026retrieval}
+\citation{yu2024auto}
+\citation{wang2025chain}
+\citation{guan2025deeprag}
+\citation{li2025search}
+\citation{li2025webthinker}
+\citation{zhou2024metacognitive}
+\citation{yang2025knowing}
+\citation{park2025stop}
+\citation{kieback2026tasr}
+\citation{roh2026halt}
+\citation{zhang2026knowing}
+\citation{chou2026only}
+\citation{luo2026when}
+\citation{kieback2026tasr}
+\citation{min2025quco}
+\@writefile{toc}{\contentsline {paragraph}{Internal-state triggers (B4).}{9}{section*.17}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Learned control tokens (C2).}{9}{section*.18}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Retrieval inside large reasoning models.}{9}{section*.19}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Stopping rules and evidence sufficiency (B5).}{9}{section*.20}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{How large are the savings?}{9}{section*.21}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Synthesis.}{9}{section*.22}\protected@file@percent }
+\citation{searchr1_2025}
+\citation{song2025r}
+\citation{chen2025research}
+\citation{sun2025zerosearch}
+\citation{fan2025ssrl}
+\citation{gao2025beyond}
+\citation{searchwisely_2025}
+\citation{wang2025beyond}
+\citation{chen2026efficient}
+\citation{zhang2026search}
+\citation{xie2026over}
+\citation{wu2025mmsearch}
+\citation{lan2025lightsearcher}
+\citation{ji2025curriculum}
+\citation{xie2026slimsearcher}
+\citation{li2026hypereyes}
+\citation{chen2026efficient}
+\citation{tang2026saas}
+\citation{huang2025reinforced}
+\citation{sha2025sem}
+\citation{song2025rb}
+\citation{lin2025adasearch}
+\citation{chen2026efficient}
+\citation{tang2026saas}
+\citation{wang2025stepsearch}
+\citation{liang2026ig}
+\citation{wu2025hiprag}
+\citation{mo2026crisp}
+\citation{sun2026autosearch}
+\citation{qi2026metarag}
+\citation{sun2026search}
+\@writefile{toc}{\contentsline {section}{\numberline {6}A3: How Much to Search and When to Stop}{10}{section.6}\protected@file@percent }
+\newlabel{sec:a3}{{6}{10}{A3: How Much to Search and When to Stop}{section.6}{}}
+\@writefile{toc}{\contentsline {paragraph}{Outcome-reward search agents.}{10}{section*.23}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Evidence of inefficient search.}{10}{section*.24}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Cost-aware rewards (C4 with a cost term).}{10}{section*.25}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Knowledge-boundary rewards.}{10}{section*.26}\protected@file@percent }
+\citation{jiang2025s}
+\citation{mei2025ai}
+\citation{liu2025budget}
+\citation{sun2026one}
+\citation{lamb2026rewards}
+\citation{fang2026inference}
+\citation{zhao2025parallelsearch}
+\citation{chen2026search}
+\citation{zhang2025tearag}
+\citation{schick2023toolformer}
+\citation{huang2023metatool}
+\citation{ning2024wtu}
+\citation{when2call_2025}
+\citation{sun2026llm}
+\citation{cheng2026model}
+\@writefile{toc}{\contentsline {paragraph}{Step-level process rewards.}{11}{section*.27}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Decoupled searchers.}{11}{section*.28}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Budgets and parallelism (D4).}{11}{section*.29}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Synthesis.}{11}{section*.30}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7}A4: Which Tool, or None (Tool-Call Necessity)}{11}{section.7}\protected@file@percent }
+\newlabel{sec:a4}{{7}{11}{A4: Which Tool, or None (Tool-Call Necessity)}{section.7}{}}
+\@writefile{toc}{\contentsline {paragraph}{Self-supervised call placement.}{11}{section*.31}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Whether-to-use benchmarks.}{11}{section*.32}\protected@file@percent }
+\citation{zeng2026tool}
+\citation{liu2026do}
+\citation{paturi2026when}
+\citation{choi2026jet}
+\citation{sun2026llm}
+\citation{cheng2026model}
+\citation{wu2026call}
+\citation{chen2026tunable}
+\citation{chen2026controlling}
+\citation{ke2026few}
+\citation{li2025adaptive}
+\citation{smart_2025}
+\citation{xu2025alignment}
+\citation{xu2024reducing}
+\citation{otc_2025}
+\citation{wei2025autotir}
+\citation{fang2026adatir}
+\citation{yan2026act}
+\citation{chen2026learning}
+\citation{zou2026cobra}
+\citation{ye2026care}
+\citation{zhou2026exploring}
+\citation{liu2026toolgate}
+\citation{zhang2026prunetir}
+\citation{wang2025position}
+\citation{cheng2026model}
+\@writefile{toc}{\contentsline {paragraph}{Mechanisms of over-calling.}{12}{section*.33}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{The knowing--doing gap (B4).}{12}{section*.34}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Training against overuse (C2--C4).}{12}{section*.35}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Inference-time control.}{12}{section*.36}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Synthesis.}{12}{section*.37}\protected@file@percent }
+\citation{searchr1_2025}
+\citation{maekawa2024retrieval}
+\citation{zhang2024retrievalqa}
+\citation{when2call_2025}
+\citation{huang2023metatool}
+\citation{ning2024wtu}
+\citation{sun2026llm}
+\citation{li2026from}
+\citation{kale2025look}
+\citation{pathirage2026confident}
+\citation{peng2024unanswerability}
+\citation{xie2026over}
+\citation{xie2026hoprefusalbench}
+\citation{thakur2026declinecraft}
+\citation{xie2026over}
+\citation{wang2025efficient,chou2026only}
+\citation{otc_2025}
+\citation{iskandar2026eta}
+\citation{qian2026when}
+\citation{dong2026know}
+\citation{she2026confidence}
+\citation{shakya2026adaptive}
+\citation{liu2026diagnosing}
+\citation{ko2026when}
+\citation{zhang2026judged}
+\@writefile{toc}{\contentsline {section}{\numberline {8}Benchmarks, Metrics and Reporting}{13}{section.8}\protected@file@percent }
+\newlabel{sec:benchmarks}{{8}{13}{Benchmarks, Metrics and Reporting}{section.8}{}}
+\@writefile{toc}{\contentsline {paragraph}{Evaluation suites.}{13}{section*.38}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Benchmarks built for the search decision.}{13}{section*.39}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Cost metrics.}{13}{section*.40}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Operating points and baselines.}{13}{section*.41}\protected@file@percent }
+\citation{ren2023investigating}
+\citation{joren2024sufficient}
+\citation{mohamadi2025honesty}
+\citation{gao2026karl,liu2026bapo,zhang2026answer}
+\citation{gul2025mash}
+\citation{luo2026agentic}
+\citation{xie2026over,xie2026hoprefusalbench}
+\@writefile{toc}{\contentsline {paragraph}{Analyses that question the premise.}{14}{section*.42}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Abstention as a fourth action.}{14}{section*.43}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Reporting checklist.}{14}{section*.44}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {9}Unified Empirical Study: \textsc  {SearchCal}{}}{14}{section.9}\protected@file@percent }
+\newlabel{sec:study}{{9}{14}{Unified Empirical Study: \Bench {}}{section.9}{}}
+\@writefile{toc}{\contentsline {paragraph}{Datasets.}{14}{section*.45}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Methods.}{15}{section*.46}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Metrics.}{15}{section*.47}\protected@file@percent }
+\newlabel{sec:e1}{{9}{15}{E1: Leaderboard and Pareto frontiers}{section*.48}{}}
+\@writefile{toc}{\contentsline {paragraph}{Trained agents help on multi-hop questions, not on single-hop ones.}{15}{section*.49}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{The oracle gate shows large headroom for calibration.}{15}{section*.50}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Training-free gates are not better than a random gate.}{15}{section*.51}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Adaptive A2 methods are not cheaper.}{15}{section*.52}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Answer format confounds leaderboards.}{15}{section*.53}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Accuracy against search calls per question on NQ (left) and HotpotQA (right) with the E5 retriever. Blue: Qwen2.5-7B with each uncertainty gate at its cross-fitted threshold (filled), with no gate, a random gate or always retrieving (hollow), and with the oracle gate (star). Green: the same reader with multi-step methods (FLARE, DRAGIN-lite, IRCoT, prompted agent). Orange: released RL-trained agents.}}{16}{figure.3}\protected@file@percent }
+\newlabel{fig:pareto}{{3}{16}{Accuracy against search calls per question on NQ (left) and HotpotQA (right) with the E5 retriever. Blue: Qwen2.5-7B with each uncertainty gate at its cross-fitted threshold (filled), with no gate, a random gate or always retrieving (hollow), and with the oracle gate (star). Green: the same reader with multi-step methods (FLARE, DRAGIN-lite, IRCoT, prompted agent). Orange: released RL-trained agents}{figure.3}{}}
+\newlabel{sec:e2}{{9}{16}{E2: Over-/under-search decomposition}{section*.54}{}}
+\@writefile{toc}{\contentsline {paragraph}{Trained agents never skip a search.}{16}{section*.55}\protected@file@percent }
+\newlabel{sec:e3}{{9}{16}{E3: Retriever robustness}{section*.56}{}}
+\newlabel{sec:e4}{{9}{16}{E4: Budget controllability}{section*.57}{}}
+\newlabel{sec:e5}{{9}{16}{E5: Missing evidence and abstention}{section*.58}{}}
+\citation{when2call_2025}
+\citation{bfcl_2025}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Over-search rate (searching on \ensuremath  {\mathsf  {K}}{} questions) against under-search rate (not searching on unknown questions), one point per method and reader, averaged over the six datasets. HiPRAG is omitted (\S  \ref {sec:e1}).}}{17}{figure.4}\protected@file@percent }
+\newlabel{fig:overunder}{{4}{17}{Over-search rate (searching on \Known {} questions) against under-search rate (not searching on unknown questions), one point per method and reader, averaged over the six datasets. HiPRAG is omitted (\S \ref {sec:e1})}{figure.4}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Accuracy against the cap on search calls on HotpotQA (left) and MuSiQue (right). HiPRAG is omitted (\S  \ref {sec:e1}).}}{17}{figure.5}\protected@file@percent }
+\newlabel{fig:budget}{{5}{17}{Accuracy against the cap on search calls on HotpotQA (left) and MuSiQue (right). HiPRAG is omitted (\S \ref {sec:e1})}{figure.5}{}}
+\newlabel{sec:e6}{{9}{17}{E6: Transfer to tool calling}{section*.59}{}}
+\@writefile{toc}{\contentsline {paragraph}{No model's call decisions beat never calling.}{17}{section*.60}\protected@file@percent }
+\citation{dado2026predicting,kim2026when,zou2026cobra}
+\citation{wu2025mmsearch}
+\citation{sha2025sem}
+\citation{chen2026efficient,tang2026saas}
+\citation{zhang2026search,kim2026when}
+\citation{sun2026llm,ke2026few}
+\@writefile{toc}{\contentsline {paragraph}{The self-report signal transfers; verbal confidence does not.}{18}{section*.61}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Over-search does not predict over-calling.}{18}{section*.62}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {10}Open Problems}{18}{section.10}\protected@file@percent }
+\newlabel{sec:open}{{10}{18}{Open Problems}{section.10}{}}
+\@writefile{toc}{\contentsline {paragraph}{Estimating gain rather than confidence.}{18}{section*.64}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Learning to answer without searching.}{18}{section*.65}\protected@file@percent }
+\citation{choi2026jet,zhang2026judged}
+\citation{ko2026when}
+\citation{roh2026halt,zhang2026knowing}
+\citation{sun2026one,lamb2026rewards}
+\citation{liu2025budget}
+\citation{thakur2026declinecraft}
+\citation{gul2025mash}
+\@writefile{toc}{\contentsline {paragraph}{Sparse combinations in the taxonomy.}{19}{section*.66}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Stopping in long-horizon agents.}{19}{section*.67}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Budget-conditioned policies.}{19}{section*.68}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Joint search and abstention.}{19}{section*.69}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Harmful retrieval as a cost.}{19}{section*.70}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Transfer between search and tool use.}{19}{section*.71}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Relation to information retrieval.}{19}{section*.72}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Efficiency-aware RL under a fixed evaluation.}{19}{section*.73}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {11}Conclusion}{19}{section.11}\protected@file@percent }
+\newlabel{sec:conclusion}{{11}{19}{Conclusion}{section.11}{}}
+\bibstyle{plainnat}
+\bibdata{references}
+\bibcite{selfrag_2023}{{1}{2023}{{Asai et~al.}}{{Asai, Wu, Wang, Sil, and Hajishirzi}}}
+\bibcite{baek2024probing}{{2}{2024}{{Baek et~al.}}{{Baek, Chang, Kim, Lee, and Lee}}}
+\bibcite{chen2026efficient}{{3}{2026{}}{{Chen et~al.}}{{Chen, Zong, Ma, Luo, Li, Li, Chen, and Jiang}}}
+\bibcite{chen2026learning}{{4}{2026{}}{{Chen et~al.}}{{Chen, Tang, Shi, Chen, Liu, Wu, and Wang}}}
+\bibcite{chen2025research}{{5}{2025{}}{{Chen et~al.}}{{Chen, Sun, Li, Sun, Zhou, Zhu, et~al.}}}
+\bibcite{chen2026search}{{6}{2026{}}{{Chen et~al.}}{{Chen, Qin, Zhu, Wang, Yu, Xu, et~al.}}}
+\bibcite{chen2025pairs}{{7}{2025{}}{{Chen et~al.}}{{Chen, Qi, Li, Li, Xia, and Huang}}}
+\bibcite{chen2026decide}{{8}{2026{}}{{Chen et~al.}}{{Chen, Qi, Li, Li, Xia, and Huang}}}
+\bibcite{chen2026controlling}{{9}{2026{}}{{Chen et~al.}}{{Chen, Siu, Liu, Song, and Wang}}}
+\bibcite{chen2026tunable}{{10}{2026{}}{{Chen et~al.}}{{Chen, Siu, Liu, Song, and Wang}}}
+\bibcite{cheng2024unified}{{11}{2024}{{Cheng et~al.}}{{Cheng, Li, Li, Zhu, Yin, Shao, Li, Sun, Yan, and Qiu}}}
+\bibcite{cheng2026model}{{12}{2026}{{Cheng et~al.}}{{Cheng, Fan, JafariRaviz, Rezaei, and Feizi}}}
+\bibcite{choi2026jet}{{13}{2026}{{Choi et~al.}}{{Choi, Han, and Lee}}}
+\bibcite{chou2026only}{{14}{2026}{{Chou et~al.}}{{Chou, Chen, Lin, Lin, yi~Lee, and Jang}}}
+\bibcite{dado2026predicting}{{15}{2026}{{Dado et~al.}}{{Dado, Carmel, and Kurland}}}
+\bibcite{dhole2025retrieve}{{16}{2025}{{Dhole}}{{}}}
+\bibcite{ding2024rowen}{{17}{2024}{{Ding et~al.}}{{Ding, Pang, Wei, Shen, and Cheng}}}
+\bibcite{dong2026know}{{18}{2026}{{Dong et~al.}}{{Dong, Qin, and Shah}}}
+\bibcite{dejean2024let}{{19}{2024}{{Déjean}}{{}}}
+\bibcite{fan2025ssrl}{{20}{2025}{{Fan et~al.}}{{Fan, Zhang, Zhou, Zuo, Chen, Fu, et~al.}}}
+\bibcite{fang2026adatir}{{21}{2026}{{Fang and Sun}}{{}}}
+\bibcite{fang2026inference}{{22}{2026}{{Fang et~al.}}{{Fang, Hu, Chang, Guo, Tao, Liu, Ruan, Huang, and Fang}}}
+\bibcite{gao2026karl}{{23}{2026}{{Gao et~al.}}{{Gao, Huang, Luo, Qiao, Si, Chen, Xiao, and Sun}}}
+\bibcite{gao2025beyond}{{24}{2025}{{Gao et~al.}}{{Gao, Fu, Xie, Xu, He, Mei, Zhu, and Wu}}}
+\bibcite{gao2023retrieval}{{25}{2023}{{Gao et~al.}}{{Gao, Xiong, Gao, Jia, Pan, Bi, Dai, Sun, Wang, and Wang}}}
+\bibcite{gebru2021datasheets}{{26}{2021}{{Gebru et~al.}}{{Gebru, Morgenstern, Vecchione, Vaughan, Wallach, Daum{\'e}~III, and Crawford}}}
+\bibcite{grattafiori2024llama}{{27}{2024}{{Grattafiori et~al.}}{{Grattafiori, Dubey, Jauhri, Pandey, Kadian, Al-Dahle, et~al.}}}
+\bibcite{guan2025deeprag}{{28}{2025}{{Guan et~al.}}{{Guan, Zeng, Meng, Xin, Lu, Lin, Han, Sun, and Zhou}}}
+\bibcite{gul2025mash}{{29}{2025}{{Gul et~al.}}{{Gul, Cardie, and Goyal}}}
+\bibcite{guo2026when}{{30}{2026}{{Guo et~al.}}{{Guo, Wu, and Yiu}}}
+\bibcite{ho2020constructing}{{31}{2020}{{Ho et~al.}}{{Ho, Nguyen, Sugawara, and Aizawa}}}
+\bibcite{huang2025confrag}{{32}{2025{}}{{Huang et~al.}}{{Huang, Xu, Sun, Yan, Sun, Khan, et~al.}}}
+\bibcite{huang2023metatool}{{33}{2023}{{Huang et~al.}}{{Huang, Shi, Li, Fan, Wu, Zhang, et~al.}}}
+\bibcite{huang2025reinforced}{{34}{2025{}}{{Huang et~al.}}{{Huang, Yuan, Ju, Zhao, and Liu}}}
+\bibcite{iskandar2026eta}{{35}{2026}{{Iskandar and Gamez}}{{}}}
+\bibcite{adaptiverag_2024}{{36}{2024}{{Jeong et~al.}}{{Jeong, Baek, Cho, Hwang, and Park}}}
+\bibcite{ji2025curriculum}{{37}{2025}{{Ji et~al.}}{{Ji, Meng, Li, and He}}}
+\bibcite{jiang2025s}{{38}{2025}{{Jiang et~al.}}{{Jiang, Xu, Lin, Xiao, Wang, Sun, and Han}}}
+\bibcite{flare_2023}{{39}{2023}{{Jiang et~al.}}{{Jiang, Xu, Gao, Sun, Liu, Dwivedi-Yu, Yang, Callan, and Neubig}}}
+\bibcite{searchr1_2025}{{40}{2025}{{Jin et~al.}}{{Jin, Zeng, Yue, Yoon, Arik, Wang, Zamani, and Han}}}
+\bibcite{joren2024sufficient}{{41}{2024}{{Joren et~al.}}{{Joren, Zhang, Ferng, Juan, Taly, and Rashtchian}}}
+\bibcite{joshi2017triviaqa}{{42}{2017}{{Joshi et~al.}}{{Joshi, Choi, Weld, and Zettlemoyer}}}
+\bibcite{kale2025look}{{43}{2025}{{Kale}}{{}}}
+\bibcite{karpukhin2020dense}{{44}{2020}{{Karpukhin et~al.}}{{Karpukhin, Oğuz, Min, Lewis, Wu, Edunov, Chen, and tau Yih}}}
+\bibcite{ke2026few}{{45}{2026}{{Ke et~al.}}{{Ke, Yin, Zhao, and Huang}}}
+\bibcite{kieback2026tasr}{{46}{2026}{{Kieback et~al.}}{{Kieback, Amadasun, Chadha, and Elkins}}}
+\bibcite{kim2026when}{{47}{2026}{{Kim}}{{}}}
+\bibcite{ko2026when}{{48}{2026}{{Ko et~al.}}{{Ko, Kim, Kim, Park, Lee, Kim, Lee, and Lee}}}
+\bibcite{kwiatkowski2019natural}{{49}{2019}{{Kwiatkowski et~al.}}{{Kwiatkowski, Palomaki, Redfield, Collins, Parikh, Alberti, Epstein, Polosukhin, Devlin, Lee, Toutanova, Jones, Kelcey, Chang, Dai, Uszkoreit, Le, and Petrov}}}
+\bibcite{labruna2024when}{{50}{2024}{{Labruna et~al.}}{{Labruna, Campos, and Azkune}}}
+\bibcite{lamb2026rewards}{{51}{2026}{{Lamb et~al.}}{{Lamb, Golinski, Gualdoni, Williamson, and Kirchhof}}}
+\bibcite{lan2025lightsearcher}{{52}{2025}{{Lan et~al.}}{{Lan, Yu, Qian, Peng, Wu, Liu, Luan, and Bai}}}
+\bibcite{li2025modeling}{{53}{2025{}}{{Li et~al.}}{{Li, Tian, Xu, Cheng, Zhang, and Ye}}}
+\bibcite{li2026retrieval}{{54}{2026{}}{{Li et~al.}}{{Li, Wang, Fang, Zhang, and Ye}}}
+\bibcite{li2026hypereyes}{{55}{2026{}}{{Li et~al.}}{{Li, Chen, Xu, Zhang, and Lu}}}
+\bibcite{li2024knowledge}{{56}{2024}{{Li et~al.}}{{Li, Zhao, Zhang, Li, Xie, Ng, Chua, and Deng}}}
+\bibcite{li2025reinforcement}{{57}{2025{}}{{Li et~al.}}{{Li, Chen, Lin, Cao, Han, Liang, et~al.}}}
+\bibcite{li2025adaptive}{{58}{2025{}}{{Li et~al.}}{{Li, Li, Dong, Zhang, Zhang, Liu, Wang, Tang, and Liu}}}
+\bibcite{li2025search}{{59}{2025{}}{{Li et~al.}}{{Li, Dong, Jin, Zhang, Zhou, Zhu, Zhang, and Dou}}}
+\bibcite{li2025webthinker}{{60}{2025{}}{{Li et~al.}}{{Li, Jin, Dong, Qian, Wu, Wen, Zhu, and Dou}}}
+\bibcite{li2025towards}{{61}{2025{}}{{Li et~al.}}{{Li, Zhang, Yang, Huang, Wu, Luo, et~al.}}}
+\bibcite{li2026from}{{62}{2026{}}{{Li et~al.}}{{Li, Yue, Feng, Qi, Ke, Song, Wang, Wei, and King}}}
+\bibcite{liang2026ig}{{63}{2026}{{Liang et~al.}}{{Liang, Ma, Chen, Qian, Dai, Mao, Zhang, Lei, and Ou}}}
+\bibcite{lin2025comprehensive}{{64}{2025{}}{{Lin et~al.}}{{Lin, Wu, Xu, Liu, Tang, He, Aggarwal, Liu, Zhang, and Wang}}}
+\bibcite{lin2025adasearch}{{65}{2025{}}{{Lin et~al.}}{{Lin, Chen, Li, yi~Lee, Chen, and Meng}}}
+\bibcite{liu2026toolgate}{{66}{2026{}}{{Liu et~al.}}{{Liu, Song, Chen, Gong, Yu, and Wang}}}
+\bibcite{liu2024ctrla}{{67}{2024}{{Liu et~al.}}{{Liu, Zhang, Guo, Wang, Dong, Li, Lee, Zhang, and Liu}}}
+\bibcite{liu2026diagnosing}{{68}{2026{}}{{Liu et~al.}}{{Liu, Mao, Zhu, and Chua}}}
+\bibcite{liu2026bapo}{{69}{2026{}}{{Liu et~al.}}{{Liu, Yin, Yan, Tang, Zhang, Li, Chen, Wang, Cai, and Su}}}
+\bibcite{liu2025budget}{{70}{2025}{{Liu et~al.}}{{Liu, Wang, Miao, Hsu, Yan, Chen, et~al.}}}
+\bibcite{liu2026do}{{71}{2026{}}{{Liu et~al.}}{{Liu, Lin, Cao, Zhang, Fang, and Cao}}}
+\bibcite{luo2026agentic}{{72}{2026}{{Luo et~al.}}{{Luo, Wen, and Wang}}}
+\bibcite{luo2026when}{{73}{2026}{{Luo}}{{}}}
+\bibcite{maekawa2024retrieval}{{74}{2024}{{Maekawa et~al.}}{{Maekawa, Iso, Gurajada, and Bhutani}}}
+\bibcite{adaptiveretrieval_popqa_2022}{{75}{2022}{{Mallen et~al.}}{{Mallen, Asai, Zhong, Das, Khashabi, and Hajishirzi}}}
+\bibcite{marina2025llm}{{76}{2025}{{Marina et~al.}}{{Marina, Ivanov, Pletenev, Salnikov, Galimzianova, Krayko, Konovalov, Panchenko, and Moskvoretskii}}}
+\bibcite{mei2025ai}{{77}{2025}{{Mei et~al.}}{{Mei, Yang, Yu, Zhang, and Chen}}}
+\bibcite{min2025quco}{{78}{2025}{{Min et~al.}}{{Min, Zhang, Wu, and Cheng}}}
+\bibcite{mishra2026sok}{{79}{2026}{{Mishra et~al.}}{{Mishra, Niroula, Yadav, Thakur, Gyawali, and Gaire}}}
+\bibcite{mo2026crisp}{{80}{2026}{{Mo et~al.}}{{Mo, Yan, Zhang, Li, Deng, Liu, and Zhang}}}
+\bibcite{mohamadi2025honesty}{{81}{2025}{{Mohamadi et~al.}}{{Mohamadi, Wang, and Li}}}
+\bibcite{moskvoretskii2025adaptive}{{82}{2025}{{Moskvoretskii et~al.}}{{Moskvoretskii, Lysyuk, Salnikov, Ivanov, Pletenev, Galimzianova, Krayko, Konovalov, Nikishina, and Panchenko}}}
+\bibcite{ni2024when}{{83}{2024}{{Ni et~al.}}{{Ni, Bi, Guo, and Cheng}}}
+\bibcite{ning2024wtu}{{84}{2024}{{Ning et~al.}}{{Ning, Su, Lv, Zhang, Liu, Liu, and Xu}}}
+\bibcite{park2025stop}{{85}{2025}{{Park et~al.}}{{Park, Cho, and Lee}}}
+\bibcite{pathirage2026confident}{{86}{2026}{{Pathirage and Srijomkwan}}{{}}}
+\bibcite{bfcl_2025}{{87}{2025}{{Patil et~al.}}{{Patil, Mao, Yan, Ji, Suresh, Stoica, and Gonzalez}}}
+\bibcite{paturi2026when}{{88}{2026}{{Paturi et~al.}}{{Paturi, Kenzhebayev, Sethi, Raina, Sheth, and Raina}}}
+\bibcite{peng2024unanswerability}{{89}{2024}{{Peng et~al.}}{{Peng, Choubey, Xiong, and Wu}}}
+\bibcite{press2022measuring}{{90}{2022}{{Press et~al.}}{{Press, Zhang, Min, Schmidt, Smith, and Lewis}}}
+\bibcite{qi2026metarag}{{91}{2026}{{Qi et~al.}}{{Qi, Liang, Wang, Zhang, Zhou, Zhu, Mo, Kong, Liu, and Zhu}}}
+\bibcite{smart_2025}{{92}{2025}{{Qian et~al.}}{{Qian, Acikgoz, Wang, Chen, Sil, Hakkani-Tür, Tur, and Ji}}}
+\bibcite{qian2026when}{{93}{2026}{{Qian et~al.}}{{Qian, Wang, Peng, You, Liu, Yu, Chen, and Jiang}}}
+\bibcite{qu2024tool}{{94}{2024}{{Qu et~al.}}{{Qu, Dai, Wei, Cai, Wang, Yin, Xu, and Wen}}}
+\bibcite{qwen2024qwen}{{95}{2024}{{Qwen et~al.}}{{Qwen, :, Yang, Yang, Zhang, Hui, et~al.}}}
+\bibcite{ren2023investigating}{{96}{2023}{{Ren et~al.}}{{Ren, Wang, Qu, Zhao, Liu, Tian, Wu, Wen, and Wang}}}
+\bibcite{robertson2009bm25}{{97}{2009}{{Robertson and Zaragoza}}{{}}}
+\bibcite{roh2026halt}{{98}{2026}{{Roh and Han}}{{}}}
+\bibcite{when2call_2025}{{99}{2025}{{Ross et~al.}}{{Ross, Mahabaleshwarkar, and Suhara}}}
+\bibcite{schick2023toolformer}{{100}{2023}{{Schick et~al.}}{{Schick, Dwivedi-Yu, Dessì, Raileanu, Lomeli, Zettlemoyer, Cancedda, and Scialom}}}
+\bibcite{sha2025sem}{{101}{2025}{{Sha et~al.}}{{Sha, Cui, and Wang}}}
+\bibcite{shakya2026adaptive}{{102}{2026}{{Shakya et~al.}}{{Shakya, Hartl, Hochreiter, and Pöppel}}}
+\bibcite{she2026confidence}{{103}{2026}{{She et~al.}}{{She, Deng, Ge, and Liu}}}
+\bibcite{singh2025agentic}{{104}{2025}{{Singh et~al.}}{{Singh, Ehtesham, Kumar, Khoei, and Vasilakos}}}
+\bibcite{song2025r}{{105}{2025{}}{{Song et~al.}}{{Song, Jiang, Min, Chen, Chen, Zhao, Fang, and Wen}}}
+\bibcite{song2025rb}{{106}{2025{}}{{Song et~al.}}{{Song, Jiang, Tian, Chen, Wu, Zhao, Min, Zhao, Fang, and Wen}}}
+\bibcite{su2025fast}{{107}{2025}{{Su et~al.}}{{Su, Healey, Nakov, and Cardie}}}
+\bibcite{dragin_2024}{{108}{2024}{{Su et~al.}}{{Su, Tang, Ai, Wu, and Liu}}}
+\bibcite{sun2026llm}{{109}{2026{}}{{Sun et~al.}}{{Sun, Liu, Yan, Wang, and Weng}}}
+\bibcite{sun2025zerosearch}{{110}{2025}{{Sun et~al.}}{{Sun, Qiao, Guo, Fan, Hou, Jiang, Xie, Zhang, Huang, and Zhou}}}
+\bibcite{sun2026autosearch}{{111}{2026{}}{{Sun et~al.}}{{Sun, Chong, Tu, Zhang, Zhang, Chai, Wang, Lin, Yin, and Zhao}}}
+\bibcite{sun2026search}{{112}{2026{}}{{Sun et~al.}}{{Sun, Wu, and Mao}}}
+\bibcite{sun2026one}{{113}{2026{}}{{Sun et~al.}}{{Sun, Li, Hong, Fu, and Xiao}}}
+\bibcite{tan2024small}{{114}{2024}{{Tan et~al.}}{{Tan, Dou, Zhu, Guo, Fang, and Wen}}}
+\bibcite{tang2026retrieval}{{115}{2026{}}{{Tang et~al.}}{{Tang, Li, Li, Yang, Zhai, Sun, Huang, and Wu}}}
+\bibcite{tang2024mba}{{116}{2024}{{Tang et~al.}}{{Tang, Gao, Li, Du, Li, and Xie}}}
+\bibcite{tang2026saas}{{117}{2026{}}{{Tang et~al.}}{{Tang, Yang, Liu, Xiang, Chen, Zhang, and Su}}}
+\bibcite{thakur2026declinecraft}{{118}{2026}{{Thakur et~al.}}{{Thakur, Saparov, and Ribeiro}}}
+\bibcite{trivedi2021musique}{{119}{2021}{{Trivedi et~al.}}{{Trivedi, Balasubramanian, Khot, and Sabharwal}}}
+\bibcite{ircot_2022}{{120}{2022}{{Trivedi et~al.}}{{Trivedi, Balasubramanian, Khot, and Sabharwal}}}
+\bibcite{voloshyn2026l}{{121}{2026}{{Voloshyn}}{{}}}
+\bibcite{wang2024self}{{122}{2024}{{Wang et~al.}}{{Wang, Xue, Zhou, Zhang, Wang, Wang, Chen, and fai Wong}}}
+\bibcite{wang2025position}{{123}{2025{}}{{Wang et~al.}}{{Wang, Qian, Li, Qiu, Xue, Wang, Ji, Storkey, and Wong}}}
+\bibcite{otc_2025}{{124}{2025{}}{{Wang et~al.}}{{Wang, Qian, Zhong, Chen, Qiu, Huang, Jin, Wang, Wong, and Ji}}}
+\bibcite{wang2022text}{{125}{2022}{{Wang et~al.}}{{Wang, Yang, Huang, Jiao, Yang, Jiang, Majumder, and Wei}}}
+\bibcite{wang2025chain}{{126}{2025{}}{{Wang et~al.}}{{Wang, Chen, Yang, Huang, Dou, and Wei}}}
+\bibcite{wang2025efficient}{{127}{2025{}}{{Wang et~al.}}{{Wang, Hu, Liu, Zhu, Hou, Huang, et~al.}}}
+\bibcite{wang2025beyond}{{128}{2025{}}{{Wang et~al.}}{{Wang, Wei, Zhu, and Meng}}}
+\bibcite{skr_2023}{{129}{2023}{{Wang et~al.}}{{Wang, Li, Sun, and Liu}}}
+\bibcite{wang2025retrieval}{{130}{2025{}}{{Wang et~al.}}{{Wang, wei, and Ling}}}
+\bibcite{wang2025stepsearch}{{131}{2025{}}{{Wang et~al.}}{{Wang, Zheng, An, Ouyang, Cai, Wang, and Wu}}}
+\bibcite{wei2025autotir}{{132}{2025}{{Wei et~al.}}{{Wei, Yu, Weng, Pan, Li, and Du}}}
+\bibcite{wen2024know}{{133}{2024}{{Wen et~al.}}{{Wen, Yao, Feng, Xu, Tsvetkov, Howe, and Wang}}}
+\bibcite{wu2025self}{{134}{2025{}}{{Wu et~al.}}{{Wu, Gu, Chang, and Peng}}}
+\bibcite{wu2025mmsearch}{{135}{2025{}}{{Wu et~al.}}{{Wu, Deng, Li, Liu, You, Li, Ma, and Liu}}}
+\bibcite{wu2025hiprag}{{136}{2025{}}{{Wu et~al.}}{{Wu, Zhang, Wan, Zhao, He, Du, and Chen}}}
+\bibcite{searchwisely_2025}{{137}{2025{}}{{Wu et~al.}}{{Wu, Zhang, Zhang, Du, and Chen}}}
+\bibcite{wu2026call}{{138}{2026}{{Wu et~al.}}{{Wu, Das, Amani, Nag, Lee, Gummadi, Ravichander, and Zafar}}}
+\bibcite{xi2025survey}{{139}{2025}{{Xi et~al.}}{{Xi, Lin, Xiao, Zhou, Shan, Gao, Zhu, Liu, Yu, and Zhang}}}
+\bibcite{xie2026hoprefusalbench}{{140}{2026{}}{{Xie et~al.}}{{Xie, Sun, Chen, Zheng, Liu, and Song}}}
+\bibcite{xie2026over}{{141}{2026{}}{{Xie et~al.}}{{Xie, Gopinath, Qiu, Lin, Sun, Potdar, and Dhingra}}}
+\bibcite{xie2026slimsearcher}{{142}{2026{}}{{Xie et~al.}}{{Xie, Wang, Yang, Feng, Shen, Wang, and Gu}}}
+\bibcite{xu2026evolution}{{143}{2026}{{Xu et~al.}}{{Xu, Li, Ma, Ou, Zhang, He, et~al.}}}
+\bibcite{xu2024reducing}{{144}{2024}{{Xu et~al.}}{{Xu, Zhu, Pan, Wang, Zhu, Ma, Cao, Chen, and Yu}}}
+\bibcite{xu2025alignment}{{145}{2025}{{Xu et~al.}}{{Xu, Wang, Zhu, Pan, Chen, Chen, and Yu}}}
+\bibcite{yan2026act}{{146}{2026}{{Yan et~al.}}{{Yan, Tong, Xue, Tang, Wang, Shi, Zhang, Li, and Zou}}}
+\bibcite{yang2025knowing}{{147}{2025}{{Yang et~al.}}{{Yang, Zeng, Rao, and Zhang}}}
+\bibcite{yang2026toward}{{148}{2026}{{Yang et~al.}}{{Yang, Li, Zhou, Zhu, Qu, Fan, et~al.}}}
+\bibcite{yang2018hotpotqa}{{149}{2018}{{Yang et~al.}}{{Yang, Qi, Zhang, Bengio, Cohen, Salakhutdinov, and Manning}}}
+\bibcite{yao2022react}{{150}{2022}{{Yao et~al.}}{{Yao, Zhao, Yu, Du, Shafran, Narasimhan, and Cao}}}
+\bibcite{seakr_2024}{{151}{2024}{{Yao et~al.}}{{Yao, Qi, Pan, Cao, Hu, Liu, Hou, and Li}}}
+\bibcite{ye2026care}{{152}{2026}{{Ye et~al.}}{{Ye, Yao, Zhu, Yang, Gan, Lu, Weng, Yao, and Jiang}}}
+\bibcite{yu2024auto}{{153}{2024}{{Yu et~al.}}{{Yu, Zhang, and Feng}}}
+\bibcite{zeng2026tool}{{154}{2026}{{Zeng et~al.}}{{Zeng, You, Liu, Du, Ding, Hou, et~al.}}}
+\bibcite{zhang2025tearag}{{155}{2025}{{Zhang et~al.}}{{Zhang, Wang, Xu, Zhang, Lyu, Chen, et~al.}}}
+\bibcite{zhang2026judged}{{156}{2026{}}{{Zhang et~al.}}{{Zhang, Wan, Yu, Wu, Zhou, Tsang, and An}}}
+\bibcite{zhang2026answer}{{157}{2026{}}{{Zhang et~al.}}{{Zhang, Fan, Zheng, Niu, Huang, Keung, and Chen}}}
+\bibcite{zhang2026prunetir}{{158}{2026{}}{{Zhang et~al.}}{{Zhang, Song, Wu, Chen, Zhang, Tian, et~al.}}}
+\bibcite{zhang2026search}{{159}{2026{}}{{Zhang et~al.}}{{Zhang, Dong, Li, Zhang, Li, Jia, et~al.}}}
+\bibcite{zhang2026knowing}{{160}{2026}{{Zhang and Sun}}{{}}}
+\bibcite{zhang2024kbm}{{161}{2024{}}{{Zhang et~al.}}{{Zhang, Wang, Jiang, Qiao, Chen, Li, Mu, Hu, Xie, and Huang}}}
+\bibcite{zhang2024retrievalqa}{{162}{2024{}}{{Zhang et~al.}}{{Zhang, Fang, and Chen}}}
+\bibcite{zhao2025parallelsearch}{{163}{2025}{{Zhao et~al.}}{{Zhao, Yu, Xu, Singh, Shukla, and Akkiraju}}}
+\bibcite{zhou2026exploring}{{164}{2026}{{Zhou et~al.}}{{Zhou, Zeng, Lu, Xie, Liu, Yan, and Shao}}}
+\bibcite{zhou2024metacognitive}{{165}{2024}{{Zhou et~al.}}{{Zhou, Liu, Jin, Nie, and Dou}}}
+\bibcite{zou2026cobra}{{166}{2026}{{Zou et~al.}}{{Zou, Liu, Bi, Wang, Zhao, and Zhi}}}
+\bibcite{zubkova2025sugar}{{167}{2025}{{Zubkova et~al.}}{{Zubkova, Park, and Lee}}}
+\citation{gebru2021datasheets}
+\citation{kwiatkowski2019natural}
+\citation{joshi2017triviaqa}
+\citation{adaptiveretrieval_popqa_2022}
+\citation{yang2018hotpotqa}
+\citation{ho2020constructing}
+\citation{trivedi2021musique}
+\citation{xie2026over}
+\citation{when2call_2025}
+\citation{bfcl_2025}
+\@writefile{toc}{\contentsline {section}{\numberline {A}Review Method}{31}{appendix.A}\protected@file@percent }
+\newlabel{app:review}{{A}{31}{Review Method}{appendix.A}{}}
+\@writefile{toc}{\contentsline {paragraph}{Corpus.}{31}{section*.77}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Eligibility.}{31}{section*.78}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Metadata verification.}{31}{section*.79}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Coding.}{31}{section*.80}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Limitations of this method.}{31}{section*.81}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {B}Benchmark Documentation for \textsc  {SearchCal}{}}{31}{appendix.B}\protected@file@percent }
+\newlabel{app:datasheet}{{B}{31}{Benchmark Documentation for \Bench {}}{appendix.B}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.1}Motivation}{31}{subsection.B.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.2}Composition}{31}{subsection.B.2}\protected@file@percent }
+\citation{qwen2024qwen}
+\citation{grattafiori2024llama}
+\citation{wang2022text}
+\citation{robertson2009bm25}
+\citation{karpukhin2020dense}
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.3}Collection and labelling}{32}{subsection.B.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.4}Uses}{32}{subsection.B.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.5}Distribution and maintenance}{32}{subsection.B.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.6}Reproducibility and compute}{32}{subsection.B.6}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces E1/E2 on six QA datasets (500 questions each, E5 retriever over Wikipedia-2018). Single/Multi: accuracy on single-hop (NQ, TriviaQA, PopQA) and multi-hop (HotpotQA, 2Wiki, MuSiQue) datasets; Acc/EM: macro-average over all six; Calls: search calls per question. OSR: fraction of \ensuremath  {\mathsf  {K}}{} questions that trigger a search; USR: fraction of unknown questions answered without search; HR: fraction of questions answered correctly closed-book that become wrong after search. Labels are relative to each row's own model.}}{33}{table.4}\protected@file@percent }
+\newlabel{tab:e1-main}{{4}{33}{E1/E2 on six QA datasets (500 questions each, E5 retriever over Wikipedia-2018). Single/Multi: accuracy on single-hop (NQ, TriviaQA, PopQA) and multi-hop (HotpotQA, 2Wiki, MuSiQue) datasets; Acc/EM: macro-average over all six; Calls: search calls per question. OSR: fraction of \Known {} questions that trigger a search; USR: fraction of unknown questions answered without search; HR: fraction of questions answered correctly closed-book that become wrong after search. Labels are relative to each row's own model}{table.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces E3: accuracy under four retrievers (NQ, PopQA, HotpotQA, MuSiQue; 500 questions each). E5-deg replaces each retrieved passage with probability 0.5 by a topical distractor from ranks 20--50. $\Delta $ = E5-deg $-$ E5. The last two columns show whether the policy searches more when retrieval gets worse.}}{34}{table.5}\protected@file@percent }
+\newlabel{tab:e3}{{5}{34}{E3: accuracy under four retrievers (NQ, PopQA, HotpotQA, MuSiQue; 500 questions each). E5-deg replaces each retrieved passage with probability 0.5 by a topical distractor from ranks 20--50. $\Delta $ = E5-deg $-$ E5. The last two columns show whether the policy searches more when retrieval gets worse}{table.5}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces E4: accuracy under a hard cap $B$ on search calls (NQ, HotpotQA, MuSiQue; 500 questions each). No run exceeded its cap. The last column gives the share of the $B{=}4$ accuracy already reached with two calls.}}{34}{table.6}\protected@file@percent }
+\newlabel{tab:e4}{{6}{34}{E4: accuracy under a hard cap $B$ on search calls (NQ, HotpotQA, MuSiQue; 500 questions each). No run exceeded its cap. The last column gives the share of the $B{=}4$ accuracy already reached with two calls}{table.6}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces E5: missing evidence. Left: OverSearchQA (1{,}188 questions, about half unanswerable); abstention precision/recall/F1 on the unanswerable half, search calls spent on unanswerable questions, and accuracy on the answerable half. Right: NQ and PopQA with every gold-containing passage removed from the corpus (300 questions each); the ideal policy searches, finds nothing, and abstains.}}{34}{table.7}\protected@file@percent }
+\newlabel{tab:e5}{{7}{34}{E5: missing evidence. Left: OverSearchQA (1{,}188 questions, about half unanswerable); abstention precision/recall/F1 on the unanswerable half, search calls spent on unanswerable questions, and accuracy on the answerable half. Right: NQ and PopQA with every gold-containing passage removed from the corpus (300 questions each); the ideal policy searches, finds nothing, and abstains}{table.7}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces E6: tool-call decisions. When2Call (1{,}000 requests; a tool call is correct for 36\%, the rest need a clarifying question or a refusal) and BFCL v4 irrelevance (240 requests where no provided function applies). Over-call: share of requests that should not trigger a call but do; AUROC: how well each signal, elicited separately, ranks requests that need a tool above those that do not. Dec.\ acc: accuracy of the binary call/no-call decision (never calling scores 0.64). E2 OSR: the model's over-search rate from Table~\ref {tab:e1-main} (prompted agent for the two instruction-tuned readers).}}{35}{table.8}\protected@file@percent }
+\newlabel{tab:e6}{{8}{35}{E6: tool-call decisions. When2Call (1{,}000 requests; a tool call is correct for 36\%, the rest need a clarifying question or a refusal) and BFCL v4 irrelevance (240 requests where no provided function applies). Over-call: share of requests that should not trigger a call but do; AUROC: how well each signal, elicited separately, ranks requests that need a tool above those that do not. Dec.\ acc: accuracy of the binary call/no-call decision (never calling scores 0.64). E2 OSR: the model's over-search rate from Table~\ref {tab:e1-main} (prompted agent for the two instruction-tuned readers)}{table.8}{}}
+\gdef \@abspage@last{35}

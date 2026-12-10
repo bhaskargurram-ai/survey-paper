@@ -1,7 +1,12 @@
 \section{Conclusion}
 \label{sec:conclusion}
 
-\todo{Summarise: the decision whether, when, how much and which external call to make is a single calibration problem; the taxonomy maps \NumIncluded{} papers onto it; the formalization fixes metrics; \Bench{} shows \ldots{} (headline results). Release statement.}
+Adaptive retrieval, dynamic RAG, RL search agents and tool-use agents all make the same decision: whether the next step should be to answer, to search or call a tool, or to abstain. We reviewed 179 papers on this decision, organised them by granularity, signal, learning paradigm and objective, and gave a formal definition of the decision together with model-relative oracle labels and error rates. The unified evaluation shows that the decision is currently made poorly. Released RL search agents improve multi-hop accuracy but search on nearly every question they already know, uncertainty gates perform about as well as a random gate at the same call rate, and no multi-step method abstains when the evidence is missing. At the same time, an oracle gate shows that a single retrieval call, made on the right questions, can match the best agents at about one fifth of their search calls. The gap between the oracle and current methods is the main opportunity in this area. We release the corpus, code, notebooks and results so that new methods can be compared against it under the same conditions.
 
-\section*{Limitations and Broader Impact}
-\todo{Single human screener with LLM second screener (kappa reported); oracle labels are model- and retriever-relative; benchmark limited to open models that fit a single GPU; English only. Impact: lower inference cost and energy; risk that cost-optimised agents skip verification on high-stakes questions.}
+\section*{Limitations}
+
+The review is a structured review, not a PRISMA systematic review: the corpus was curated and coded by the authors, and the counts in this paper depend on that selection. A protocol for a full systematic search with a second screener is included in the repository and will be applied in a later version. Taxonomy codes were assigned from titles and abstracts and may miss details given only in the full text. Oracle labels are relative to one reader, one retriever and one corpus, and are estimated from eight samples per question. The benchmark covers open models of 7--8B parameters, English QA, a Wikipedia corpus and greedy decoding; trained agents were run with their released checkpoints and prompts, so differences in output format affect their scores (\S\ref{sec:e1}). The tool-calling study (E6) uses two existing benchmarks and does not execute the tools.
+
+\section*{Broader Impact}
+
+Better search decisions reduce inference cost, latency and energy use, and lower the rate at which retrieval overwrites correct answers. A policy optimised for cost may, however, skip verification on questions where an unsupported answer causes harm. We therefore recommend reporting harm and abstention rates next to cost, and evaluating cost-aware policies on unanswerable and high-stakes questions before deployment.

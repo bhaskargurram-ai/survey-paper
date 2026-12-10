@@ -1,7 +1,7 @@
 \section{Taxonomy}
 \label{sec:taxonomy}
 
-We classify each included paper on four orthogonal axes (multi-label). Figure~\ref{fig:heatmap} shows the coverage of Axis A $\times$ Axis C. Empty cells are the research gaps discussed in \S\ref{sec:open}.
+We classify each method paper on four axes (Table~\ref{tab:taxonomy}); a paper can carry several codes on one axis. Table~\ref{tab:axc} gives the coverage of granularity (Axis A) against learning paradigm (Axis C) for the 119 method papers, and Figure~\ref{fig:growth} shows how the corpus grew. Sparse cells are discussed as open problems in \S\ref{sec:open}.
 
 \begin{table}[t]
 \centering
@@ -37,15 +37,31 @@ Axis & Code & Description \\
 \end{tabular}
 \end{table}
 
-\begin{figure}[t]
+\begin{table}[t]
+\centering\small
+\caption{Method papers by decision granularity (rows) and learning paradigm (columns). Codes were assigned by hand from titles and abstracts (\texttt{corpus/axis\_C\_manual.txt}); a paper can have several C codes, so rows can sum to more than the number of papers.}
+\label{tab:axc}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & Papers & C1 training-free & C2 supervised & C3 preference & C4 RL \\
+\midrule
+A1 whether & 30 & 15 & 14 & 2 & 1 \\
+A2 when & 24 & 14 & 8 & 1 & 1 \\
+A3 how much & 36 & 2 & 4 & 3 & 31 \\
+A4 which or none & 29 & 9 & 12 & 2 & 9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
   \centering
-  \IfFileExists{../figures/heatmap_A_x_C.pdf}{\includegraphics[width=0.85\linewidth]{../figures/heatmap_A_x_C.pdf}}{\fbox{\parbox{0.8\linewidth}{\centering Run \texttt{tools/corpus\_stats.py} to generate \texttt{figures/heatmap\_A\_x\_C.pdf}.}}}
-  \caption{Coverage of decision granularity (Axis A) $\times$ learning paradigm (Axis C) over the \NumIncluded{} included papers. Hatched cells are empty.}
-  \label{fig:heatmap}
-\end{figure}
+  \includegraphics[width=\linewidth]{figures/corpus_growth.pdf}
+  \caption{Papers in the corpus by half-year of first arXiv version and by group. Numbers above the bars are totals. The last bar covers July to November 2026 only.}
+  \label{fig:growth}
+\end{figure*}
 
 \paragraph{Failure modes.} Orthogonal to the axes, we record which failure modes from Definition~\ref{def:failures} a paper defines, measures or mitigates: over-search, under-search, harmful search, search loops, premature stop and over-calling.
 
-\paragraph{Relation between axes.} \todo{Discuss correlations seen in the data, e.g.\ A3 is almost always B6/C4; A1 is dominated by C1 with B2/B3; D2 objectives became common only with RL agents. Cite counts from \texttt{figures/corpus\_stats.json}.}
+\paragraph{Relation between axes.} The learning paradigm depends strongly on granularity (Table~\ref{tab:axc}). Query-level and step-level methods are mostly training-free (C1) or trained with supervision (C2): thresholds on uncertainty, probes and small classifiers. Only one A1 paper (MBA-RAG, a bandit) and one A2 paper (Stop-RAG, value-based RL) use reinforcement learning. Conversely, 31 of the 36 A3 papers use RL, and only two A3 methods require no training. Tool-necessity work (A4) is the most balanced, with training-free steering and probing methods next to RL methods. Preference optimisation (C3) is rare at every granularity, with two or three papers per row. The sparse cells therefore follow the history of the field rather than any technical constraint: RL arrived with search agents in 2025, after most query-level and step-level methods had been published.
 
-\paragraph{Corpus overview.} \todo{Papers-per-year figure (\texttt{figures/papers\_per\_year.pdf}); share peer-reviewed vs.\ arXiv; share with code / checkpoints; base model sizes; retrievers.}
+\paragraph{Corpus overview.} The corpus contains 179 papers first posted on arXiv between October 2022 and November 2026 (Figure~\ref{fig:growth}). Of these, 119 propose methods (A1--A4), 20 study knowledge boundaries and abstention, 27 are benchmarks or analyses, and 13 are surveys. Output grew from 13 papers in 2022--2023 to 27 in 2024, 63 in 2025 and 76 in the first eleven months of 2026. Growth is driven by RL search agents (A3) in 2025 and by tool-necessity papers and benchmarks in 2026. According to our metadata, 27 papers (15\%) had appeared at a peer-reviewed venue when the corpus was frozen; the remaining 152 were available only as preprints.

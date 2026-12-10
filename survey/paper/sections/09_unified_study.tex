@@ -1,9 +1,9 @@
 \section{Unified Empirical Study: \Bench{}}
 \label{sec:study}
 
-\Bench{} re-evaluates representative methods from each taxonomy cell under a single configuration $\theta$: fixed readers (Qwen2.5-7B-Instruct and Llama-3.1-8B-Instruct for the prompted and training-free methods; each trained agent runs on its own released checkpoint), a fixed corpus (the Wikipedia-2018 dump, 21M passages) with a fixed default retriever (E5-base-v2, IVF-PQ index with exact re-ranking), greedy decoding, the prompts released with each method, and identical cost accounting (search calls and generated plus prompt tokens per question). All runs are reproducible from the released notebooks. \todo{Link repo and notebooks.}
+\Bench{} re-evaluates representative methods from each taxonomy cell under a single configuration $\theta$: fixed readers (Qwen2.5-7B-Instruct and Llama-3.1-8B-Instruct for the prompted and training-free methods; each trained agent runs on its own released checkpoint), a fixed corpus (the Wikipedia-2018 dump, 21M passages) with a fixed default retriever (E5-base-v2, IVF-PQ index with exact re-ranking), greedy decoding, the prompts released with each method, and identical cost accounting (search calls and generated plus prompt tokens per question). All runs are reproducible from the released notebooks ([repository URL]).
 
-\paragraph{Datasets.} Single-hop: NQ, TriviaQA and PopQA; multi-hop: HotpotQA, 2WikiMultiHopQA and MuSiQue. Each contributes a fixed random subset of 500 questions (seed 0). E5 additionally uses OverSearchQA (1{,}188 questions, about half unanswerable) and a 300-question gold-removed split of NQ and PopQA (\S\ref{sec:e5}).
+\paragraph{Datasets.} Single-hop: NQ, TriviaQA and PopQA; multi-hop: HotpotQA, 2WikiMultiHopQA and MuSiQue. Each contributes a fixed random subset of 500 questions (seed 0). E5 additionally uses OverSearchQA (1{,}188 questions, about half unanswerable) and gold-removed splits of NQ and PopQA (300 questions each) (\S\ref{sec:e5}).
 
 \paragraph{Methods.} Never retrieve (closed book) and always retrieve (one call, top-$k$ passages); A1 gates on top of the closed-book answer: random, popularity (PopQA only), verbal confidence, mean token log-probability, negative entropy, minimum token probability, self-consistency, a ``do you need to search?'' prompt, a linear probe on hidden states, and an oracle that searches exactly on the questions the reader does not know; an Adaptive-RAG-style complexity router; A2: FLARE, a re-implementation of DRAGIN's trigger (DRAGIN-lite), IRCoT and Self-RAG (released 7B checkpoint); A3: a prompted Search-R1-style agent on the base readers and seven released RL-trained search agents (Search-R1, R1-Searcher, ReSearch, ASearcher, StepSearch, ZeroSearch, HiPRAG). Gate thresholds are chosen by two-fold cross-fitting to maximise $U_\lambda$ with $\lambda=0.1$ (Eq.~\ref{eq:utility}).
 
@@ -30,7 +30,7 @@ Table~\ref{tab:e1-main} reports the macro-averaged results; Figure~\ref{fig:pare
   \centering
   \IfFileExists{figures/pareto_nq.pdf}{\includegraphics[width=0.49\linewidth]{figures/pareto_nq.pdf}}{\fbox{pareto\_nq.pdf}}\hfill
   \IfFileExists{figures/pareto_hotpotqa.pdf}{\includegraphics[width=0.49\linewidth]{figures/pareto_hotpotqa.pdf}}{\fbox{pareto\_hotpotqa.pdf}}
-  \caption{Accuracy against search calls per question on NQ (left) and HotpotQA (right), E5 retriever. Gate curves sweep the threshold; agents are single points. The remaining four datasets are in the appendix.}
+  \caption{Accuracy against search calls per question on NQ (left) and HotpotQA (right) with the E5 retriever. Blue: Qwen2.5-7B with each uncertainty gate at its cross-fitted threshold (filled), with no gate, a random gate or always retrieving (hollow), and with the oracle gate (star). Green: the same reader with multi-step methods (FLARE, DRAGIN-lite, IRCoT, prompted agent). Orange: released RL-trained agents.}
   \label{fig:pareto}
 \end{figure}
 
@@ -41,8 +41,8 @@ Table~\ref{tab:e1-main} reports the macro-averaged results; Figure~\ref{fig:pare
 
 \begin{figure}[t]
   \centering
-  \IfFileExists{figures/over_under.pdf}{\includegraphics[width=0.7\linewidth]{figures/over_under.pdf}}{\fbox{over\_under.pdf}}
-  \caption{Over-search rate (searching on \Known{} questions) and under-search rate (not searching on unknown questions) per method, macro-averaged over the six datasets.}
+  \IfFileExists{figures/over_under.pdf}{\includegraphics[width=0.55\linewidth]{figures/over_under.pdf}}{\fbox{over\_under.pdf}}
+  \caption{Over-search rate (searching on \Known{} questions) against under-search rate (not searching on unknown questions), one point per method and reader, averaged over the six datasets. HiPRAG is omitted (\S\ref{sec:e1}).}
   \label{fig:overunder}
 \end{figure}
 
@@ -64,7 +64,7 @@ Hard caps on the number of search calls are always respected (Table~\ref{tab:e4}
   \centering
   \IfFileExists{figures/budget_hotpotqa.pdf}{\includegraphics[width=0.49\linewidth]{figures/budget_hotpotqa.pdf}}{\fbox{budget\_hotpotqa.pdf}}\hfill
   \IfFileExists{figures/budget_musique.pdf}{\includegraphics[width=0.49\linewidth]{figures/budget_musique.pdf}}{\fbox{budget\_musique.pdf}}
-  \caption{Accuracy against the cap on search calls on HotpotQA (left) and MuSiQue (right).}
+  \caption{Accuracy against the cap on search calls on HotpotQA (left) and MuSiQue (right). HiPRAG is omitted (\S\ref{sec:e1}).}
   \label{fig:budget}
 \end{figure}
 
@@ -87,9 +87,6 @@ E6 asks whether the search-necessity problem reappears when the external action 
 \paragraph{The self-report signal transfers; verbal confidence does not.} Asked directly whether a tool is needed, every model ranks the requests well above chance (AUROC 0.67--0.79), even Llama-3.1-8B, whose generative policy calls tools indiscriminately. Verbal confidence carries no signal (AUROC 0.47--0.53). The information needed for a good decision is thus present in the model but not used by its default calling policy, which mirrors the gap between the oracle and the deployed policies in E1--E2.
 
 \paragraph{Over-search does not predict over-calling.} Across the nine models, neither the E2 over-search rate nor the number of search calls per question is correlated with the When2Call over-calling rate (Spearman $\rho=0.10$ and $0.07$; $p>0.7$). Over-search rates are close to 1 for eight of the nine models, which limits what this test can show; but the models that over-search equally differ by a factor of six in how often they over-call (0.17 to 1.00). Calibration for search does not, at present, carry over to calibration for tool use, so a benchmark for one cannot stand in for the other.
-
-\subsection*{E7 (optional): Small efficiency-aware RL}
-\todo{GRPO on a 1.5--3B model with reward $U_{\lambda,\mu}$ for several $\lambda$; compare against training-free gates at matched cost.}
 
 \subsection*{Summary of findings}
 \begin{enumerate}[leftmargin=*,itemsep=1pt]

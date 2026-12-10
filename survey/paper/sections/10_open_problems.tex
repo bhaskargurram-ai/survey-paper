@@ -1,14 +1,24 @@
 \section{Open Problems}
 \label{sec:open}
 
-\begin{itemize}[leftmargin=*,itemsep=2pt]
-  \item \textbf{Estimating gain, not confidence.} Gates should predict $p_1 - p_0$ (Proposition~\ref{prop:value}), which requires modelling retriever quality jointly with self-knowledge. \todo{evidence from E2/E3}
-  \item \textbf{Empty taxonomy cells.} \todo{e.g.\ preference optimisation (C3) for stopping (A3); probes (B4) for tool necessity (A4); budget-conditioned (D4) step-level triggers (A2) -- fill from heatmap.}
-  \item \textbf{Calibrated stopping in long-horizon agents.} Deep-research agents with hundreds of calls; sufficiency estimation; loops.
-  \item \textbf{Budget-conditioned policies} that honour user budgets at inference time without retraining.
-  \item \textbf{Joint search--abstain policies} under missing or conflicting evidence.
-  \item \textbf{Harmful retrieval and adversarial corpora} as a first-class cost.
-  \item \textbf{Beyond text.} Multimodal retrieval and tool decisions (excluded from synthesis).
-  \item \textbf{Relation to classical QPP and selective search} in IR. \todo{cite background}
-  \item \textbf{Evaluation hygiene.} Model-relative labels, matched retrievers, frontiers.
-\end{itemize}
+The review and the benchmark point to the following problems. Each is stated together with the evidence that motivates it.
+
+\paragraph{Estimating gain rather than confidence.} By Proposition~\ref{prop:value}, the decision to search depends on the gain $p_1 - p_0$, but most gates estimate only the closed-book correctness $p_0$. Our E1 results show the consequence: gates built on log-probability, entropy, verbal confidence, self-consistency or a probe are within two points of a random gate at the same call rate, while the oracle gate gains 5--6 points. E3 adds that policies do not react when retrieval quality drops, which a gain estimate would have to do. Only a few papers predict the benefit of retrieval directly~\citep{dado2026predicting, kim2026when, zou2026cobra}. A gate that models self-knowledge and expected retriever success jointly is the most direct way to close the gap.
+
+\paragraph{Learning to answer without searching.} Every released RL search agent we evaluated searches on 96--100\% of the questions it can answer closed-book (E2), including agents trained with rewards that penalise unnecessary searches. Training sets for these agents consist almost entirely of questions that need retrieval. Balanced training sets, in which a large share of questions can be answered from memory, were reported as essential by \citet{wu2025mmsearch} and \citet{sha2025sem}, and on-policy estimates of the knowledge boundary~\citep{chen2026efficient, tang2026saas} are a second route. Whether either produces agents that skip search on known questions under a fixed external evaluation remains untested.
+
+\paragraph{Sparse combinations in the taxonomy.} Table~\ref{tab:axc} shows that RL is almost absent at the query and step level (one paper each), and that preference optimisation is rare everywhere (one to three papers per granularity). Counterfactual preference pairs, which compare a trajectory with and without a search at the same state~\citep{zhang2026search, kim2026when}, are a natural fit for both A1 gates and A2 stopping rules. Conversely, the hidden-state probes that are common for A1 gates and that reach AUROC near 0.9 for tool necessity~\citep{sun2026llm, ke2026few} have rarely been used inside RL search agents, for example as a reward signal or as a gate in front of the policy.
+
+\paragraph{Stopping in long-horizon agents.} Deep-research agents issue tens of calls per task. Work on stopping (\S\ref{sec:a2}) shows that agents continue after the evidence is sufficient~\citep{choi2026jet, zhang2026judged} and also stop before it is complete~\citep{ko2026when}. Structural sufficiency checks~\citep{roh2026halt, zhang2026knowing} are promising but have been tested on multi-hop QA with a few hops. Whether they scale to open-ended research tasks with many constraints is open.
+
+\paragraph{Budget-conditioned policies.} In E4, a hard cap of two calls preserved 94--98\% of the accuracy at four calls for every agent, although none was trained with a budget. Budget-conditioned training~\citep{sun2026one, lamb2026rewards} and budget-aware prompting~\citep{liu2025budget} are recent. Two questions remain: whether a single policy can follow budgets across orders of magnitude, from one call to hundreds, and whether it allocates calls to the questions that need them rather than spreading them evenly.
+
+\paragraph{Joint search and abstention.} In E5, every multi-step method answered unanswerable questions after searching, and DeclineCraft~\citep{thakur2026declinecraft} reports the same for iterative RAG. Abstention training (\S\ref{sec:benchmarks}) and search training are developed separately. MASH~\citep{gul2025mash} shows that the two can be connected through a per-search cost; a policy over \act{answer}, \act{search} and \act{abstain} trained with the utility of Eq.~\ref{eq:utility} would test this connection directly.
+
+\paragraph{Harmful retrieval as a cost.} Retrieval changed 13--29\% of the agents' correct closed-book answers into errors in E2, even with a clean Wikipedia corpus. With noisy, outdated or adversarial corpora this harm will be larger. Few papers report it, and the harm rate is not part of any training objective we found. Reporting HR next to accuracy (\S\ref{sec:benchmarks}) is a first step; making it part of the reward is a second.
+
+\paragraph{Transfer between search and tool use.} The retrieval and tool-use literatures study the same decision but rarely cite each other (\S\ref{sec:a4}), and our E6 results show that a model's over-search rate does not predict its over-calling rate. A shared benchmark in which the same model chooses between answering, searching and calling other tools would show whether a single calibration mechanism can serve both settings.
+
+\paragraph{Relation to information retrieval.} Query performance prediction estimates, before or after retrieval, how well a retriever will serve a query, and selective search decides which shards of a collection to query. Both are established in information retrieval and both correspond to parts of the decision studied here: query performance prediction estimates the retrieval success term of $p_1$, and selective search limits cost. They are almost absent from the corpus. Combining them with model self-knowledge is a direct way to estimate $p_1 - p_0$.
+
+\paragraph{Efficiency-aware RL under a fixed evaluation.} We planned, but did not run, a small RL study that trains a 1.5--3B model with the utility of Eq.~\ref{eq:utility} for several values of $\lambda$ and compares it with training-free gates at matched cost. A dry run indicated that the study would cost more than our compute budget allowed. Such a study would separate the effect of the reward from the effects of model, data and retriever, which differ across all published A3 methods.
