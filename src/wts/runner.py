@@ -143,6 +143,9 @@ def run_config(cfg: dict, only_model=None, only_method=None, only_dataset=None, 
         methods = [m for m in mcfg.get("methods", []) if not only_method or m == only_method]
         if not methods and not labels:
             continue
+        if not labels and not cfg.get("_llm_override") and _runs_done(cfg, mcfg, methods, data, rcfg, only_dataset):
+            log(f"== model {mcfg['tag']}: all runs already complete, skipping (not loading the model)")
+            continue
         if labels and not cfg.get("_llm_override") and _labels_done(cfg, mcfg, data, only_dataset):
             log(f"== model {mcfg['tag']}: labels already complete, skipping")
             continue
@@ -245,6 +248,19 @@ def _drop_model_cache(hf_id: str, log, min_free_gb: float = 60.0) -> None:
             shutil.rmtree(xet, ignore_errors=True)
     except Exception:
         pass
+
+
+def _runs_done(cfg, mcfg, methods, data, rcfg, only_dataset=None) -> bool:
+    for ds, exs in data.items():
+        if only_dataset and ds != only_dataset:
+            continue
+        for method in methods:
+            p = out_path(cfg, mcfg["tag"], retr_tag(rcfg) if method != "closed_book" else "none", ds, method,
+                         cfg.get("suffix", ""))
+            done = {r["id"] for r in read_jsonl(p)} if os.path.exists(p) else set()
+            if any(e.id not in done for e in exs):
+                return False
+    return True
 
 
 def _labels_done(cfg, mcfg, data, only_dataset=None) -> bool:
