@@ -52,7 +52,13 @@ try:
 except ImportError:
     !pip install -q "nvidia-cutlass-dsl==4.8.0"
     [site.addsitedir(d) for d in site.getsitepackages()]
-if _secret("HF_TOKEN"): os.environ["HF_TOKEN"] = _secret("HF_TOKEN")   # needed for gated Llama-3.1
+import time
+for _try in range(3):   # the secret fetch sometimes times out; Llama-3.1 is gated and needs it
+    _hf = _secret("HF_TOKEN")
+    if _hf: os.environ["HF_TOKEN"] = _hf; break
+    time.sleep(5)
+else:
+    print("!! HF_TOKEN could not be read: Llama-3.1 will be skipped. Re-run this cell, and allow the secret if asked.")
 sys.path.insert(0, "/content/survey-paper/src")
 # run vLLM's engine in this process (Colab's spawned engine process tends to die silently)
 os.environ["VLLM_ENABLE_V1_MULTIPROCESSING"] = "0"
