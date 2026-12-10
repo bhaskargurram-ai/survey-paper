@@ -134,6 +134,12 @@ if EXACT and not os.path.exists(FLAT):
         # concatenate without needing 2x disk: append ab to aa, then rename
         !cat /content/e5flat/part_ab >> /content/e5flat/part_aa && rm -f /content/e5flat/part_ab && mv /content/e5flat/part_aa {FLAT}
 FLAT = FLAT if (EXACT and os.path.exists(FLAT)) else None
+# hf_hub_download can leave a second full copy of these datasets in the HF cache (~80 GB): drop it,
+# unless our files are links into it
+import glob
+for d in glob.glob(os.path.expanduser("~/.cache/huggingface/hub/datasets--PeterJinGo--*")):
+    if not any(os.path.realpath(p).startswith(os.path.realpath(d)) for p in [CORPUS] + ([FLAT] if FLAT else [])):
+        shutil.rmtree(d, ignore_errors=True)
 # byte offsets for random access into the corpus: build once (~5 min), keep a copy on Drive
 OFF_DRIVE = f"{DRIVE}/index_sr1/wiki-18.jsonl.offsets.npy"
 os.makedirs(f"{DRIVE}/index_sr1", exist_ok=True)
