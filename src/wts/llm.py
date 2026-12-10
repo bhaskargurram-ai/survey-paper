@@ -140,7 +140,8 @@ class VLLMBackend(Backend):
         if logprobs is not None:
             kw["logprobs"] = logprobs
         if logprob_token_ids is not None and "logprob_token_ids" in self._sp_args:
-            kw["logprob_token_ids"] = logprob_token_ids
+            kw["logprob_token_ids"] = list(logprob_token_ids)
+            kw["logprobs"] = len(kw["logprob_token_ids"])   # vLLM requires the two to agree
         sp = self._SP(**kw)
         outs = self.llm.generate(list(prompts), sp, use_tqdm=len(prompts) > 64)
         res = []
