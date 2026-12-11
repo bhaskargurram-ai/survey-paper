@@ -42,7 +42,21 @@ export BIRD_DIR=/data/bird_minidev # BIRD mini-dev: mini_dev_sqlite.json + dev_d
 Open model on RunPod: `vllm serve Qwen/Qwen3-8B --port 8000`, then use
 `--model vllm:Qwen/Qwen3-8B@http://<pod>:8000/v1`.
 
-## Run
+## Run order (notebooks/)
+
+| # | Notebook | Where | Cost (approx.) |
+| --- | --- | --- | --- |
+| 00 | `00_setup_and_checks` | Colab, CPU | $0: tests, BIRD download, every loader and scorer |
+| 01 | `01_smoke_test_api` | Colab, CPU | $10: 50 items per domain, prints a projection of the full cost |
+| 02 | `02_open_model_runpod` | RunPod pod, 1 GPU | $15: vLLM, then all conditions for the open model |
+| 03 | `03_main_runs_haiku` | Colab, CPU | all conditions on Haiku 5.5, 300 items per domain |
+| 04 | `04_frontier_and_hybrid` | Colab, CPU | the main spend: Opus 5.5 and GPT-6.1 Sol on 150 items, hybrid on 300 |
+| 05 | `05_ablations` | Colab, CPU | component removals and retry budgets on Haiku 5.5 |
+| 06 | `06_summary_tables` | Colab, CPU | $0: merges all results into one table |
+
+02 can run at the same time as 01 and 03. Stop after 01 and check the projected cost before 03 to 05.
+
+## Run from the command line
 
 ```bash
 python -m pytest -q tests                      # offline, uses a scripted mock model

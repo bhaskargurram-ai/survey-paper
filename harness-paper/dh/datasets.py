@@ -30,9 +30,11 @@ class Item:
 
 
 def _sample(rows: list, n: int | None) -> list:
-    if n is None or n >= len(rows):
-        return rows
-    return random.Random(SEED).sample(rows, n)
+    """Seeded shuffle, then the first n: a smaller n is always a subset of a larger one,
+    so frontier runs on 150 items pair with cheap-model runs on 300."""
+    rows = list(rows)
+    random.Random(SEED).shuffle(rows)
+    return rows if n is None else rows[:n]
 
 
 def _fetch(url: str, name: str) -> Path:

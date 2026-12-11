@@ -46,6 +46,21 @@ def out_path(out: Path, domain, model, condition, ablation, k) -> Path:
     return out / domain / f"{safe}__{tag}.jsonl"
 
 
+def matched_k(out: Path, domain: str, model: str) -> int:
+    """k so that k CoT samples spend about the same output tokens as one harness run."""
+    def mean_out(cond):
+        p = out_path(out, domain, model, cond, "none", None)
+        rows = [json.loads(l) for l in p.read_text().splitlines() if l.strip()] if p.exists() else []
+        if not rows:
+            raise SystemExit(f"--k auto needs {p}; run --condition {cond} first or pass --k N")
+        return sum(r["output_tokens"] for r in rows) / len(rows)
+    try:
+        base = mean_out("cot")
+    except SystemExit:  # frontier models skip CoT; their plain answers already reason
+        base = mean_out("plain")
+    return max(2, min(10, round(mean_out("harness") / max(1.0, base))))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--domain", required=True, choices=DOMAINS)
@@ -53,13 +68,18 @@ def main(argv=None):
     ap.add_argument("--condition", required=True, choices=CONDITIONS)
     ap.add_argument("--ablation", default="none", choices=list(ABLATIONS))
     ap.add_argument("--strong", help="strong model spec for --condition hybrid")
-    ap.add_argument("--k", type=int, default=5, help="samples for self-consistency")
+    ap.add_argument("--k", default="auto",
+                    help="samples for self-consistency; 'auto' matches the harness's output tokens "
+                         "(needs this model's harness and cot results for the domain)")
     ap.add_argument("--n", type=int, default=300)
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--out", default="results")
     ap.add_argument("--keep-trace", action="store_true")
     a = ap.parse_args(argv)
 
+    if a.condition == "sc":
+        a.k = matched_k(Path(a.out), a.domain, a.model) if a.k == "auto" else int(a.k)
+        print(f"self-consistency k = {a.k}", file=sys.stderr)
     path = out_path(Path(a.out), a.domain, a.model, a.condition, a.ablation, a.k)
     path.parent.mkdir(parents=True, exist_ok=True)
     done = {json.loads(l)["id"] for l in path.read_text().splitlines() if l.strip()} if path.exists() else set()
