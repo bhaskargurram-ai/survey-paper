@@ -1,16 +1,24 @@
 """Build the human screening workbook from merged records, the blind kappa sample and LLM labels."""
-import sys
+import argparse
 import pandas as pd
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 
-D = "data/screen"
-m = pd.read_csv(f"{D}/merged.csv", dtype=str).fillna("")
-llm = pd.read_csv(f"{D}/screen_llm.csv", dtype=str).fillna("")
-blind = pd.read_csv(f"{D}/kappa_sample_human.csv", dtype=str).fillna("")
+ap = argparse.ArgumentParser()
+ap.add_argument("--records", default="data/screen/merged.csv")
+ap.add_argument("--llm", default="data/screen/screen_llm.csv", help="LLM labels CSV, or 'none'")
+ap.add_argument("--blind", default="data/screen/kappa_sample_human.csv")
+ap.add_argument("-o", "--output", default="data/screen/screening_sheet.xlsx")
+args = ap.parse_args()
+m = pd.read_csv(args.records, dtype=str).fillna("")
+if args.llm == "none":
+    llm = pd.DataFrame({"id": m.id, "llm_label": "pending", "llm_exclusion_code": "", "llm_reason": ""})
+else:
+    llm = pd.read_csv(args.llm, dtype=str).fillna("")
+blind = pd.read_csv(args.blind, dtype=str).fillna("")
 rest = m[~m.id.isin(blind.id)].merge(llm[["id", "llm_label", "llm_exclusion_code", "llm_reason"]], on="id", how="left")
-order = {"include": 0, "maybe": 1, "exclude": 2}
+order = {"include": 0, "maybe": 1, "exclude": 2, "pending": 3}
 rest = rest.assign(_o=rest.llm_label.map(order)).sort_values(["_o", "date"], ascending=[True, False])
 CODES = ["E1_always_retrieve", "E2_tool_selection_no_none", "E3_overthinking_no_external", "E4_non_llm_qpp",
          "E5_multimodal_only", "E6_out_of_date_range", "E7_not_scholarly", "E8_duplicate", "E9_no_decision_treatment"]
@@ -22,9 +30,9 @@ lines = [
     ("Screening sheet: Know When to Search (systematic search, version 2)", True),
     ("", False),
     ("What to do", True),
-    ("1. Start with the tab 'Blind sample' (327 records, 20% random sample). Label each record from title and abstract only.", False),
+    (f"1. Start with the tab 'Blind sample' ({len(blind)} records, 20% random sample). Label each record from title and abstract only.", False),
     ("   Do not open the 'Remaining records' tab until the blind sample is finished: the kappa statistic needs your labels to be independent of the LLM.", False),
-    ("2. Then label the tab 'Remaining records' (1,309 records). The LLM suggestion is shown there and the records are sorted include, maybe, exclude.", False),
+    (f"2. Then label the tab 'Remaining records' ({len(rest):,} records). Where available, the LLM suggestion is shown there ('pending' = not yet screened by the LLM).", False),
     ("3. Fill only the yellow columns: Your label (include / maybe / exclude), Exclusion code (only for exclude), Notes (optional).", False),
     ("4. Send the file back. Kappa and the PRISMA counts are then computed with tools/kappa.py and tools/prisma_counts.py.", False),
     ("", False),
@@ -44,7 +52,7 @@ lines = [
     ("Your label = exclude | Exclusion code = E1_always_retrieve | Notes = reranker for RAG, always retrieves", False),
     ("", False),
     ("Source of the records", True),
-    ("arXiv API, six query blocks Q1-Q6 from protocol/queries.json, 2022-01-01 to 2026-11-30 (1,558 records), merged with the 179 curated papers; 1,636 unique records.", False),
+    (f"{len(m):,} records from the arXiv API and Semantic Scholar searches (query blocks Q1-Q6 in protocol/queries.json, 2022-01-01 to 2026-11-30), citation tracking, and the 179 curated papers.", False),
     ("LLM suggestions: Qwen2.5-32B-Instruct-AWQ, temperature 0, prompt in tools/screen_llm.py.", False),
 ]
 for i, (t, b) in enumerate(lines, 1):
@@ -103,5 +111,5 @@ for i, (tab, col, n) in enumerate([("Blind sample", "F", len(b) + 1), ("Remainin
     for j in range(1, 7):
         s.cell(row=i, column=j).font = Font(name=F)
 s.column_dimensions["A"].width = 20
-out = sys.argv[1] if len(sys.argv) > 1 else f"{D}/screening_sheet.xlsx"
+out = args.output
 wb.save(out); print(out, len(b), len(rest))

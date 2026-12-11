@@ -1,0 +1,13 @@
+{
+  "records_per_source": {
+    "arxiv": 1558,
+    "s2": 2647,
+    "snowball": 3,
+    "seed": 179
+  },
+  "total_raw": 4387,
+  "duplicates_removed": 1315,
+  "unique_records": 3072,
+  "unique_in_seed": 179,
+  "unique_not_in_seed": 2893
+}
