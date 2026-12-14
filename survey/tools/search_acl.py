@@ -18,7 +18,7 @@ preds={k:parse(v) for k,v in q.items()}
 def text(e):
     return ''.join(e.itertext()) if e is not None else ''
 rows=[]
-for f in sorted(glob.glob(''+sys.argv[1]+'/data/xml/20*.xml')):
+for f in sorted(glob.glob(''+sys.argv[1]+'/data/xml/202[2-6]*.xml')):
     try: root=ET.parse(f).getroot()
     except Exception as ex: print('ERR',f,ex,file=sys.stderr); continue
     cid=root.get('id')
