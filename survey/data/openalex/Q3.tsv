@@ -1,0 +1,38 @@
+10.1145/3805712.3809941	2026	SIGIR	Is a Busy Search Agent a Good One? Overthinking and Overretrieval at Scale
+10.18653/2026.findings-emnlp.2218	2026	Findings EMNLP	Not Worth Another Token: Marginal Value Estimation for Efficient Deep Research Agents
+10.18653/2026.findings-emnlp.1883	2026	Findings EMNLP	Exploit More, Explore Smarter for Budget-Constrained Agentic Search
+10.18653/v1/2026.findings-acl.1399	2026	Findings ACL	AutoSearch: Adaptive Search Depth for Efficient Agentic RAG via Reinforcement Learning
+10.48550/arxiv.2505.12065	2026	ICLR	Demystifying and Enhancing the Efficiency of Large Language Model Based Search Agents
+10.1145/3774904.3792235	2026	WWW	To Search or Not to Search: Aligning the Decision Boundary of Deep Search Agents via Causal Intervention
+10.18653/v1/2026.acl-srw.41	2026	ACL SRW	Test-Time Strategies for More Efficient and Accurate Agentic RAG
+10.18653/2026.findings-emnlp.343	2026	Findings EMNLP	HALT: Verification-Aware Stopping for Retrieval-Augmented Search Agents
+10.18653/v1/2026.findings-acl.1289	2026	Findings ACL	Rerank Before You Reason: Analyzing Reranking Tradeoffs through Effective Token Cost in Deep Search Agents
+10.18653/v1/2026.eacl-industry.16	2026	EACL Industry	HotelQuEST: Balancing Quality and Efficiency in Agentic Search
+10.18653/v1/2026.acl-industry.36	2026	ACL Industry	Search-P1: Path-Centric Reward Shaping for Stable and Efficient Agentic RAG Training
+10.48550/arxiv.2510.14967	2026	ICLR	Information Gain-based Policy Optimization: A Simple and Effective Approach for Multi-Turn Search Agents
+10.18653/v1/2025.emnlp-main.998	2025	EMNLP	Search Wisely: Mitigating Sub-optimal Agentic Searches By Reducing Uncertainty
+10.18653/2026.findings-emnlp.2184	2026	Findings EMNLP	Reinforced Internal-External Knowledge Synergistic Reasoning for Efficient Adaptive Search Agent
+10.1109/icdmw65004.2024.00046	2024	ICDM Workshops	SRSA: A Cost-Efficient Strategy-Router Search Agent for Real-world Human-Machine Interactions
+10.5281/zenodo.24217344	2025	Zenodo	Matched Sign Tests for Adaptive Stopping a Long-Horizon Search Agent at Fixed Checkpoints
+10.18653/2026.emnlp-main.2267	2026	EMNLP	DEEPRUBRIC: Evidence-Tree Rubric Supervision for Efficient Reinforcement Learning of Deep Research Agents
+10.48550/arxiv.2602.02486	2026	ICML	RE-TRAC: REcursive TRAjectory Compression for Deep Search Agents
+10.3390/electronics15091805	2026	Electronics	Mitigating Execution Hallucinations and Computational Inflation in Agentic RAG via Strict Protocol Boundaries
+10.1145/3805712.3809643	2026	SIGIR	DLLM-Searcher: Adapting Diffusion Language Model for Efficient Search Agents
+10.18653/v1/2026.acl-long.160	2026	ACL	Mitigating Context Interference for Reliable and Efficient Search Agents
+10.18653/v1/2026.acl-long.605	2026	ACL	DORA: A Dual-Objective Reinforcement Learning Framework for Effective and Efficient Multimodal Agentic Search
+10.1145/3805712.3809700	2026	SIGIR	SmartSearch: Process Reward-Guided Query Refinement for Search Agents
+10.18653/2026.findings-emnlp.1226	2026	Findings EMNLP	GRASP: GRanularity-Aware Search Policy for Agentic RAG
+10.65379/jpes/v1(2)p72	2026	J. Progressive Engineering Studies	AI-Enhanced Embedded Agentic Retrieval for Efficient Single-Call Generation with Multi-Call Agentic RAG Answer Quality
+10.18653/2026.emnlp-main.1054	2026	EMNLP	CAS: Conformalized Agentic Search via Adaptive Retrieval and Policy Weighting
+10.18653/2026.emnlp-main.503	2026	EMNLP	Aggregate While Searching: Online Partial-Trajectory Aggregation for Long-Horizon LLM Search Agents
+10.18653/2026.findings-emnlp.1007	2026	Findings EMNLP	TreePS-RAG: Tree-based Process Supervision for Reinforcement Learning in Agentic RAG
+10.18653/2026.emnlp-main.65	2026	EMNLP	CoPRM: A Collaborative Process Reward Model for Guiding Search Agent Reasoning
+10.5281/zenodo.24247097	2025	Zenodo	Selecting Branch Witnesses for Context Resets in Multi-Horizon Web Search Agent
+10.18653/2026.emnlp-main.756	2026	EMNLP	Masking Stale Observations Helps Search Agents - Until It Doesn't: A Regime Map and Its Mechanism
+10.52202/085713-1965	2025	NeurIPS	Process vs. Outcome Reward: Which is Better for Agentic RAG Reinforcement Learning
+10.48550/arxiv.2508.07976	2026	ICLR	Beyond Ten Turns: Unlocking Long-Horizon Agentic Search with Large-Scale Asynchronous RL
+10.48550/arxiv.2510.06214	2026	ICML	Stratified GRPO: Handling Structural Heterogeneity in Reinforcement Learning of LLM Search Agents
+10.65109/qcqc1144	2026	AAMAS	Advancing Multi-Agent RAG Systems with Minimalist Reinforcement Learning
+10.18653/2026.emnlp-main.461	2026	EMNLP	MetaRAG: Belief-Action Aligned Policy Optimization for Agentic RAG
+10.18653/v1/2025.emnlp-main.663	2025	EMNLP	EvolveSearch: An Iterative Self-Evolving Search Agent
+10.21437/interspeech.2026-2006	2026	Interspeech	Search-GRT: Guided Retrieval Training of Search Agents to Optimize for Complex Question Answering

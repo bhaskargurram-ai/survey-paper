@@ -1,0 +1,42 @@
+10.18653/v1/2025.findings-emnlp.1188	2025	Findings EMNLP	KBM: Delineating Knowledge Boundary for Adaptive Retrieval in Large Language Models
+10.18653/v1/2023.findings-emnlp.691	2023	Findings EMNLP	Self-Knowledge Guided Retrieval Augmentation for Large Language Models
+10.18653/v1/2025.acl-long.561	2025	ACL	Divide-Then-Align: Honest Alignment based on the Knowledge Boundary of RAG
+10.1109/icca66035.2025.11430737	2025	ICCA	ScopeTags: Self-Knowledge Tokens for Reliable Retrieval-Augmented Generation in Multimodal Systems
+10.18653/v1/2026.acl-long.1276	2026	ACL	Trust Within? Seek Beyond? Knowledge Boundary Aware Policy Optimization for Agentic Search
+10.18653/v1/2025.acl-long.319	2025	ACL	Adaptive Retrieval Without Self-Knowledge? Bringing Uncertainty Back Home
+10.1007/978-981-96-9994-0_3	2025	ICIC	CCSK: Cognitive Convection of Self-Knowledge Based Retrieval Augmentation for Large Language Models
+10.18653/v1/2025.findings-acl.999	2025	Findings ACL	Whether LLMs Know If They Know: Identifying Knowledge Boundaries via Debiased Historical In-Context Learning
+10.53365/nrfhh.2222	2026	Natural Resources for Human Health	Beyond Hallucination: Content Aware Retrieval Augmented Adaptive Strategies for Knowledge-Boundary Awareness in LLMs
+10.18653/2026.emnlp-main.2696	2026	EMNLP	AdaSearch: Balancing Parametric Knowledge and Search in Large Language Models via Reinforcement Learning
+10.1016/j.aei.2026.105328	2026	Advanced Engineering Informatics	Knowledge boundary probing and demand-guided intervention for LLM-based power system code generation
+10.18653/v1/2026.findings-acl.1935	2026	Findings ACL	Parametric Knowledge is Not All You Need: Toward Honest Large Language Models via Retrieval of Pretraining Data
+10.18653/v1/2025.findings-emnlp.193	2025	Findings EMNLP	Query Optimization for Parametric Knowledge Refinement in Retrieval-Augmented Large Language Models
+10.1109/cscwd68734.2026.11582454	2026	CSCWD	Self-Knowledge Retrieval Augmented Generation Framework for Patent Matching
+10.18653/v1/2024.findings-acl.675	2024	Findings ACL	When Do LLMs Need Retrieval Augmentation? Mitigating LLMs' Overconfidence Helps Retrieval Augmentation
+10.18653/v1/2025.emnlp-main.1458	2025	EMNLP	Detecting Knowledge Boundary of Vision Large Language Models by Sampling-Based Inference
+10.52202/079017-2820	2024	NeurIPS	Perception of Knowledge Boundary for Large Language Models through Semi-open-ended Question Answering
+10.1007/978-981-95-4091-4_4	2025	ICONIP	INSIGHT-RAG: Internal State Signals-Heightened Trustworthy Retrieval-Augmented Generation
+10.1016/j.knosys.2026.116157	2026	Knowledge-Based Systems	Enabling collaborative parametric knowledge calibration for retrieval-augmented Vision Question Answering
+10.48550/arxiv.2310.11511	2024	ICLR	Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection
+10.1145/3726302.3729957	2025	SIGIR	Parametric Retrieval Augmented Generation
+10.18653/2026.findings-aacl.28	2026	Findings AACL	Self-Routing RAG: Binding Selective Retrieval with Knowledge Verbalization
+10.18653/2026.findings-aacl.163	2026	Findings AACL	Analyzing Multilingual Parametric Knowledge Retrieval with Sparse Autoencoders
+10.83095/ceurws_04292_skgi-paper3-long	2026	CEUR	A Storage-Retrieval Gap in Parametric Knowledge Graph Memory
+10.18653/v1/2026.findings-acl.754	2026	Findings ACL	D2-RAG: Dual-Decision Retrieval-Augmented Generation via Multi-Dimensional Uncertainty and Utility-Aware Decoding
+10.18653/v1/2025.emnlp-main.549	2025	EMNLP	Bridging External and Parametric Knowledge: Mitigating Hallucination of LLMs with Shared-Private Semantic Synergy in Dual-Stream Knowledge
+10.18653/v1/2025.findings-acl.852	2025	Findings ACL	Why Uncertainty Estimation Methods Fall Short in RAG: An Axiomatic Analysis
+10.18653/2026.findings-emnlp.2443	2026	Findings EMNLP	Cross-Lingual Exploration for Parametric Knowledge
+10.54254/2755-2721/2025.ast28253	2025	Applied and Computational Engineering	P-RAG: Prompt-Enhanced Parametric RAG with LoRA and Selective CoT for Biomedical and Multi-Hop QA
+10.1109/bigdata66926.2025.11401587	2025	IEEE BigData	Density2R: Efficient Document Re-Ranking via Embedding Density Over Parametric Knowledge of Large Language Models
+	2026	ICLR	MergePRAG: Orthogonal Merging of Passage-experts for Multi-hop Parametric RAG
+10.18653/2026.emnlp-main.1147	2026	EMNLP	Reinforcement Learning Improves Traversal of Parametric Knowledge in LLMs
+10.18653/v1/2024.naacl-long.389	2024	NAACL	Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity
+10.18653/v1/2025.acl-long.261	2025	ACL	RPO: Retrieval Preference Optimization for Robust Retrieval-Augmented Generation
+10.1016/j.eswa.2026.133921	2026	Expert Systems with Applications	Retrieval is NOT always needed: Exploring the timing of retrieval in dynamic retrieval-augmented generation
+10.1007/s44163-026-02859-9	2026	Discover Artificial Intelligence	Retrieval-augmented generation (RAG): a comprehensive survey of architectures, optimization strategies, and open challenges
+10.18653/2026.findings-emnlp.438	2026	Findings EMNLP	Synthetic Mixed Training: Scaling Parametric Knowledge Acquisition Beyond RAG
+10.18653/v1/2025.emnlp-main.50	2025	EMNLP	OmniThink: Expanding Knowledge Boundaries in Machine Writing through Thinking
+10.18653/v1/2024.emnlp-main.1236	2024	EMNLP	RE-RAG: Improving Open-Domain QA Performance and Interpretability with Relevance Estimator in Retrieval-Augmented Generation
+10.18653/v1/2025.acl-long.1583	2025	ACL	CoRe-MMRAG: Cross-Source Knowledge Reconciliation for Multimodal RAG
+10.18653/2026.emnlp-main.1033	2026	EMNLP	TRIAD: A Three-Axis Framework for Knowledge Conflict Resolution in RAG
+10.1109/iconet71383.2026.11794843	2026	ICONET	From Retrieval to Reasoning: a Conceptual Framework for Agentic Retrieval-Augmented Generation Systems

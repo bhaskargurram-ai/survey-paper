@@ -1,0 +1,40 @@
+10.1016/j.ipm.2026.105374	2026	Information Processing & Management	TA-RAG: Taxonomy-aware detection and reformulation of unanswerable queries in retrieval-augmented generation
+10.51903/jtie.v4i2.536	2025	J. Technology Informatics and Engineering	Evidence-Calibrated RAG for Unanswerable Question Answering: Retrieval Coverage, Abstention Calibration, and Hallucination-Proxy Analysis on SQuAD 2.0
+10.32604/cmc.2026.086343	2026	Computers, Materials & Continua	Do LLMs Know When Evidence is Insufficient? An Evidence Sufficiency Benchmark for Answer-Abstention Calibration in Retrieval-Augmented Generation
+10.18653/v1/2025.acl-long.415	2025	ACL	Unanswerability Evaluation for Retrieval Augmented Generation
+	2025	J. Information Technology and Informatics Engineering	Uncertainty-Gated Adaptive RAG for Scientific Claim Verification with Evidence-Calibrated Abstention
+10.48550/arxiv.2411.06037	2025	ICLR	Sufficient Context: A New Lens on Retrieval Augmented Generation Systems
+10.6109/jkiice.2026.30.8.1402	2026	J. Korean Inst. Information and Communication Eng.	Operational Definition of Hard-Negative Unanswerable Queries and Evaluation of Answer Abstention Performance in University Regulatory Document RAG
+10.18653/2026.aacl-long.153	2026	IJCNLP-AACL	Prompt-Based Abstention Fails Under Misleading Context: A Controlled Study of Small Frozen RAG Models
+10.22214/ijraset.2026.85979	2026	IJRASET	Answering and Abstention in RAG: A Comparative Evaluation of Three LLM Generators
+10.1109/icaiset66439.2026.11541329	2026	ICAISET	Governance-Aware Agentic Retrieval-Augmented Generation with Evidence Abstention for Reliable AI Policy Question Answering
+10.1109/icaicta72237.2026.11811758	2026	ICAICTA	Refusing with the Evidence in Context: A Decision-Boundary Account of Over-Refusal in a Deployed Scientific RAG System
+10.5281/zenodo.20810780	2026	Zenodo (IJERT)	Abstention-Aware and Governance-Constrained RAG for Grounded, Personalized, and Auditable Assistance
+10.1109/ubmk71847.2026.11745320	2026	UBMK	Self-Verifying and Abstaining Agentic RAG System for Turkish Question Answering
+10.1109/icait72620.2026.11805965	2026	ICAIT	Language-Conditioned Abstention in Burmese-English RAG: Retrieval-Decision Divergence Across Query Languages
+10.1038/s41598-026-81435-8	2026	Scientific Reports	Risk-aware hybrid retrieval-augmented clinical section routing with CRUS uncertainty scoring and confidence-gated abstention
+10.13140/rg.2.2.24004.18566	2026	ResearchGate	EvidenceTrust AI: An Evidence-Grounded Framework for Claim-Level Verification, Calibrated Abstention, and Citation Evaluation in Retrieval-Augmented Generation
+10.1145/3805712.3809891	2026	SIGIR	Reward Shaping for Robust Refusal in Small Language Models for Retrieval-Augmented Question Answering
+10.69987/jacs.2023.30102	2023	J. Advanced Computing Systems	Claim-Aware Scientific RAG: Evidence-First Retrieval and Abstention for Scientific Fact Responses on SciFact
+10.1145/3746252.3760821	2025	CIKM	RAG-based Unanswerable Question Detection in Clinical Text-to-SQL
+10.61424/ygk7h578	2026	Stout in Law and Societal Studies	Reasoning-Focused Legal Retrieval-Augmented Question Answering under Low Lexical Overlap: Query Expansion, Evidence Citation, and Selective Abstention
+10.69569/jip.2026.443x	2026	J. Interdisciplinary Perspectives	BALANGAY-RAG: Adaptive Pre-Generation Retrieval and Abstention for Filipino-English Code-Switched Queries
+10.1609/aaai.v40i41.40822	2026	AAAI	Do Retrieval Augmented Language Models Know When They Don't Know?
+10.3390/computers15110802	2026	Computers	Escalation-Aware Agentic RAG for First-Line IT Incident Triage: Learned Abstention, Semantic Grounding Analysis and Human Escalation
+10.13140/rg.2.2.23948.78726	2026	ResearchGate	Benchmarking Hallucination Evaluation for RAG Under an Abstention Policy: A Controlled 30-Query Study with RAGAS, DeepEval, and LLM-as-Judge
+10.1007/978-981-92-6843-6_26	2026	ICICS	When Packages Lie: Mitigating Package Hallucinations with a Sufficient Context RAG Framework
+10.1007/978-3-032-21300-6_26	2026	ECIR	Investigating Retrieval-Augmented Generation Systems on Unanswerable, Uncheatable, Realistic, Multi-hop Queries
+10.18653/v1/2026.acl-long.1397	2026	ACL	Beyond Explicit Refusals: Soft-Failure Attacks on Retrieval-Augmented Generation
+10.29207/resti.v10i5.8018	2026	Jurnal RESTI	Reliable Indonesian Academic Service Chatbot Using Retrieval-Augmented Generation and Adaptive Refusal
+10.18653/2026.findings-emnlp.1391	2026	Findings EMNLP	BalanceRAG: Joint Risk Calibration for Cascaded Retrieval-Augmented Generation
+10.5281/zenodo.24631648	2026	Zenodo	Beyond RAG: Uncertainty-Aware and Self-Correcting Retrieval-Augmented Generation for Reliable AI Systems
+10.5281/zenodo.17680829	2025	Zenodo	The Compliance Paradox: Balancing Epistemic Discipline and Safety in Retrieval-Augmented Generation
+10.18653/2026.findings-emnlp.343	2026	Findings EMNLP	HALT: Verification-Aware Stopping for Retrieval-Augmented Search Agents
+10.1145/3805712.3809717	2026	SIGIR	Uncertainty Quantification for Retrieval-Augmented Reasoning
+	2026	ICML	CiteGuard: Conformal False-Discovery Control for Faithful Retrieval-Augmented Generation
+10.1038/s41598-026-67853-8	2026	Scientific Reports	VG-RAG: verification-gated retrieval-augmented generation
+10.18653/v1/2024.findings-emnlp.133	2024	Findings EMNLP	Controlling Risk of Retrieval-augmented Generation: A Counterfactual Prompting Framework
+10.54097/arjehm36	2026	Jisuanji shenghuojia	Adaptive Retrieval and Evidence Calibration for Reliable Retrieval-Augmented Generation
+10.1109/dqmdsit72021.2026.11768442	2026	DQM&DS&IT	A Layered Reliability Architecture for Retrieval-Augmented Question Answering
+10.1109/peccii70991.2026.11661908	2026	PECCII	HALT-RAG: Hallucination-Tolerant Retrieval-Augmented QA for Scientific Literature
+10.69987/jacs.2023.30105	2023	J. Advanced Computing Systems	Ambiguity-Aware HDFS Log Anomaly Detection with Retrieval-Augmented Failure Narratives and Selective Refusal

@@ -1,0 +1,43 @@
+10.18653/v1/2025.findings-acl.239	2025	Findings ACL	SMART: Self-Aware Agent for Tool Overuse Mitigation
+10.24963/ijcai.2026/670	2026	IJCAI	Mitigating Tool Overuse for LLMs via Active Knowledge Boundary Probing
+10.48550/arxiv.2506.00886	2026	ICML	Position: Agent Should Invoke External Tools ONLY When Epistemically Necessary
+10.5281/zenodo.23770098	2026	Zenodo	Relevance Is Not Necessity: Selecting the Necessary API Set for Tool-Using LLMs
+10.1007/978-981-92-8786-4_31	2026	ICAI	Separating Task Necessity from Cache Freshness in Tool Routing for Large Language Model Agents
+10.1109/icassp49660.2025.10889153	2025	ICASSP	WTU-EVAL: A Whether-or-Not Tool Usage Evaluation Benchmark for Large Language Models
+10.18653/v1/2025.emnlp-main.898	2025	EMNLP	Alignment for Efficient Tool Calling of Large Language Models
+10.18653/2026.emnlp-main.384	2026	EMNLP	ToolGate: Token-Efficient Pre-Call Control for Tool-Augmented Vision-Language Agents
+10.66238/fsrma49	2026	FSRMA	Value-of-Information Constrained Agentic RL for Web Agents with Tool-Call Costs and Failure Risk
+10.18653/v1/2025.acl-long.655	2025	ACL	Adaptive Tool Use in Large Language Models with Meta-Cognition Trigger
+10.18653/2026.findings-emnlp.1325	2026	Findings EMNLP	CoBRA: Learning Tool-Use Boundaries via Counterfactual Margins
+10.18653/2026.findings-emnlp.517	2026	Findings EMNLP	SlimSearcher: Training Efficiency-Aware Web Agents via Adaptive Reward Gating
+10.5281/zenodo.24628160	2026	Zenodo	Governing the Next AI Inference: Computational Necessity, Reasoning-State Reuse and Resource Efficiency Across OpenAI ChatGPT, Codex, Responses API and Autonomous AI Agents
+10.18653/v1/2024.findings-emnlp.345	2024	Findings EMNLP	Toolken+: Improving LLM Tool Usage with Reranking and a Reject Option
+10.1109/iotaiee70863.2026.11749468	2026	IoTAIEE	CoT-Pruner: Adaptive Pruning of Agent Reasoning Chains for Efficient Tool Call Optimization
+10.1109/ijcnn64981.2025.11228427	2025	IJCNN	SuperFC: Selective Data Utilization for a Sustainable and Effective Function-Calling Agent
+10.1145/3806096.3844827	2026	ACM AI Leadership Summit	Don't Overthink, Don't Underthink: Toward Adaptive Reasoning in Agentic AI
+10.1145/3786335.3813129	2026	ACM CAIS	Do Agents Need to Plan Step-by-Step? Rethinking Planning Horizon in Data-Centric Tool Calling
+10.18653/v1/2026.acl-long.1288	2026	ACL	Rethinking the Role of Entropy in Optimizing Tool-Use Behaviors for Large Language Model Agents
+10.5281/zenodo.20819545	2026	Zenodo	RFC-ATF-13: Agent Trust Fabric -- Agent Capability Emergence Engine (ACEE)
+10.18653/2026.emnlp-main.2696	2026	EMNLP	AdaSearch: Balancing Parametric Knowledge and Search in Large Language Models via Reinforcement Learning
+10.5281/zenodo.18911463	2026	Zenodo	DAG and Topological sort to reduce unnecessary reasoning by LLMs
+10.18653/v1/2026.acl-long.520	2026	ACL	The Confidence Dichotomy: Analyzing and Mitigating Miscalibration in Tool-Use Agents
+10.18653/2026.emnlp-industry.179	2026	EMNLP Industry	Scaling Enterprise Cloud Agents to Thousands of APIs: An Empirical Study of Agent Architecture and MCP Tool Boundaries
+10.18653/2026.findings-emnlp.1102	2026	Findings EMNLP	AgenTRIM: Tool Risk Mitigation for Agentic AI
+10.56201/wjimt.v8.no6.2024.pg217.248	2026	World J. Innovation and Modern Technology	Securing Agentic AI Enterprise Workflows Against Prompt Injection Tool Poisoning Memory Manipulation and Excessive Agency Threats
+10.18653/v1/2025.insights-1.14	2025	Insights workshop	Self Knowledge-Tracing for Tool Use (SKT-Tool): Helping LLM Agents Understand Their Capabilities in Tool Use
+10.1007/978-3-032-33865-5_23	2026	ICCBR	Case-Based Calibration of Adaptive Reasoning and Execution for LLM Tool Use
+10.1109/cisat71030.2026.11682253	2026	CISAT	Think-Commit Decoupling for Accelerated and Reliable Tool Invocation in LLM Agents
+10.1007/978-3-032-37174-4_7	2026	ECCV	ReGRPO: Reflection-Augmented Policy Optimization for Tool-Using Agents
+10.48550/arxiv.2601.17566	2026	ICML	Sponge Tool Attack: Stealthy Denial-of-Efficiency against Tool-Augmented Agentic Reasoning
+10.18653/2026.findings-emnlp.299	2026	Findings EMNLP	HiDiffTIR: Hierarchical Difficulty-Aware Policy Optimization for Multi-Turn Tool-Integrated Reasoning
+10.18653/v1/2026.findings-acl.898	2026	Findings ACL	AdaTooler-V: Adaptive Tool-Use for Images and Videos
+10.18653/v1/2024.naacl-long.195	2024	NAACL	Making Language Models Better Tool Learners with Execution Feedback
+10.1609/aaai.v39i22.34573	2025	AAAI	CITI: Enhancing Tool Utilizing Ability in Large Language Models Without Sacrificing General Performance
+10.5281/zenodo.22110917	2026	Zenodo	pReAct: Parallel Tool Drafting for Lightweight Personal Agents
+10.18653/v1/2024.findings-emnlp.561	2024	Findings EMNLP	Enhancing Tool Retrieval with Iterative Feedback from Large Language Models
+10.5281/zenodo.25078652	2026	Zenodo	MCP-SAFE-Fin: A Risk-Aware and Policy-Constrained Multi-Agent AI Framework for Secure Tool Execution in Financial Enterprise Automation
+10.1007/978-981-92-3557-5_1	2026	ICIC	LatentReAct: Decomposed Latent Verification for Robust Tool-Using Agents
+10.48550/arxiv.2410.12952	2025	ICLR	Facilitating Multi-turn Function Calling for LLMs via Compositional Instruction Tuning
+10.1109/aiita69518.2026.11567230	2026	AIITA	A Multi-Agent Framework for Step-Level Tool-Call Safety Evaluation in Industrial Control Systems
+10.1109/icaace69793.2026.11508939	2026	ICAACE	Tiny-Critic RAG: Empowering Agentic Fallback with Parameter-Efficient Small Language Models
+10.1145/3767308.3838652	2026	ACM MM	LongVidSearch: An Agentic Benchmark for Multi-hop Evidence Retrieval Planning in Long Videos

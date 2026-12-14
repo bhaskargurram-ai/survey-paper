@@ -1,0 +1,33 @@
+doi,year,venue,title,blocks
+10.1007/978-3-032-37685-5_50,2026,ECML PKDD,Efficient Adaptive Retrieval-Augmented Generation via Temporal Question Classification,Q1
+10.55041/ijsrem68031,2026,IJSREM,Adaptive RAG Framework for Reducing LLM Hallucinations,Q1
+10.1109/lcn67947.2026.11660783,2026,IEEE LCN,Adversarial Fact Editing and Active RAG Defenses for Robust Large Language Model Bash Execution,Q1
+10.1007/978-981-92-2885-0_7,2026,IEA/AIE,Hallucination Mitigation in Multilingual Large Language Models: A Review of Retrieval-Augmented Generation and Knowledge Graph Approaches,Q1
+10.1007/978-981-95-4091-4_4,2025,ICONIP,INSIGHT-RAG: Internal State Signals-Heightened Trustworthy Retrieval-Augmented Generation,Q2
+,2026,ICLR,MergePRAG: Orthogonal Merging of Passage-experts for Multi-hop Parametric RAG,Q2
+10.1016/j.eswa.2026.133921,2026,Expert Systems with Applications,Retrieval is NOT always needed: Exploring the timing of retrieval in dynamic retrieval-augmented generation,Q2
+10.5281/zenodo.24217344,2025,Zenodo,Matched Sign Tests for Adaptive Stopping a Long-Horizon Search Agent at Fixed Checkpoints,Q3
+10.5281/zenodo.24247097,2025,Zenodo,Selecting Branch Witnesses for Context Resets in Multi-Horizon Web Search Agent,Q3
+10.5281/zenodo.23770098,2026,Zenodo,Relevance Is Not Necessity: Selecting the Necessary API Set for Tool-Using LLMs,Q4
+10.1007/978-981-92-8786-4_31,2026,ICAI,Separating Task Necessity from Cache Freshness in Tool Routing for Large Language Model Agents,Q4
+10.5281/zenodo.24628160,2026,Zenodo,"Governing the Next AI Inference: Computational Necessity, Reasoning-State Reuse and Resource Efficiency Across OpenAI ChatGPT, Codex, Responses API and Autonomous AI Agents",Q4
+10.5281/zenodo.20819545,2026,Zenodo,RFC-ATF-13: Agent Trust Fabric -- Agent Capability Emergence Engine (ACEE),Q4
+10.5281/zenodo.18911463,2026,Zenodo,DAG and Topological sort to reduce unnecessary reasoning by LLMs,Q4
+10.5281/zenodo.22110917,2026,Zenodo,pReAct: Parallel Tool Drafting for Lightweight Personal Agents,Q4
+10.5281/zenodo.25078652,2026,Zenodo,MCP-SAFE-Fin: A Risk-Aware and Policy-Constrained Multi-Agent AI Framework for Secure Tool Execution in Financial Enterprise Automation,Q4
+10.1007/978-981-92-3557-5_1,2026,ICIC,LatentReAct: Decomposed Latent Verification for Robust Tool-Using Agents,Q4
+10.1016/j.ipm.2026.105374,2026,Information Processing & Management,TA-RAG: Taxonomy-aware detection and reformulation of unanswerable queries in retrieval-augmented generation,Q5
+,2025,J. Information Technology and Informatics Engineering,Uncertainty-Gated Adaptive RAG for Scientific Claim Verification with Evidence-Calibrated Abstention,Q5
+10.5281/zenodo.20810780,2026,Zenodo (IJERT),"Abstention-Aware and Governance-Constrained RAG for Grounded, Personalized, and Auditable Assistance",Q5
+10.13140/rg.2.2.24004.18566,2026,ResearchGate,"EvidenceTrust AI: An Evidence-Grounded Framework for Claim-Level Verification, Calibrated Abstention, and Citation Evaluation in Retrieval-Augmented Generation",Q5
+10.13140/rg.2.2.23948.78726,2026,ResearchGate,"Benchmarking Hallucination Evaluation for RAG Under an Abstention Policy: A Controlled 30-Query Study with RAGAS, DeepEval, and LLM-as-Judge",Q5
+10.5281/zenodo.24631648,2026,Zenodo,Beyond RAG: Uncertainty-Aware and Self-Correcting Retrieval-Augmented Generation for Reliable AI Systems,Q5
+10.5281/zenodo.17680829,2025,Zenodo,The Compliance Paradox: Balancing Epistemic Discipline and Safety in Retrieval-Augmented Generation,Q5
+,2026,ICML,CiteGuard: Conformal False-Discovery Control for Faithful Retrieval-Augmented Generation,Q5
+10.1007/978-3-032-20897-2_49,2026,Adv. NLP and IR (LNNS),Optimizing Retrieval in RAG Systems with Reinforcement Learning: A Trade-Off Between Quality and Cost,Q6
+10.55041/ijcope.ngtdac.024,2026,IJCOPE,Large Language Model Opportunities and Challenges: A Budgeted Decision Between Retrieval and Generation,Q6
+,2026,ICLR,Empowering LLM Tool Invocation with Tool-call Reward Model,Q6
+10.1007/978-981-92-2590-3_24,2026,SOICT,PRADA-QA: Product QA with Multi-Agent Planning and Dynamic Knowledge Retrieval,Q6
+10.1016/j.nlp.2024.100065,2024,NLP Journal,LeanContext: Cost-efficient domain-specific question answering using LLMs,Q6
+10.5281/zenodo.23927045,2026,Zenodo,A Markov-Decision Formalization of Context Selection and a Hybrid Text-Graph Knowledge Model for Retrieval-Augmented Legal Question Answering,Q6
+10.1007/978-981-92-8107-7_26,2026,FDSE,Adaptive Multi-hop Retrieval with Weak Supervision for Knowledge Graph-Based E-Commerce Product Question Answering,Q6

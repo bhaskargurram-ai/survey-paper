@@ -1,0 +1,42 @@
+10.18653/v1/2026.findings-acl.1399	2026	Findings ACL	AutoSearch: Adaptive Search Depth for Efficient Agentic RAG via Reinforcement Learning
+10.1109/jcc72984.2026.00024	2026	IEEE JCC	AdaRAG: Budget-Aware Adaptive Retrieval-Augmented Generation via Hierarchical Reinforcement Learning
+10.18653/v1/2025.emnlp-main.998	2025	EMNLP	Search Wisely: Mitigating Sub-optimal Agentic Searches By Reducing Uncertainty
+10.1007/978-3-032-20897-2_49	2026	Adv. NLP and IR (LNNS)	Optimizing Retrieval in RAG Systems with Reinforcement Learning: A Trade-Off Between Quality and Cost
+10.18653/2026.emnlp-main.2696	2026	EMNLP	AdaSearch: Balancing Parametric Knowledge and Search in Large Language Models via Reinforcement Learning
+10.18653/2026.emnlp-main.2218	2026	EMNLP	GraphRAG-Router: Learning Cost-Efficient Routing over GraphRAGs and LLMs with Reinforcement Learning
+10.18653/v1/2026.acl-long.1562	2026	ACL	RAG-on-a-Diet: A Reinforcement Learning-Based Dynamic Resource Optimization Framework for RAG
+10.48550/arxiv.2510.06214	2026	ICML	Stratified GRPO: Handling Structural Heterogeneity in Reinforcement Learning of LLM Search Agents
+10.18653/v1/2026.acl-long.605	2026	ACL	DORA: A Dual-Objective Reinforcement Learning Framework for Effective and Efficient Multimodal Agentic Search
+10.18653/2026.findings-emnlp.1007	2026	Findings EMNLP	TreePS-RAG: Tree-based Process Supervision for Reinforcement Learning in Agentic RAG
+10.48550/arxiv.2509.24107	2026	ICLR	Fathom-DeepResearch: Unlocking Long Horizon Information Retrieval and Synthesis for SLMs
+10.18653/v1/2026.acl-long.114	2026	ACL	MMSearch-R1: Incentivizing LMMs to Search
+10.52202/085713-5211	2025	NeurIPS	Search and Refine During Think: Facilitating Knowledge Refinement for Improved Retrieval-Augmented Reasoning
+10.55041/ijcope.ngtdac.024	2026	IJCOPE	Large Language Model Opportunities and Challenges: A Budgeted Decision Between Retrieval and Generation
+	2026	ICLR	Empowering LLM Tool Invocation with Tool-call Reward Model
+10.1145/3805712.3808459	2026	SIGIR	Probe-then-Plan: Environment-Aware Planning for Industrial E-commerce Search
+10.48550/arxiv.2410.18141	2025	ICLR	SmartRAG: Jointly Learn RAG-Related Tasks From the Environment Feedback
+10.1145/3805713.3820432	2026	ICTIR	Towards Adaptive and Retriever-friendly Retrieval-augmented Generation via Reinforcement Learning
+10.18653/v1/2025.emnlp-main.1078	2025	EMNLP	Reinforced Query Reasoners for Reasoning-intensive Retrieval Tasks
+10.18653/v1/2026.acl-long.1614	2026	ACL	TPS-Bench: Evaluating AI Agents' Tool Planning & Scheduling Abilities in Compounding Tasks
+10.1145/3774904.3792589	2026	WWW	GraphRAG-R1: Graph Retrieval-Augmented Generation with Process-Constrained Reinforcement Learning
+10.1145/3774904.3792460	2026	WWW	DeepAgent: A General Reasoning Agent with Scalable Toolsets
+10.1145/3805713.3820409	2026	ICTIR	DeepResearchGym: A Free, Transparent, and Reproducible Sandbox for Deep Research
+10.1109/icei68356.2025.11603697	2025	IEEE ICEI	Reinforcement Learning for Adaptive Cache Policies in Retrieval-Augmented Generation Systems
+10.48550/arxiv.2410.03439	2025	ICLR	ToolGen: Unified Tool Retrieval and Calling via Generation
+10.1145/3774904.3792538	2026	WWW	ToolBox-RL: Learning to Generalize Tool Use Across Massive Repositories
+10.1145/3805712.3809969	2026	SIGIR	SAGE: Solver-Aligned Guided Exploration
+10.18653/2026.findings-emnlp.1242	2026	Findings EMNLP	Observation-Aware Stabilization of Reinforcement Learning for Retrieval-Augmented Generation
+10.52202/085713-5719	2025	NeurIPS	Retrv-R1: A Reasoning-Driven MLLM Framework for Universal and Efficient Multimodal Retrieval
+10.1145/3805712.3808439	2026	SIGIR	Learning to Trust: Dynamic Utilization of Retrieval-Augmented Generation for E-commerce Search Relevance
+10.48550/arxiv.2602.22225	2026	ICLR	SmartChunk Retrieval: Query-Aware Chunk Compression with Planning for Efficient Document RAG
+10.1109/icedge67252.2025.11412749	2025	ICEdge	SRAS: A Lightweight Reinforcement Learning-Based Document Selector for Edge-Native RAG Pipelines
+10.31705/adscai.2025.25	2025	ADScAI	Self-optimizing RAG system with SLM for domain specific learning
+10.18653/v1/2023.emnlp-main.326	2023	EMNLP	PRCA: Fitting Black-Box Large Language Models for Retrieval Question Answering via Pluggable Reward-Driven Contextual Adapter
+10.1109/cac67268.2025.11487786	2025	CAC	PCPO-RAG: A Preference-Controlled Policy Optimization Framework for Retrieval-Augmented Generation
+10.1007/978-981-92-2590-3_24	2026	SOICT	PRADA-QA: Product QA with Multi-Agent Planning and Dynamic Knowledge Retrieval
+10.48550/arxiv.2511.07328	2026	ICLR	Q-RAG: Long Context Multi-step Retrieval via Value-based Embedder Training
+10.1109/icde60146.2024.00360	2024	ICDE	LT2R: Learning to Online Learning to Rank for Web Search
+10.1016/j.nlp.2024.100065	2024	NLP Journal	LeanContext: Cost-efficient domain-specific question answering using LLMs
+10.5281/zenodo.23927045	2026	Zenodo	A Markov-Decision Formalization of Context Selection and a Hybrid Text-Graph Knowledge Model for Retrieval-Augmented Legal Question Answering
+10.1007/978-981-92-8107-7_26	2026	FDSE	Adaptive Multi-hop Retrieval with Weak Supervision for Knowledge Graph-Based E-Commerce Product Question Answering
+10.18653/v1/2025.emnlp-main.1267	2025	EMNLP	RAG-Zeval: Enhancing RAG Responses Evaluator through End-to-End Reasoning and Ranking-Based Reinforcement Learning

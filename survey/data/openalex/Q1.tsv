@@ -1,0 +1,46 @@
+10.26615/978-954-452-098-4-073	2025	RANLP	When to Retrieve: Teaching LLMs to Utilize Information Retrieval Effectively
+10.18653/v1/2024.naacl-long.389	2024	NAACL	Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity
+10.18653/v1/2024.acl-long.702	2024	ACL	DRAGIN: Dynamic Retrieval Augmented Generation based on the Real-time Information Needs of Large Language Models
+10.18653/v1/2024.findings-emnlp.622	2024	Findings EMNLP	Learning When to Retrieve, What to Rewrite, and How to Respond in Conversational QA
+10.18653/v1/2025.emnlp-main.439	2025	EMNLP	LLM-Independent Adaptive RAG: Let the Question Speak for Itself
+10.18653/v1/2025.acl-long.319	2025	ACL	Adaptive Retrieval Without Self-Knowledge? Bringing Uncertainty Back Home
+10.1007/978-3-032-37685-5_50	2026	ECML PKDD	Efficient Adaptive Retrieval-Augmented Generation via Temporal Question Classification
+10.18653/v1/2025.findings-emnlp.1188	2025	Findings EMNLP	KBM: Delineating Knowledge Boundary for Adaptive Retrieval in Large Language Models
+10.18653/v1/2026.acl-long.661	2026	ACL	SARA: Selective and Adaptive Retrieval-augmented Generation with Context Compression
+10.18653/v1/2023.emnlp-main.495	2023	EMNLP	Active Retrieval Augmented Generation
+10.18653/v1/2025.acl-long.1312	2025	ACL	SeaKR: Self-aware Knowledge Retrieval for Adaptive Retrieval Augmented Generation
+10.48550/arxiv.2502.01142	2026	ICLR	DeepRAG: Thinking to Retrieve Step by Step for Large Language Models
+10.1145/3767695.3769500	2025	SIGIR-AP	Rowen: Adaptive Retrieval-Augmented Generation for Hallucination Mitigation in LLMs
+10.1117/12.3062366	2025	ICCAIS (SPIE)	Research on active retrieval enhancement for large language models based on multi-model integration
+10.18653/v1/2025.findings-acl.652	2025	Findings ACL	CtrlA: Adaptive Retrieval-Augmented Generation via Inherent Control
+10.1109/icaiset66439.2026.11541964	2026	ICAISET	AdaptiRAG: Adaptive Retrieval-Augmented Generation with Co-Trained Domain-Specific Fine-Tuned LLMs for Question Answering
+10.1007/978-981-96-0579-8_19	2024	WISE	Enhancing Complex Question Answering via LLM Pseudo-Document and Adaptive Retrieval
+10.18653/v1/2025.findings-naacl.30	2025	Findings NAACL	Adaptive Retrieval-Augmented Generation for Conversational Systems
+10.1109/ijcnn64981.2025.11228947	2025	IJCNN	CADRAG: Credibility-Aware Dynamic Retrieval-Augmented Generation for LLMs
+10.3390/app142311014	2024	Applied Sciences	Layered Query Retrieval: An Adaptive Framework for Retrieval-Augmented Generation in Complex Question Answering for Large Language Models
+10.1016/j.compeleceng.2026.111514	2026	Computers & Electrical Engineering	Uncertainty-guided claim-level verification with adaptive retrieval for hallucination mitigation in LLMs
+10.1016/j.neunet.2026.108862	2026	Neural Networks	Leveraging contextual confidence for smarter retrieval in large language models
+10.48550/arxiv.2603.09250	2026	ICLR	Evoking User Memory: Personalizing LLM via Recollection-Familiarity Adaptive Retrieval
+10.18653/v1/2025.acl-long.180	2025	ACL	Progressive Multimodal Reasoning via Active Retrieval
+10.1145/3742434	2025	ACM TOMM	Alleviating Hallucination in Large Vision-Language Models with Active Retrieval Augmentation
+10.1145/3809986.3810081	2026	BIC	Medical Large Language Model Based on Dynamic Retrieval-Augmented Generation Strategy
+10.3390/e28111242	2026	Entropy	ARA-RSIC: Adaptive Retrieval-Augmented Large Vision-Language Model for Remote Sensing Image Captioning
+10.55041/ijsrem68031	2026	IJSREM	Adaptive RAG Framework for Reducing LLM Hallucinations
+10.18653/v1/2024.naacl-long.308	2024	NAACL	Retrieval Helps or Hurts? A Deeper Dive into the Efficacy of Retrieval Augmentation to Language Models
+10.1007/978-981-96-4606-7_26	2025	IUKM	Enhancing Vietnamese Mental Health Question-Answering Systems: Adaptive Retrieval Augmented Generation Pipeline and Data Augmentation for Large Language Models
+10.18653/v1/2023.emnlp-demo.5	2023	EMNLP Demo	VIST5: An Adaptive, Retrieval-Augmented Language Model for Visualization-oriented Dialog
+10.1038/s41598-026-49886-1	2026	Scientific Reports	EnergyRoute: energy-based uncertainty routing for selective retrieval and large language model assistance in the hierarchical classification of biotechnology R&D projects
+10.18653/v1/2025.emnlp-industry.72	2025	EMNLP Industry	LLM-Based Dialogue Labeling for Multiturn Adaptive RAG
+10.1007/978-3-032-21289-4_12	2026	ECIR	Image Complexity-Aware Adaptive Retrieval for Efficient Vision-Language Models
+10.1609/aaai.v40i39.40647	2026	AAAI	SRACG: A Code Generation Framework with Selective Retrieval Augmentation
+10.1109/icse55347.2025.00161	2025	ICSE	Rango: Adaptive Retrieval-Augmented Proving for Automated Software Verification
+10.1109/icosaas68663.2026.11648540	2026	ICOSAAS	Dynamic Retrieval Augmented Generation for Enterprise Knowledge Intelligence Systems using Large Language Models
+10.65109/fuhd9537	2026	AAMAS	G-RAGent: Dynamic Reasoning on Hypergraphs for Retrieval-Augmented Language Models
+10.1145/3799682.3840720	2026	CIKM	SeleRT: Selective Retrieval of LLM Representations for Long-term Time Series Forecasting
+10.48550/arxiv.2403.10059	2024	ICML	Repoformer: Selective Retrieval for Repository-Level Code Completion
+10.1145/3813822.3814138	2026	CIBDA	LLM-SCE: A Large Language Model-Driven Framework for Strategic Consulting Evaluation with Multi-Agent Reasoning and Domain-Adaptive Retrieval
+10.1109/lcn67947.2026.11660783	2026	IEEE LCN	Adversarial Fact Editing and Active RAG Defenses for Robust Large Language Model Bash Execution
+10.1007/978-981-92-2885-0_7	2026	IEA/AIE	Hallucination Mitigation in Multilingual Large Language Models: A Review of Retrieval-Augmented Generation and Knowledge Graph Approaches
+10.48550/arxiv.2604.12928	2026	ICML	MoshiRAG: Asynchronous Knowledge Retrieval for Full-Duplex Speech Language Models
+10.1109/mwc.2026.3667495	2026	IEEE Wireless Communications	Enhancing Large Language Models (LLMs) for Telecom Using Dynamic Knowledge Graphs and Explainable Retrieval-Augmented Generation
+10.54254/2755-2721/2026.36624	2026	Applied and Computational Engineering	Advances in Reinforcement Learning for Retrieval-Augmented Generation in Large Language Model
