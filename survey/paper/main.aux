@@ -483,6 +483,16 @@
 \bibcite{zhou2024metacognitive}{{165}{2024}{{Zhou et~al.}}{{Zhou, Liu, Jin, Nie, and Dou}}}
 \bibcite{zou2026cobra}{{166}{2026}{{Zou et~al.}}{{Zou, Liu, Bi, Wang, Zhao, and Zhi}}}
 \bibcite{zubkova2025sugar}{{167}{2025}{{Zubkova et~al.}}{{Zubkova, Park, and Lee}}}
+\@writefile{toc}{\contentsline {section}{\numberline {A}Review Method}{31}{appendix.A}\protected@file@percent }
+\newlabel{app:review}{{A}{31}{Review Method}{appendix.A}{}}
+\@writefile{toc}{\contentsline {paragraph}{Corpus.}{31}{section*.77}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Eligibility.}{31}{section*.78}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Search.}{31}{section*.79}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Screening.}{31}{section*.80}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Agreement.}{31}{section*.81}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Search and screening flow. Both screeners are language models. New candidate records have not been assessed in full text and are not part of the reviewed corpus.}}{32}{figure.6}\protected@file@percent }
+\newlabel{fig:flow}{{6}{32}{Search and screening flow. Both screeners are language models. New candidate records have not been assessed in full text and are not part of the reviewed corpus}{figure.6}{}}
+\@writefile{toc}{\contentsline {paragraph}{Outcome.}{32}{section*.82}\protected@file@percent }
 \citation{gebru2021datasheets}
 \citation{kwiatkowski2019natural}
 \citation{joshi2017triviaqa}
@@ -493,34 +503,30 @@
 \citation{xie2026over}
 \citation{when2call_2025}
 \citation{bfcl_2025}
-\@writefile{toc}{\contentsline {section}{\numberline {A}Review Method}{31}{appendix.A}\protected@file@percent }
-\newlabel{app:review}{{A}{31}{Review Method}{appendix.A}{}}
-\@writefile{toc}{\contentsline {paragraph}{Corpus.}{31}{section*.77}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Eligibility.}{31}{section*.78}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Metadata verification.}{31}{section*.79}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Coding.}{31}{section*.80}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Limitations of this method.}{31}{section*.81}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {B}Benchmark Documentation for \textsc  {SearchCal}{}}{31}{appendix.B}\protected@file@percent }
-\newlabel{app:datasheet}{{B}{31}{Benchmark Documentation for \Bench {}}{appendix.B}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {B.1}Motivation}{31}{subsection.B.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {B.2}Composition}{31}{subsection.B.2}\protected@file@percent }
 \citation{qwen2024qwen}
 \citation{grattafiori2024llama}
 \citation{wang2022text}
 \citation{robertson2009bm25}
 \citation{karpukhin2020dense}
-\@writefile{toc}{\contentsline {subsection}{\numberline {B.3}Collection and labelling}{32}{subsection.B.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {B.4}Uses}{32}{subsection.B.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {B.5}Distribution and maintenance}{32}{subsection.B.5}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {B.6}Reproducibility and compute}{32}{subsection.B.6}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces E1/E2 on six QA datasets (500 questions each, E5 retriever over Wikipedia-2018). Single/Multi: accuracy on single-hop (NQ, TriviaQA, PopQA) and multi-hop (HotpotQA, 2Wiki, MuSiQue) datasets; Acc/EM: macro-average over all six; Calls: search calls per question. OSR: fraction of \ensuremath  {\mathsf  {K}}{} questions that trigger a search; USR: fraction of unknown questions answered without search; HR: fraction of questions answered correctly closed-book that become wrong after search. Labels are relative to each row's own model.}}{33}{table.4}\protected@file@percent }
-\newlabel{tab:e1-main}{{4}{33}{E1/E2 on six QA datasets (500 questions each, E5 retriever over Wikipedia-2018). Single/Multi: accuracy on single-hop (NQ, TriviaQA, PopQA) and multi-hop (HotpotQA, 2Wiki, MuSiQue) datasets; Acc/EM: macro-average over all six; Calls: search calls per question. OSR: fraction of \Known {} questions that trigger a search; USR: fraction of unknown questions answered without search; HR: fraction of questions answered correctly closed-book that become wrong after search. Labels are relative to each row's own model}{table.4}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces E3: accuracy under four retrievers (NQ, PopQA, HotpotQA, MuSiQue; 500 questions each). E5-deg replaces each retrieved passage with probability 0.5 by a topical distractor from ranks 20--50. $\Delta $ = E5-deg $-$ E5. The last two columns show whether the policy searches more when retrieval gets worse.}}{34}{table.5}\protected@file@percent }
-\newlabel{tab:e3}{{5}{34}{E3: accuracy under four retrievers (NQ, PopQA, HotpotQA, MuSiQue; 500 questions each). E5-deg replaces each retrieved passage with probability 0.5 by a topical distractor from ranks 20--50. $\Delta $ = E5-deg $-$ E5. The last two columns show whether the policy searches more when retrieval gets worse}{table.5}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces E4: accuracy under a hard cap $B$ on search calls (NQ, HotpotQA, MuSiQue; 500 questions each). No run exceeded its cap. The last column gives the share of the $B{=}4$ accuracy already reached with two calls.}}{34}{table.6}\protected@file@percent }
-\newlabel{tab:e4}{{6}{34}{E4: accuracy under a hard cap $B$ on search calls (NQ, HotpotQA, MuSiQue; 500 questions each). No run exceeded its cap. The last column gives the share of the $B{=}4$ accuracy already reached with two calls}{table.6}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces E5: missing evidence. Left: OverSearchQA (1{,}188 questions, about half unanswerable); abstention precision/recall/F1 on the unanswerable half, search calls spent on unanswerable questions, and accuracy on the answerable half. Right: NQ and PopQA with every gold-containing passage removed from the corpus (300 questions each); the ideal policy searches, finds nothing, and abstains.}}{34}{table.7}\protected@file@percent }
-\newlabel{tab:e5}{{7}{34}{E5: missing evidence. Left: OverSearchQA (1{,}188 questions, about half unanswerable); abstention precision/recall/F1 on the unanswerable half, search calls spent on unanswerable questions, and accuracy on the answerable half. Right: NQ and PopQA with every gold-containing passage removed from the corpus (300 questions each); the ideal policy searches, finds nothing, and abstains}{table.7}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces E6: tool-call decisions. When2Call (1{,}000 requests; a tool call is correct for 36\%, the rest need a clarifying question or a refusal) and BFCL v4 irrelevance (240 requests where no provided function applies). Over-call: share of requests that should not trigger a call but do; AUROC: how well each signal, elicited separately, ranks requests that need a tool above those that do not. Dec.\ acc: accuracy of the binary call/no-call decision (never calling scores 0.64). E2 OSR: the model's over-search rate from Table~\ref {tab:e1-main} (prompted agent for the two instruction-tuned readers).}}{35}{table.8}\protected@file@percent }
-\newlabel{tab:e6}{{8}{35}{E6: tool-call decisions. When2Call (1{,}000 requests; a tool call is correct for 36\%, the rest need a clarifying question or a refusal) and BFCL v4 irrelevance (240 requests where no provided function applies). Over-call: share of requests that should not trigger a call but do; AUROC: how well each signal, elicited separately, ranks requests that need a tool above those that do not. Dec.\ acc: accuracy of the binary call/no-call decision (never calling scores 0.64). E2 OSR: the model's over-search rate from Table~\ref {tab:e1-main} (prompted agent for the two instruction-tuned readers)}{table.8}{}}
-\gdef \@abspage@last{35}
+\@writefile{toc}{\contentsline {paragraph}{Metadata verification.}{33}{section*.83}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Coding.}{33}{section*.84}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Limitations of this method.}{33}{section*.85}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {B}Benchmark Documentation for \textsc  {SearchCal}{}}{33}{appendix.B}\protected@file@percent }
+\newlabel{app:datasheet}{{B}{33}{Benchmark Documentation for \Bench {}}{appendix.B}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.1}Motivation}{33}{subsection.B.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.2}Composition}{33}{subsection.B.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.3}Collection and labelling}{34}{subsection.B.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.4}Uses}{34}{subsection.B.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.5}Distribution and maintenance}{34}{subsection.B.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {B.6}Reproducibility and compute}{34}{subsection.B.6}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces E1/E2 on six QA datasets (500 questions each, E5 retriever over Wikipedia-2018). Single/Multi: accuracy on single-hop (NQ, TriviaQA, PopQA) and multi-hop (HotpotQA, 2Wiki, MuSiQue) datasets; Acc/EM: macro-average over all six; Calls: search calls per question. OSR: fraction of \ensuremath  {\mathsf  {K}}{} questions that trigger a search; USR: fraction of unknown questions answered without search; HR: fraction of questions answered correctly closed-book that become wrong after search. Labels are relative to each row's own model.}}{35}{table.4}\protected@file@percent }
+\newlabel{tab:e1-main}{{4}{35}{E1/E2 on six QA datasets (500 questions each, E5 retriever over Wikipedia-2018). Single/Multi: accuracy on single-hop (NQ, TriviaQA, PopQA) and multi-hop (HotpotQA, 2Wiki, MuSiQue) datasets; Acc/EM: macro-average over all six; Calls: search calls per question. OSR: fraction of \Known {} questions that trigger a search; USR: fraction of unknown questions answered without search; HR: fraction of questions answered correctly closed-book that become wrong after search. Labels are relative to each row's own model}{table.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces E3: accuracy under four retrievers (NQ, PopQA, HotpotQA, MuSiQue; 500 questions each). E5-deg replaces each retrieved passage with probability 0.5 by a topical distractor from ranks 20--50. $\Delta $ = E5-deg $-$ E5. The last two columns show whether the policy searches more when retrieval gets worse.}}{36}{table.5}\protected@file@percent }
+\newlabel{tab:e3}{{5}{36}{E3: accuracy under four retrievers (NQ, PopQA, HotpotQA, MuSiQue; 500 questions each). E5-deg replaces each retrieved passage with probability 0.5 by a topical distractor from ranks 20--50. $\Delta $ = E5-deg $-$ E5. The last two columns show whether the policy searches more when retrieval gets worse}{table.5}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces E4: accuracy under a hard cap $B$ on search calls (NQ, HotpotQA, MuSiQue; 500 questions each). No run exceeded its cap. The last column gives the share of the $B{=}4$ accuracy already reached with two calls.}}{36}{table.6}\protected@file@percent }
+\newlabel{tab:e4}{{6}{36}{E4: accuracy under a hard cap $B$ on search calls (NQ, HotpotQA, MuSiQue; 500 questions each). No run exceeded its cap. The last column gives the share of the $B{=}4$ accuracy already reached with two calls}{table.6}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces E5: missing evidence. Left: OverSearchQA (1{,}188 questions, about half unanswerable); abstention precision/recall/F1 on the unanswerable half, search calls spent on unanswerable questions, and accuracy on the answerable half. Right: NQ and PopQA with every gold-containing passage removed from the corpus (300 questions each); the ideal policy searches, finds nothing, and abstains.}}{36}{table.7}\protected@file@percent }
+\newlabel{tab:e5}{{7}{36}{E5: missing evidence. Left: OverSearchQA (1{,}188 questions, about half unanswerable); abstention precision/recall/F1 on the unanswerable half, search calls spent on unanswerable questions, and accuracy on the answerable half. Right: NQ and PopQA with every gold-containing passage removed from the corpus (300 questions each); the ideal policy searches, finds nothing, and abstains}{table.7}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces E6: tool-call decisions. When2Call (1{,}000 requests; a tool call is correct for 36\%, the rest need a clarifying question or a refusal) and BFCL v4 irrelevance (240 requests where no provided function applies). Over-call: share of requests that should not trigger a call but do; AUROC: how well each signal, elicited separately, ranks requests that need a tool above those that do not. Dec.\ acc: accuracy of the binary call/no-call decision (never calling scores 0.64). E2 OSR: the model's over-search rate from Table~\ref {tab:e1-main} (prompted agent for the two instruction-tuned readers).}}{37}{table.8}\protected@file@percent }
+\newlabel{tab:e6}{{8}{37}{E6: tool-call decisions. When2Call (1{,}000 requests; a tool call is correct for 36\%, the rest need a clarifying question or a refusal) and BFCL v4 irrelevance (240 requests where no provided function applies). Over-call: share of requests that should not trigger a call but do; AUROC: how well each signal, elicited separately, ranks requests that need a tool above those that do not. Dec.\ acc: accuracy of the binary call/no-call decision (never calling scores 0.64). E2 OSR: the model's over-search rate from Table~\ref {tab:e1-main} (prompted agent for the two instruction-tuned readers)}{table.8}{}}
+\gdef \@abspage@last{37}

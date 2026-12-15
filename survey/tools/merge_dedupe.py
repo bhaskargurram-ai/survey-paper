@@ -62,6 +62,10 @@ def _keys(row: pd.Series) -> list[str]:
     doi = normalize_doi(row.get("doi", "") or (rid[4:] if rid.upper().startswith("DOI:") else ""))
     if doi:
         keys.append("doi:" + doi)
+        # arXiv's own DOI (10.48550/arXiv.<id>) names the same record as the arXiv id
+        if not aid and doi.lower().startswith("10.48550/arxiv."):
+            tail = doi.split(".", 2)[2]
+            keys.append("arxiv:" + (normalize_arxiv_id(tail) or tail))
     t = normalize_title(row.get("title", ""))
     if len(t) >= 15:  # avoid merging on very short generic titles
         keys.append("title:" + t)

@@ -1,0 +1,44 @@
+id,kind,from,to,reason
+DOI:10.48550/arxiv.2305.14318,residual_duplicate,,2305.14318,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2402.10612,residual_duplicate,,2402.10612,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2403.16504,residual_duplicate,,2403.16504,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2404.16032,residual_duplicate,,2404.16032,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2405.18727,residual_duplicate,,2405.18727,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2406.14277,residual_duplicate,,2406.14277,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2411.06207,residual_duplicate,,2411.06207,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2502.19545,residual_duplicate,,2502.19545,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2503.06474,residual_duplicate,,2503.06474,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2504.04065,residual_duplicate,,2504.04065,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2504.14870,residual_duplicate,,2504.14870,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2505.11277,residual_duplicate,,2505.11277,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2507.18932,residual_duplicate,,2507.18932,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2509.17360,residual_duplicate,,2509.17360,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2509.23694,residual_duplicate,,2509.23694,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2510.01427,residual_duplicate,,2510.01427,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2510.05432,residual_duplicate,,2510.05432,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2510.10931,residual_duplicate,,2510.10931,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2510.11956,residual_duplicate,,2510.11956,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2511.07327,residual_duplicate,,2511.07327,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2512.11614,residual_duplicate,,2512.11614,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2512.12694,residual_duplicate,,2512.12694,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2601.06676,residual_duplicate,,2601.06676,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2602.04935,residual_duplicate,,2602.04935,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2604.00865,residual_duplicate,,2604.00865,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2605.06647,residual_duplicate,,2605.06647,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2605.26937,residual_duplicate,,2605.26937,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2605.31201,residual_duplicate,,2605.31201,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2606.29959,residual_duplicate,,2606.29959,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2607.06223,residual_duplicate,,2607.06223,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2607.18665,residual_duplicate,,2607.18665,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2608.07531,residual_duplicate,,2608.07531,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2608.20317,residual_duplicate,,2608.20317,arXiv DOI and arXiv identifier of the same paper
+DOI:10.48550/arxiv.2608.29596,residual_duplicate,,2608.29596,arXiv DOI and arXiv identifier of the same paper
+S2:None,residual_duplicate,,2403.10081,Semantic Scholar record without identifier (DRAGIN)
+DOI:10.21203/rs.3.rs-1739047/v1,residual_duplicate,,DOI:10.1007/s10586-023-04059-x,preprint and published version
+DOI:10.18653/2026.emnlp-industry.186,residual_duplicate,,2605.31201,preprint and published version
+DOI:10.1145/3805712.3809643,residual_duplicate,,2602.07035,preprint and published version
+DOI:10.1109/mvt.2025.3608414,residual_duplicate,,2501.09383,preprint and published version
+DOI:10.18653/v1/2026.acl-long.1023,residual_duplicate,,2508.06600,preprint and published version
+DOI:10.21203/rs.3.rs-1739047/v1,second_screener_code,E6_out_of_date_range,E9_no_decision_treatment,"Record is dated 2022, inside the date range. The exclusion stands; the code was wrong."
+DOI:10.17234/hieronymus.9.4,second_screener_code,E6_out_of_date_range,E9_no_decision_treatment,"Record is dated 2022, inside the date range. The exclusion stands; the code was wrong."
+DOI:10.15308/sinteza-2022-238-245,second_screener_code,E6_out_of_date_range,E9_no_decision_treatment,"Record is dated 2022, inside the date range. The exclusion stands; the code was wrong."

@@ -1,0 +1,132 @@
+{
+  "date_window": [
+    "2022-01-01",
+    "2026-11-30"
+  ],
+  "identified": {
+    "arxiv": 1558,
+    "semantic_scholar": 2647,
+    "acl_anthology": 335,
+    "openalex": 251,
+    "curated_corpus": 179,
+    "snowball": 3
+  },
+  "duplicates_removed_automatic": 1797,
+  "duplicates_removed_audit": 40,
+  "records_screened": 3136,
+  "screened_by_both": 1225,
+  "screened_by_llm1_only": 1807,
+  "screened_by_second_only": 104,
+  "status": {
+    "retained_both": 280,
+    "excluded_single_llm1": 1785,
+    "excluded_both": 558,
+    "retained_llm1_only": 318,
+    "retained_second_only": 53,
+    "excluded_date": 38,
+    "excluded_single_second": 79,
+    "retained_single_second": 25
+  },
+  "excluded_total": 2460,
+  "excluded_out_of_date_range": 38,
+  "exclusion_codes": {
+    "E9_no_decision_treatment": 1529,
+    "E1_always_retrieve": 470,
+    "E5_multimodal_only": 187,
+    "E7_not_scholarly": 152,
+    "E2_tool_selection_no_none": 59,
+    "E3_overthinking_no_external": 17,
+    "E4_non_llm_qpp": 7,
+    "E6_out_of_date_range": 1
+  },
+  "retained_total": 676,
+  "retained_in_corpus": 157,
+  "retained_new_candidates": 519,
+  "new_candidates_by_second_label": {
+    "maybe": 87,
+    "exclude": 293,
+    "include": 139
+  },
+  "new_candidates_by_llm1_label": {
+    "maybe": 398,
+    "include": 70,
+    "exclude": 26,
+    "not screened": 25
+  },
+  "corpus_size": 179,
+  "corpus_status": {
+    "excluded_both": 22,
+    "retained_both": 105,
+    "retained_second_only": 27,
+    "retained_llm1_only": 25
+  },
+  "corpus_retained_by_llm1": 130,
+  "corpus_retained_by_second": 132,
+  "corpus_retained_by_union": 157,
+  "corpus_excluded_by_both": 22,
+  "spot_check_of_llm1_excludes": {
+    "n": 98,
+    "second_retained": 11
+  },
+  "duplicate_copies_same_binary_label": {
+    "llm1": {
+      "pairs": 40,
+      "same": 14
+    },
+    "second": {
+      "pairs": 17,
+      "same": 14
+    }
+  },
+  "kappa_blind_sample": {
+    "n": 607,
+    "kappa_binary": 0.4267,
+    "kappa_binary_ci95": [
+      0.3294,
+      0.5179
+    ],
+    "kappa_3class": 0.3403,
+    "kappa_3class_ci95": [
+      0.2574,
+      0.4191
+    ],
+    "percent_agreement_binary": 0.8484,
+    "percent_agreement_3class": 0.8155,
+    "positive_agreement": 0.5106,
+    "negative_agreement": 0.9103,
+    "retain_rate_second": 0.1186,
+    "retain_rate_llm1": 0.1911,
+    "confusion_matrix": {
+      "rows_second": [
+        "include",
+        "maybe",
+        "exclude"
+      ],
+      "cols_llm1": [
+        "include",
+        "maybe",
+        "exclude"
+      ],
+      "counts": [
+        [
+          18,
+          20,
+          19
+        ],
+        [
+          0,
+          10,
+          5
+        ],
+        [
+          5,
+          63,
+          467
+        ]
+      ]
+    },
+    "target_kappa": 0.6,
+    "target_met": false
+  },
+  "identified_total": 4973
+}

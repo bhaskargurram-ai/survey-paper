@@ -1,0 +1,105 @@
+id,source,title,year,venue
+2026.wmt-main.149,acl_anthology,NLP-MT_Amrita: A RL-Inspired GRPO based Agentic RAG Framework for Manipuri and Bodo,2026,
+2026.uncertainlp-main.31,acl_anthology,Uncertainty-Aware Fact Checking with LLMs,2026,
+2026.trustnlp-main.39,acl_anthology,Truth or Dare: Analyzing LLM Susceptibility to External Evidence of Varying Factuality,2026,
+2026.semeval-1.447,acl_anthology,SemEval-2026 Task 8: MTRAGEval: Evaluating Multi-Turn RAG Conversations,2026,
+2026.semeval-1.320,acl_anthology,Howard University-AI4PC at SemEval-2026 Task 8: Query Reformulation and Dense-Lexical Retrieval Fusion for Multi-Turn Retrieval-Augmented Generation,2026,
+2026.semeval-1.198,acl_anthology,PFW Task 8 at SemEval-2026 Task 8: Lightweight Tri-Fusion Retrieval with Prompt-Engineered Faithful Generation for Multi-Turn RAG,2026,
+2026.nslp-1.19,acl_anthology,Improving Completeness in Deep Research Agents through Targeted Enrichment,2026,
+2026.magmar-main.3,acl_anthology,When Image and Text Disagree: Cross-Modal Evidence Conflict in Multimodal Retrieval-Augmented Generation,2026,
+2026.knowfm-1.4,acl_anthology,bLLeQA: Benchmarking LLMs for Grounded Legal Question-Answering in French and Dutch,2026,
+2026.insights-1.18,acl_anthology,When Relation-Free Retrieval Is Not Relation-Aware: A Directionality Stress Test for Linear Graph RAG,2026,
+2026.inlg-long.78,acl_anthology,Comparing Retrieval-Augmented Generation Pipelines for Energy-Aware Code Refactoring,2026,
+2026.inlg-long.66,acl_anthology,Refusal in the Tail: Surfacing Latent Abstention for Context-Refuted Queries,2026,
+2026.groundlm-1.6,acl_anthology,EVO-RAG: Evolving Retrieval-Augmented Agents for Efficient Multi-Hop Query Optimization,2026,
+2026.groundlm-1.54,acl_anthology,Groundedness Is Not Truth: Evidence-Chain Forensics for Retrieval-Augmented Generation,2026,
+2026.groundlm-1.18,acl_anthology,"Lifecycle Faithfulness for Grounded Retrieval-Augmented Generation: Benchmarks, Evaluation, and the Vera-Life Controller",2026,
+2026.findings-emnlp.875,acl_anthology,DualResearch: Entropy-Gated Dual-Graph Retrieval for Answer Reconstruction in Deep Research Agents,2026,
+2026.findings-emnlp.694,acl_anthology,Beyond Semantic Similarity: Learning Behavior-Aligned Retrieval for Tool-Augmented LLMs,2026,
+2026.findings-emnlp.676,acl_anthology,Tool-meme: Tool-Learning Framework for Multimodal Meme Detection,2026,
+2026.findings-emnlp.615,acl_anthology,PCoAD: The Pharmaceutical Certificate of Analysis Dataset Based on LLMs Validation and Calibration,2026,
+2026.findings-emnlp.411,acl_anthology,When Attention Escapes: Diagnosing and Mitigating Hallucination in Retrieval-Augmented Generation,2026,
+2026.findings-emnlp.196,acl_anthology,MolQuest: A Benchmark for Agentic Evaluation of Abductive Reasoning in Chemical Structure Elucidation,2026,
+2026.findings-emnlp.184,acl_anthology,URGen: Uncertainty-guided Retrieval-augmented Generation for Guideline-Grounded Medical Question Answering,2026,
+2026.findings-emnlp.1587,acl_anthology,Black-Box Dataset-Level Source Ranking via Context Mixture Factorization,2026,
+2026.findings-emnlp.1499,acl_anthology,Vendi-RAG: Adaptively Trading-Off Diversity And Quality Significantly Improves Retrieval Augmented Generation With LLMs,2026,
+2026.findings-emnlp.1242,acl_anthology,Observation-Aware Stabilization of Reinforcement Learning for Retrieval-Augmented Generation,2026,
+2026.findings-emnlp.1110,acl_anthology,Med-Chain: An Adaptive Clinical-Chain Retrieval Framework for Evidence-Grounded Medical Question Answering,2026,
+2026.findings-emnlp.1067,acl_anthology,Learning to Think in Blocks: A Prior-Guided Reinforcement Learning Framework for Deep Research,2026,
+2026.findings-acl.873,acl_anthology,EAIR: Entity-aware Inference-Time Knowledge Routing for Multi-Hop Knowledge Editing,2026,
+2026.emnlp-main.928,acl_anthology,Fake It Till You Make It: Training Deep-Search Agents in Synthetic Search Environments,2026,
+2026.emnlp-main.65,acl_anthology,CoPRM: A Collaborative Process Reward Model for Guiding Search Agent Reasoning,2026,
+2026.emnlp-main.503,acl_anthology,Aggregate While Searching: Online Partial-Trajectory Aggregation for Long-Horizon LLM Search Agents,2026,
+2026.emnlp-main.2158,acl_anthology,Defending Agentic Fact-Checking Against Adversarial Attacks,2026,
+2026.emnlp-main.1533,acl_anthology,TrustRAG: Metadata-Governed RAG for Compliance-Oriented Question Answering,2026,
+2026.emnlp-main.1494,acl_anthology,Beyond Static Grounding: Behavioral Contracts for Trustworthy Retrieval-Augmented Generation,2026,
+2026.emnlp-main.1082,acl_anthology,Concise and Sufficient Sub-Sentence Citations for Retrieval-Augmented Generation,2026,
+2026.emnlp-main.1033,acl_anthology,TRIAD: A Three-Axis Framework for Knowledge Conflict Resolution in RAG,2026,
+2026.emnlp-industry.179,acl_anthology,Scaling Enterprise Cloud Agents to Thousands of APIs: An Empirical Study of Agent Architecture and MCP Tool Boundaries,2026,
+2026.emnlp-demos.47,acl_anthology,"Trust the Context, Not the Weights: Faithful Multi-Hop QA via Synthetic Mid-Training",2026,
+2026.eacl-industry.10,acl_anthology,MizanQA: A Benchmark for Multi-Answer Moroccan Legal QA,2026,
+2026.docinsights-1.14,acl_anthology,Graph Retrieval in Multimodal RAG for Biomedical Documents: A Pharmacokinetics and Pharmacodynamics Case Study,2026,
+2026.docinsights-1.12,acl_anthology,NutriChat: Evaluating Safety-Aware Retrieval-Augmented Generation for Nutrition Textbook Question Answering,2026,
+2026.akbc-1.43,acl_anthology,Ensembling Elicitation Strategies for Knowledge Base Construction,2026,
+2026.acl-long.1736,acl_anthology,ToolOmni: Enabling Open-World Tool Use via Agentic learning with Proactive Retrieval and Grounded Execution,2026,
+2026.acl-long.1562,acl_anthology,RAG-on-a-Diet: A Reinforcement Learning-Based Dynamic Resource Optimization Framework for RAG,2026,
+2026.acl-long.152,acl_anthology,COMPASS: Enhancing Agent Long-Horizon Reasoning with Evolving Context,2026,
+2026.acl-long.1276,acl_anthology,Trust Within? Seek Beyond? Knowledge Boundary Aware Policy Optimization for Agentic Search,2026,
+2026.aacl-long.119,acl_anthology,EcoStatKG: A Domain-Specific Statistical Knowledge Graph and Benchmark for Evaluating Numerical Hallucination in LLMs,2026,
+2025.naacl-long.540,acl_anthology,Handling Missing Entities in Zero-Shot Named Entity Recognition: Integrated Recall and Retrieval Augmentation,2025,
+2025.insights-1.14,acl_anthology,Self Knowledge-Tracing for Tool Use (SKT-Tool): Helping LLM Agents Understand Their Capabilities in Tool Use,2025,
+2025.findings-naacl.200,acl_anthology,When and How to Augment Your Input: Question Routing Helps Balance the Accuracy and Efficiency of Large Language Models,2025,
+2025.findings-emnlp.921,acl_anthology,Semantic Contribution-Aware Adaptive Retrieval for Black-Box Models,2025,
+2025.findings-emnlp.890,acl_anthology,OkraLong: A Flexible Retrieval-Augmented Framework for Long-Text Question Answering,2025,
+2025.findings-emnlp.872,acl_anthology,CoRAG: Enhancing Hybrid Retrieval-Augmented Generation through a Cooperative Retriever Architecture,2025,
+2025.findings-emnlp.405,acl_anthology,ChronoBias: A Benchmark for Evaluating Time-conditional Group Bias in the Time-sensitive Knowledge of Large Language Models,2025,
+2025.findings-emnlp.288,acl_anthology,TailorRPA: A Retrieval-Based Framework for Eliciting Personalized and Coherent Role-Playing Agents in General Domain,2025,
+2025.findings-acl.999,acl_anthology,Whether LLMs Know If They Know: Identifying Knowledge Boundaries via Debiased Historical In-Context Learning,2025,
+2025.findings-acl.588,acl_anthology,All That Glitters is Not Gold: Improving Robust Retrieval-Augmented Language Models with Fact-Centric Preference Alignment,2025,
+2025.findings-acl.280,acl_anthology,Correcting on Graph: Faithful Semantic Parsing over Knowledge Graphs with Large Language Models,2025,
+2025.findings-acl.125,acl_anthology,Failing Forward: Improving Generative Error Correction for ASR with Synthetic Data and Retrieval Augmentation,2025,
+2025.findings-acl.1243,acl_anthology,COVER: Context-Driven Over-Refusal Verification in LLMs,2025,
+2025.emnlp-main.664,acl_anthology,Syntax-Aware Retrieval Augmentation for Neural Symbolic Regression,2025,
+2025.emnlp-main.1746,acl_anthology,RAED: Retrieval-Augmented Entity Description Generation for Emerging Entity Linking and Disambiguation,2025,
+2025.emnlp-main.1267,acl_anthology,RAG-Zeval: Enhancing RAG Responses Evaluator through End-to-End Reasoning and Ranking-Based Reinforcement Learning,2025,
+2025.emnlp-main.1078,acl_anthology,Reinforced Query Reasoners for Reasoning-intensive Retrieval Tasks,2025,
+2025.emnlp-industry.72,acl_anthology,LLM-Based Dialogue Labeling for Multiturn Adaptive RAG,2025,
+2025.acl-long.909,acl_anthology,Micro-Act: Mitigate Knowledge Conflict in Question Answering via Actionable Self-Reasoning,2025,
+2024.findings-emnlp.6,acl_anthology,Search if you don’t know! Knowledge-Augmented Korean Grammatical Error Correction with Large Language Models,2024,
+2024.findings-acl.888,acl_anthology,InstructEd: Soft-Instruction Tuning for Model Editing with Hops,2024,
+2024.findings-acl.450,acl_anthology,Trust in Internal or External Knowledge? Generative Multi-Modal Entity Linking with Knowledge Retriever,2024,
+2024.emnlp-main.1193,acl_anthology,QuBE: Question-based Belief Enhancement for Agentic LLM Reasoning,2024,
+2024.acl-long.46,acl_anthology,Interactive Text-to-Image Retrieval with Large Language Models: A Plug-and-Play Approach,2024,
+2022.naacl-main.76,acl_anthology,Socially Aware Bias Measurements for Hindi Language Representations,2022,
+10.1007/978-3-032-37685-5_50,openalex,Efficient Adaptive Retrieval-Augmented Generation via Temporal Question Classification,2026,ECML PKDD
+10.55041/ijsrem68031,openalex,Adaptive RAG Framework for Reducing LLM Hallucinations,2026,IJSREM
+10.1109/lcn67947.2026.11660783,openalex,Adversarial Fact Editing and Active RAG Defenses for Robust Large Language Model Bash Execution,2026,IEEE LCN
+10.1007/978-981-92-2885-0_7,openalex,Hallucination Mitigation in Multilingual Large Language Models: A Review of Retrieval-Augmented Generation and Knowledge Graph Approaches,2026,IEA/AIE
+OA-NODOI:mergeprag-orthogonal-merging-of-passage-experts-for-multi-ho,openalex,MergePRAG: Orthogonal Merging of Passage-experts for Multi-hop Parametric RAG,2026,ICLR
+10.1016/j.eswa.2026.133921,openalex,Retrieval is NOT always needed: Exploring the timing of retrieval in dynamic retrieval-augmented generation,2026,Expert Systems with Applications
+10.5281/zenodo.23770098,openalex,Relevance Is Not Necessity: Selecting the Necessary API Set for Tool-Using LLMs,2026,Zenodo
+10.1007/978-981-92-8786-4_31,openalex,Separating Task Necessity from Cache Freshness in Tool Routing for Large Language Model Agents,2026,ICAI
+10.5281/zenodo.24628160,openalex,"Governing the Next AI Inference: Computational Necessity, Reasoning-State Reuse and Resource Efficiency Across OpenAI ChatGPT, Codex, Responses API and Autonomous AI Agents",2026,Zenodo
+10.5281/zenodo.20819545,openalex,RFC-ATF-13: Agent Trust Fabric -- Agent Capability Emergence Engine (ACEE),2026,Zenodo
+10.5281/zenodo.18911463,openalex,DAG and Topological sort to reduce unnecessary reasoning by LLMs,2026,Zenodo
+10.5281/zenodo.22110917,openalex,pReAct: Parallel Tool Drafting for Lightweight Personal Agents,2026,Zenodo
+10.5281/zenodo.25078652,openalex,MCP-SAFE-Fin: A Risk-Aware and Policy-Constrained Multi-Agent AI Framework for Secure Tool Execution in Financial Enterprise Automation,2026,Zenodo
+10.1007/978-981-92-3557-5_1,openalex,LatentReAct: Decomposed Latent Verification for Robust Tool-Using Agents,2026,ICIC
+10.1016/j.ipm.2026.105374,openalex,TA-RAG: Taxonomy-aware detection and reformulation of unanswerable queries in retrieval-augmented generation,2026,Information Processing & Management
+10.5281/zenodo.20810780,openalex,"Abstention-Aware and Governance-Constrained RAG for Grounded, Personalized, and Auditable Assistance",2026,Zenodo (IJERT)
+10.13140/rg.2.2.24004.18566,openalex,"EvidenceTrust AI: An Evidence-Grounded Framework for Claim-Level Verification, Calibrated Abstention, and Citation Evaluation in Retrieval-Augmented Generation",2026,ResearchGate
+10.13140/rg.2.2.23948.78726,openalex,"Benchmarking Hallucination Evaluation for RAG Under an Abstention Policy: A Controlled 30-Query Study with RAGAS, DeepEval, and LLM-as-Judge",2026,ResearchGate
+10.5281/zenodo.24631648,openalex,Beyond RAG: Uncertainty-Aware and Self-Correcting Retrieval-Augmented Generation for Reliable AI Systems,2026,Zenodo
+OA-NODOI:citeguard-conformal-false-discovery-control-for-faithful-ret,openalex,CiteGuard: Conformal False-Discovery Control for Faithful Retrieval-Augmented Generation,2026,ICML
+10.1007/978-3-032-20897-2_49,openalex,Optimizing Retrieval in RAG Systems with Reinforcement Learning: A Trade-Off Between Quality and Cost,2026,Adv. NLP and IR (LNNS)
+10.55041/ijcope.ngtdac.024,openalex,Large Language Model Opportunities and Challenges: A Budgeted Decision Between Retrieval and Generation,2026,IJCOPE
+OA-NODOI:empowering-llm-tool-invocation-with-tool-call-reward-model,openalex,Empowering LLM Tool Invocation with Tool-call Reward Model,2026,ICLR
+10.1007/978-981-92-2590-3_24,openalex,PRADA-QA: Product QA with Multi-Agent Planning and Dynamic Knowledge Retrieval,2026,SOICT
+10.5281/zenodo.23927045,openalex,A Markov-Decision Formalization of Context Selection and a Hybrid Text-Graph Knowledge Model for Retrieval-Augmented Legal Question Answering,2026,Zenodo
+10.1007/978-981-92-8107-7_26,openalex,Adaptive Multi-hop Retrieval with Weak Supervision for Knowledge Graph-Based E-Commerce Product Question Answering,2026,FDSE
+10.1007/978-981-95-4091-4_4,openalex,INSIGHT-RAG: Internal State Signals-Heightened Trustworthy Retrieval-Augmented Generation,2025,ICONIP
+10.5281/zenodo.24217344,openalex,Matched Sign Tests for Adaptive Stopping a Long-Horizon Search Agent at Fixed Checkpoints,2025,Zenodo
+10.5281/zenodo.24247097,openalex,Selecting Branch Witnesses for Context Resets in Multi-Horizon Web Search Agent,2025,Zenodo
+OA-NODOI:uncertainty-gated-adaptive-rag-for-scientific-claim-verifica,openalex,Uncertainty-Gated Adaptive RAG for Scientific Claim Verification with Evidence-Calibrated Abstention,2025,J. Information Technology and Informatics Engineering
+10.5281/zenodo.17680829,openalex,The Compliance Paradox: Balancing Epistemic Discipline and Safety in Retrieval-Augmented Generation,2025,Zenodo
+10.1016/j.nlp.2024.100065,openalex,LeanContext: Cost-efficient domain-specific question answering using LLMs,2024,NLP Journal
