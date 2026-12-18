@@ -22,7 +22,7 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{times}
-\usepackage{hyperref}
+\usepackage[pdftitle={Know When to Search: A Survey and Benchmark of Search Calibration in Language Models},pdfauthor={Bhaskar Gurram},pdfsubject={Survey and benchmark of search calibration in language models},pdfkeywords={search calibration; adaptive retrieval; retrieval-augmented generation; tool use; survey; benchmark}]{hyperref}
 \usepackage{url}
 \usepackage{booktabs}
 \usepackage{amsfonts}
@@ -35,6 +35,7 @@
 \usepackage{graphicx}
 \usepackage{multirow}
 \usepackage{enumitem}
+\usepackage{longtable}
 
 % ---------------------------------------------------------------- theorem envs
 \newtheorem{definition}{Definition}
@@ -44,9 +45,13 @@
 % ---------------------------------------------------------------- macros
 \newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 \newcommand{\NumIncluded}{179}
-\newcommand{\NumScreened}{3,136}
-% Name of the second screener; replace with the exact tool and model once confirmed.
-\newcommand{\SecondScreener}{a second, independently run language model}
+\newcommand{\NumScreened}{3,873}
+\newcommand{\NumIdentified}{6,060}
+\newcommand{\NumExtended}{306}
+\newcommand{\NumFinal}{463}
+\newcommand{\NumPending}{341}
+% Second screener: a language-model tool run by the author; tool, model and version not recorded.
+\newcommand{\SecondScreener}{a language-model tool run by the author (tool, model and version not recorded)}
 \newcommand{\FreezeDate}{2026-11-30}
 \newcommand{\Bench}{\textsc{SearchCal}}       % working name of the unified benchmark
 \newcommand{\act}[1]{\texttt{#1}}
@@ -65,7 +70,8 @@
 \author{%
   Bhaskar Gurram\\
   Independent Researcher, United States\\
-  \texttt{gurrambhaskar.ai@gmail.com}
+  \texttt{gurrambhaskar.ai@gmail.com}\\
+  ORCID: \href{https://orcid.org/0009-0005-2947-102X}{0009-0005-2947-102X}
 }
 
 \begin{document}
@@ -73,7 +79,7 @@
 \maketitle
 
 \begin{abstract}
-Language models increasingly decide for themselves whether to query a retriever, a search engine or a tool, and how many times to do so before answering. Searching on a question the model can already answer costs latency and can replace a correct answer with a wrong one; not searching leaves errors uncorrected. Work on this decision is split across adaptive retrieval-augmented generation, reinforcement-learning (RL) search agents, tool-use agents and abstention, and each line uses its own metrics, retrievers and baselines. We review 179 papers from 2022 to 2026 and organise them by decision granularity, decision signal, learning paradigm and objective. We formalise the decision with a utility that charges for calls and confident errors, define oracle necessity labels relative to a fixed model and retriever, and from them derive over-search, under-search and harm rates. We then re-evaluate 25 methods and baselines, including seven released RL search agents, under one retriever, corpus and cost accounting on six QA datasets. RL agents gain 12--16 points over single-call retrieval on multi-hop questions but none on single-hop questions, search on 96--100\% of the questions they could answer without search, and turn 13--29\% of their correct closed-book answers into errors. Uncertainty-based gates come within two points of a random gate at the same call rate, whereas an oracle gate gains 5--6 points over always retrieving with about 40\% fewer calls. No multi-step method abstains when the evidence is missing, and in tool calling no model's call decisions beat never calling. Code, data and the annotated corpus are released.
+Language models increasingly decide for themselves whether to query a retriever, a search engine or a tool, and how many times to do so before answering. Searching on a question the model can already answer costs latency and can replace a correct answer with a wrong one; not searching leaves errors uncorrected. Work on this decision is split across adaptive retrieval-augmented generation, reinforcement-learning (RL) search agents, tool-use agents and abstention, and each line uses its own metrics, retrievers and baselines. We code 179 papers from 2022 to 2026 and organise them by decision granularity, decision signal, learning paradigm and objective. A PRISMA-style update search of 6,060 records found 306 further eligible papers; 463 papers passed automated screening (157 coded papers and the 306 new ones), and the other 22 coded papers were kept by hand, giving 485 distinct papers. We formalise the decision with a utility that charges for calls and confident errors, define oracle necessity labels relative to a fixed model and retriever, and from them derive over-search, under-search and harm rates. We then re-evaluate 25 methods and baselines, including seven released RL search agents, under one retriever, corpus and cost accounting on six QA datasets. RL agents gain 12--16 points over single-call retrieval on multi-hop questions but none on single-hop questions, search on 96--100\% of the questions they could answer without search, and turn 13--29\% of their correct closed-book answers into errors. Uncertainty-based gates come within two points of a random gate at the same call rate, whereas an oracle gate gains 5--6 points over always retrieving with about 40\% fewer calls. No multi-step method abstains when the evidence is missing, and in tool calling no model's call decisions beat never calling. Code, data and the annotated corpus are released.
 \end{abstract}
 
 \input{sections/01_introduction}

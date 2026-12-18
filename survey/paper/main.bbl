@@ -1,4 +1,4 @@
-\begin{thebibliography}{167}
+\begin{thebibliography}{168}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -595,6 +595,14 @@ Kangyun Ning, Yisong Su, Xueqiang Lv, Yuanzhe Zhang, Jian Liu, Kang Liu, and
 \newblock {WTU-EVAL: A Whether-or-Not Tool Usage Evaluation Benchmark for Large
   Language Models}, 2024.
 \newblock URL \url{https://arxiv.org/abs/2407.12823}.
+
+\bibitem[Page et~al.(2021)Page, McKenzie, Bossuyt, Boutron, Hoffmann, Mulrow,
+  et~al.]{page2021prisma}
+Matthew~J. Page, Joanne~E. McKenzie, Patrick~M. Bossuyt, Isabelle Boutron,
+  Tammy~C. Hoffmann, Cynthia~D. Mulrow, et~al.
+\newblock The {PRISMA} 2020 statement: an updated guideline for reporting
+  systematic reviews.
+\newblock \emph{BMJ}, 372:\penalty0 n71, 2021.
 
 \bibitem[Park et~al.(2025)Park, Cho, and Lee]{park2025stop}
 Jaewan Park, Solbee Cho, and Jay-Yoon Lee.

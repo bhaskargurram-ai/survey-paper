@@ -3,44 +3,44 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: main.aux
 The style file: plainnat.bst
 Database file #1: references.bib
-You've used 167 entries,
+You've used 168 entries,
             2773 wiz_defined-function locations,
-            1276 strings with 41121 characters,
-and the built_in function-call counts, 95046 in all, are:
-= -- 7272
-> -- 9625
+            1282 strings with 41369 characters,
+and the built_in function-call counts, 95688 in all, are:
+= -- 7321
+> -- 9690
 < -- 14
-+ -- 3256
-- -- 3051
-* -- 8836
-:= -- 15219
-add.period$ -- 501
-call.type$ -- 167
-change.case$ -- 1501
-chr.to.int$ -- 129
-cite$ -- 334
-duplicate$ -- 2697
-empty$ -- 5549
-format.name$ -- 3230
-if$ -- 19082
++ -- 3278
+- -- 3072
+* -- 8898
+:= -- 15327
+add.period$ -- 504
+call.type$ -- 168
+change.case$ -- 1510
+chr.to.int$ -- 130
+cite$ -- 336
+duplicate$ -- 2718
+empty$ -- 5585
+format.name$ -- 3252
+if$ -- 19209
 int.to.chr$ -- 39
 int.to.str$ -- 1
-missing$ -- 4
-newline$ -- 843
-num.names$ -- 668
-pop$ -- 3493
+missing$ -- 5
+newline$ -- 848
+num.names$ -- 672
+pop$ -- 3509
 preamble$ -- 1
-purify$ -- 1334
+purify$ -- 1342
 quote$ -- 0
-skip$ -- 3148
+skip$ -- 3167
 stack$ -- 0
-substring$ -- 451
-swap$ -- 236
+substring$ -- 462
+swap$ -- 237
 text.length$ -- 2
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 1837
+type$ -- 1848
 warning$ -- 0
-while$ -- 510
+while$ -- 514
 width$ -- 0
-write$ -- 2016
+write$ -- 2029

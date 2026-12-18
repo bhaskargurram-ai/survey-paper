@@ -58,7 +58,7 @@ Table~\ref{tab:e3} swaps the retriever under fixed policies. Every method loses 
 \subsection*{E4: Budget controllability}
 \label{sec:e4}
 
-Hard caps on the number of search calls are always respected (Table~\ref{tab:e4}), and they cost little: two calls recover 94--98\% of the accuracy at $B{=}4$ for every method (Figure~\ref{fig:budget}). The first call is worth the most (for example +0.15 for Search-R1), and the step from two to four calls adds at most 0.03. Agents spend 2.0--2.8 calls when allowed four; capping them at two removes 10--30\% of those calls at a cost of at most two accuracy points. Budgets are therefore an effective and simple control knob for these agents, even though none of them was trained with one.
+Hard caps on the number of search calls are always respected (Table~\ref{tab:e4}), and they cost little: two calls recover 94--101\% of the accuracy at $B{=}4$ for every method (Figure~\ref{fig:budget}). The first call is worth the most (for example +0.15 for Search-R1), and the step from two to four calls adds at most 0.03. Agents spend 2.0--2.8 calls when allowed four; capping them at two removes 10--30\% of those calls at a cost of at most two accuracy points. Budgets are therefore an effective and simple control knob for these agents, even though none of them was trained with one.
 
 \begin{figure}[t]
   \centering
@@ -86,7 +86,7 @@ E6 asks whether the search-necessity problem reappears when the external action 
 
 \paragraph{The self-report signal transfers; verbal confidence does not.} Asked directly whether a tool is needed, every model ranks the requests well above chance (AUROC 0.67--0.79), even Llama-3.1-8B, whose generative policy calls tools indiscriminately. Verbal confidence carries no signal (AUROC 0.47--0.53). The information needed for a good decision is thus present in the model but not used by its default calling policy, which mirrors the gap between the oracle and the deployed policies in E1--E2.
 
-\paragraph{Over-search does not predict over-calling.} Across the nine models, neither the E2 over-search rate nor the number of search calls per question is correlated with the When2Call over-calling rate (Spearman $\rho=0.10$ and $0.07$; $p>0.7$). Over-search rates are close to 1 for eight of the nine models, which limits what this test can show; but the models that over-search equally differ by a factor of six in how often they over-call (0.17 to 1.00). Calibration for search does not, at present, carry over to calibration for tool use, so a benchmark for one cannot stand in for the other.
+\paragraph{Over-search does not predict over-calling.} Across the nine models, neither the E2 over-search rate nor the number of search calls per question is correlated with the When2Call over-calling rate (Spearman $\rho=0.10$ and $0.07$; two-sided $p=0.80$ and $0.86$, $n=9$, $t$ approximation). Over-search rates are close to 1 for eight of the nine models, which limits what this test can show; but the models that over-search equally differ by a factor of six in how often they over-call (0.17 to 1.00). Calibration for search does not, at present, carry over to calibration for tool use, so a benchmark for one cannot stand in for the other.
 
 \subsection*{Summary of findings}
 \begin{enumerate}[leftmargin=*,itemsep=1pt]
@@ -94,7 +94,7 @@ E6 asks whether the search-necessity problem reappears when the external action 
   \item Search calibration has large headroom: an oracle gate gains 5--6 points over always-retrieve with 38--45\% fewer calls, yet current training-free uncertainty signals are within two points of a random gate.
   \item Every trained agent over-searches on essentially all questions it already knows, and searching turns 13--29\% of its own correct closed-book answers into wrong ones.
   \item Search policies do not adapt to retriever quality, and they do not abstain when evidence is missing.
-  \item Hard budgets are an effective control: two calls recover 94--98\% of four-call accuracy.
+  \item Hard budgets are an effective control: two calls recover 94--101\% of four-call accuracy.
   \item The problem recurs for tool calls: no model's call decisions beat never calling, although a direct ``do you need a tool?'' probe ranks requests well (AUROC up to 0.79).
   \item Answer-format differences can reorder leaderboards; report EM, cover match and answer length together.
 \end{enumerate}
