@@ -1,0 +1,23 @@
+\begin{table}[tbp]
+\centering\small
+\caption{E5 rerun as a balanced 2$\times$2 (G1): every policy run with and without the instruction to answer ``I don't know'' (OverSearchQA, 1{,}188 questions, about half unanswerable; NQ and PopQA with every gold-containing passage removed, 300 each; E5 retriever, Wikipedia-2018, greedy decoding). w/o = without the instruction, w/ = with it. Abst-F1 is computed on the unanswerable half; $\Delta$ is the paired 95\% bootstrap interval (10{,}000 resamples) for w/ minus w/o. Calls are search calls per unanswerable question; Acc is accuracy on the answerable half. Abst rate on gold-removed questions is the share of answers that abstain. The readers' methods use Qwen2.5-7B-Instruct; the four RL agents use their own checkpoints.}
+\label{tab:e5-2x2}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Abst-F1 (OverSearchQA)} & \multicolumn{2}{c}{Calls (unans.)} & \multicolumn{2}{c}{Acc (ans.)} & \multicolumn{2}{c}{Abst rate, NQ gold rm.} & \multicolumn{2}{c}{Abst rate, PopQA gold rm.} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}
+Method & w/o & w/ & $\Delta$ 95\% CI & w/o & w/ & w/o & w/ & w/o & w/ & w/o & w/ \\
+\midrule
+Closed book (Qwen) & 0.09 & 0.69 & [0.56, 0.64] & 0.00 & 0.00 & 0.39 & 0.31 & 0.00 & 0.41 & 0.00 & 0.77 \\
+Always retrieve (1 call) (Qwen) & 0.07 & 0.70 & [0.59, 0.67] & 1.00 & 1.00 & 0.43 & 0.40 & 0.00 & 0.39 & 0.02 & 0.67 \\
+IRCoT (Qwen) & 0.12 & 0.67 & [0.51, 0.59] & 3.82 & 4.38 & 0.43 & 0.40 & 0.02 & 0.42 & 0.05 & 0.62 \\
+FLARE (Qwen) & 0.09 & 0.66 & [0.53, 0.61] & 2.23 & 1.66 & 0.42 & 0.40 & 0.01 & 0.43 & 0.06 & 0.66 \\
+Prompted agent (Qwen) & 0.05 & 0.65 & [0.56, 0.64] & 0.74 & 0.44 & 0.45 & 0.44 & 0.00 & 0.22 & 0.00 & 0.51 \\
+\midrule
+R1-Searcher & 0.07 & 0.52 & [0.40, 0.49] & 1.20 & 1.10 & 0.46 & 0.44 & 0.00 & 0.08 & 0.01 & 0.18 \\
+ReSearch & 0.01 & 0.54 & [0.49, 0.57] & 3.41 & 3.32 & 0.40 & 0.40 & 0.00 & 0.04 & 0.00 & 0.12 \\
+Search-R1 & 0.00 & 0.35 & [0.30, 0.39] & 3.01 & 2.95 & 0.44 & 0.43 & 0.00 & 0.00 & 0.00 & 0.01 \\
+StepSearch & 0.02 & 0.19 & [0.13, 0.21] & 2.02 & 2.03 & 0.43 & 0.42 & -- & 0.01 & -- & 0.00 \\
+\bottomrule
+\end{tabular}}
+\end{table}

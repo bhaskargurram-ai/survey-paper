@@ -62,6 +62,14 @@ python revision_scripts/audit_robustness.py OUT
 python revision_scripts/make_tables_v5.py OUT paper/tables
 python revision_scripts/verify_claims.py OUT paper
 \end{verbatim}
+\emph{GPU reruns for this version (G1, G3--G6).} The balanced E5 rerun, the 16-sample relabelling, the E6 rerun with per-request records, the native-format agent relabelling and the held-out gate test were run on rented single GPUs (A100 SXM, L40S and RTX 6000 Ada; RunPod) with the scripts in \texttt{gpu\_bundle/} and the repository code unchanged; one bug in the held-out question draw (the exclusion list used prefixed rather than raw question identifiers) was fixed before that run. Several cloud machines were reclaimed by the provider during the runs; every task was rerun to completion from scratch or from its saved partial output, except the two StepSearch runs noted in Appendix~\ref{app:supplement}. Their outputs are released as \texttt{runs\_v5\_gpu/}, and the tables are produced on CPU by
+\begin{verbatim}
+python gpu_bundle/g5_summarize.py --runs RUNS --new RUNS_V5 --out OUT/g5_summary.csv
+python scripts/e6_summary.py RUNS_V5/e6
+python revision_scripts/make_tables_v5_gpu.py --g1 RUNS_V5 --e6 RUNS_V5/e6 \
+       --e6-summary OUT/e6_summary.csv --g3 RUNS_V5 --labels RUNS/labels \
+       --g5 OUT/g5_summary.csv --out OUT/v5_gpu --tables paper/tables
+\end{verbatim}
 
 {\footnotesize
 \setlength{\tabcolsep}{3pt}
@@ -83,7 +91,7 @@ Table~\ref{tab:calibration}; Figure~\ref{fig:calibration} & \texttt{run\_cpu\_an
 Table~\ref{tab:lambda-mu}; Figure~\ref{fig:lambda} & \texttt{run\_cpu\_analyses.py} (s5) & frames, s2 output & 10 s\\
 Tables~\ref{tab:per-dataset}, \ref{tab:leaderboard} (length, EM vs cover) & \texttt{run\_cpu\_analyses.py} (s6) & frames, \texttt{runs/e1} & 11 s\\
 Table~\ref{tab:e3-strat} & \texttt{run\_cpu\_analyses.py} (s7) & \texttt{runs/\{e3,labels\}} & 23 s\\
-Table~\ref{tab:e6} (derived columns, exact permutation test) & \texttt{run\_cpu\_analyses.py} (s8) & repository \texttt{results/e6} summary (rounded rates; per-request records not released) & 19 s\\
+Tables~\ref{tab:e5-2x2}, \ref{tab:e6}, \ref{tab:label-stability}, \ref{tab:agent-relabel} (GPU reruns; bootstrap intervals, exact permutation test) & \texttt{make\_tables\_v5\_gpu.py}, \texttt{g5\_summarize.py}, \texttt{e6\_summary.py} & \texttt{runs\_v5\_gpu/}, \texttt{runs/\{labels,e1\}} & 33 s\\
 Audit templates (180/200/60 rows) & \texttt{run\_cpu\_analyses.py} (s9) & \texttt{runs/\{e1,e5\_goldrm\}} & 5 s\\
 Table~\ref{tab:e4} intervals; \texttt{headline\_}\allowbreak\texttt{numbers.json} & \texttt{summarize\_}\allowbreak\texttt{headlines.py} & \texttt{runs/e4}, s1--s8 outputs & 10 s\\
 Tables~\ref{tab:e3}, \ref{tab:e5} (repository analysis code) & \texttt{reproduce\_v3\_tables.py} (repository \texttt{wts.analysis}) & \texttt{runs/\{e1,e3,e4,}\allowbreak\texttt{e5,e5\_goldrm\}} & 39 s\\

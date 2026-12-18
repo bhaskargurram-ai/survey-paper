@@ -1,0 +1,13 @@
+\begin{table}[tbp]
+\centering\small
+\caption{Label stability (G3). The paper's labels use $m{=}8$ closed-book samples at $T{=}1$; the same 6$\times$500 questions were relabelled with $m{=}16$ samples at $T{=}1.0$ and $T{=}0.7$, using the same cut-offs as shares (\Known{} $\geq 0.75$, unknown $\leq 0.25$). $|K|/|A|/|U|$ are summed over the six datasets; agreement and Cohen's $\kappa$ (three classes) are averaged over datasets (range in brackets). Split-half: $\kappa$ between the first and last 8 of the 16 samples at $T{=}1$, i.e.\ two independent $m{=}8$ labellings.}
+\label{tab:label-stability}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrrrr}
+\toprule
+Reader & $m{=}8$, $T{=}1$ & $m{=}16$, $T{=}1$ & $m{=}16$, $T{=}0.7$ & Agree ($T{=}1$) & $\kappa$ $m8$ vs $m16$, $T{=}1$ & $\kappa$, $T{=}0.7$ & $\kappa$ split-half & $\kappa$ $T0.7$ vs $T1$ \\
+\midrule
+Qwen2.5-7B-It & 535/150/2315 & 518/186/2296 & 565/131/2304 & 0.97 & 0.90 (0.84--0.94) & 0.88 & 0.82 & 0.90 \\
+Llama-3.1-8B-It & 613/316/2071 & 586/366/2048 & 680/289/2031 & 0.95 & 0.88 (0.81--0.92) & 0.81 & 0.74 & 0.86 \\
+\bottomrule
+\end{tabular}}
+\end{table}

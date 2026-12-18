@@ -9,16 +9,20 @@ revision analyses. **Zero human annotators.** No agreement statistic exists. Lab
 `revision_outputs/audits_judged/*_llm_judge.csv` (rubric in `revision_scripts/audit_labels_llm_judge.py`).
 These are LLM-judge labels, not human judgements; the blank human templates remain in `revision_outputs/audits/`.
 
-## GPU tasks — runnable bundle `gpu_bundle/` (README, `run_all.sh`), none run yet
+## GPU tasks — runnable bundle `gpu_bundle/` (README, `run_all.sh`)
+
+Status (18 December 2026): G1, G3, G4 and G5 were run on RunPod (A100 SXM, L40S, RTX 6000 Ada) and are in the paper
+(Tables `tab:e5-2x2`, `tab:label-stability`, `tab:e6`, `tab:agent-relabel`); outputs in `runs_v5_gpu/`, tables from
+`revision_scripts/make_tables_v5_gpu.py`. G6 status is given in its row. G2 and G7 were not run.
 
 | ID | Task | Review item | Script | Estimate |
 |---|---|---|---|---|
-| G1 | Balanced 2×2 abstention study (instruction × policy) on OverSearchQA and gold-removed NQ/PopQA | Major 2 | `g1_abstention_2x2.py` | 3–4 GPU-h per arm |
+| G1 | **Done.** Balanced 2×2 abstention study (instruction × policy) on OverSearchQA and gold-removed NQ/PopQA | Major 2 | `g1_abstention_2x2.py` | 3–4 GPU-h per arm |
 | G2 | Native-retriever check for R1-Searcher and ReSearch (Search-R1 already native); BGE query prefix patched | Major 3 | `g2_native_retriever.py` | index build hours; 0.5–1.5 h per agent |
-| G3 | Label stability, m = 16 at T = 0.7 and 1.0 | Major 4 | `g3_label_stability.py` | 0.5–1 h |
-| G4 | E6 rerun keeping per-request records (exact balanced accuracy, F1, intervals) | Major 7 | `g4_e6_rerun.py` | ~1 h |
-| G5 | Relabel each RL agent with a closed-book prompt in its own trained format; report \|K\|,\|A\|,\|U\| and OSR | Major 3 | `g5_agent_relabel_native_format.py`, `g5_summarize.py` | 5–10 min per agent |
-| G6 | One-time held-out test of the pre-specified learned gate on 3,000 fresh questions (seed 1, disjoint from E1) | Majors 5, 8 | `g6_heldout_questions.py`, CPU `g6_score_heldout.py` (smoke-tested on CPU) | 1–2 h per reader |
+| G3 | **Done.** Label stability, m = 16 at T = 0.7 and 1.0 | Major 4 | `g3_label_stability.py` | 0.5–1 h |
+| G4 | **Done.** E6 rerun keeping per-request records (exact balanced accuracy, F1, intervals) | Major 7 | `g4_e6_rerun.py` | ~1 h |
+| G5 | **Done.** Relabel each RL agent with a closed-book prompt in its own trained format; report \|K\|,\|A\|,\|U\| and OSR | Major 3 | `g5_agent_relabel_native_format.py`, `g5_summarize.py` | 5–10 min per agent |
+| G6 | **Running.** One-time held-out test of the pre-specified learned gate on 3,000 fresh questions (seed 1, disjoint from E1) | Majors 5, 8 | `g6_heldout_questions.py`, CPU `g6_score_heldout.py` (smoke-tested on CPU) | 1–2 h per reader |
 | G7 | Evaluate an efficiency- or abstention-aware agent (AdaSearch, Search-P1, GRACE, AWA-RL) if a checkpoint is released | Major 3 | add an `AgentSpec` (paper App. B.7) | per agent ~1 h |
 
 Estimates come from the repository timing table; none is measured.
