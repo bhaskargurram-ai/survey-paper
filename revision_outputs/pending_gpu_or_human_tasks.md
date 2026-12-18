@@ -33,7 +33,7 @@ Estimates come from the repository timing table; none is measured.
 | H5 | Full-text assessment of the 341 pending candidates | PRISMA | `survey/review_outputs/candidates_pending_fulltext.csv` |
 | H6 | Second coder for taxonomy codes; risk-of-bias appraisal | PRISMA | — |
 | H7 | Licensing decision for OverSearchQA-derived records (CC BY-NC-ND 4.0) | Minor 7 | `DATA_LICENSE.md` |
-| H8 | Publish the draft GitHub release and connect Zenodo for a DOI; then fill the release/DOI fields in App. B.5 | Minor 7 | GitHub → Releases; zenodo.org GitHub integration |
+| H8 | Create the `v5.0` release from branch `v5-revision` (notes in `github_release_notes_v5.md`) after enabling Zenodo's GitHub integration for a DOI; then fill the release/DOI fields in App. B.5 | Minor 7 | GitHub → Releases; zenodo.org |
 | H9 | Report how many LLM pre-filled taxonomy cells were changed — the pre-fill snapshot is not in the repository | Minor 6 | author's own records |
 | H10 | Identify the "Dong & Wang" paper named by the review (not found on arXiv or the web) and add it to Table 4 | Major 6 | — |
 | H11 | Check the Kim (2607.05752) row of Table 4 against the full text (fetch was rate-limited; row is abstract-only) | Major 6 | — |
