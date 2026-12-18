@@ -1,8 +1,8 @@
-# Survey: To Search or Not to Search
+# Survey: Know When to Search
 
-Systematic review + paper sources for **"To Search or Not to Search: A Survey and Unified
-Benchmark of Retrieval and Tool-Call Calibration, from Adaptive RAG to Agentic Search Agents"**
-(target: NeurIPS Datasets & Benchmarks track; arXiv first).
+Systematic review + paper sources for **"Know When to Search: A Survey and Benchmark of
+Search Calibration in Language Models"** (benchmark: SEARCHCAL)
+(author: Bhaskar Gurram, ORCID 0009-0005-2947-102X).
 
 This folder holds the *survey* half of the project: the protocol, the literature
 pipeline, the corpus and the LaTeX paper. The benchmark code (`src/`), Colab
@@ -35,6 +35,28 @@ survey/
 
 Install: `pip install requests pandas matplotlib` (all are preinstalled on Colab).
 Every tool has `--help`. Run commands from `survey/`.
+
+## Review outputs (update search, December 2026)
+
+Files in `review_outputs/` are the lists behind the PRISMA flow in the paper appendix:
+
+| File | Rows | Content |
+|---|---|---|
+| `newly_included_papers.csv` | 306 | Papers newly included after full-text check (with evidence passage) |
+| `fulltext_excluded_papers.csv` | 76 | Full-text exclusions with reason (E1-E5) |
+| `candidates_pending_fulltext.csv` | 341 | Retained at title/abstract stage, full text not yet assessed |
+| `human_audit_sample.csv` | 210 | Blind sample for human labelling (labels not yet filled in) |
+
+`protocol/search_strategy.md` lists the query strings per source. `protocol/PROTOCOL.md` records
+amendments A1-A9 (A9 corrects the screener roster: screener 2 was the author, a human).
+
+Screening used one human (the author) and two language models. Agreement figures measure
+consistency, not accuracy. See the appendix of `paper/main.pdf` for deviations from PRISMA 2020.
+
+## Licence
+
+Code: MIT (`/LICENSE`). Derived data and annotations: CC BY 4.0 (`/DATA_LICENSE.md`).
+Source datasets keep their own licences (see the datasheet appendix).
 
 ## End-to-end workflow
 

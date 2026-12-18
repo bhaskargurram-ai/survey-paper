@@ -5,7 +5,14 @@ Adaptive retrieval, dynamic RAG, RL search agents and tool-use agents all make t
 
 \section*{Limitations}
 
-The review is a structured review, not a PRISMA systematic review: the corpus was curated and coded by the authors, and the counts in this paper depend on that selection. A systematic search screened by two language models retained 519 further candidate records that have not been assessed in full text and are not covered here (Appendix~\ref{app:review}). Taxonomy codes were assigned from titles and abstracts and may miss details given only in the full text. Oracle labels are relative to one reader, one retriever and one corpus, and are estimated from eight samples per question. The benchmark covers open models of 7--8B parameters, English QA, a Wikipedia corpus and greedy decoding; trained agents were run with their released checkpoints and prompts, so differences in output format affect their scores (\S\ref{sec:e1}). The tool-calling study (E6) uses two existing benchmarks and does not execute the tools.
+The review is reported following PRISMA 2020 with deviations, and it is not a fully compliant systematic review: title-and-abstract screening used one human screener (the author) and two language models, the full-text check was done by a language model, and agreement between screeners was low between screeners ($\kappa$ 0.22--0.42), full texts were retrieved only for papers with an arXiv identifier, and no risk-of-bias appraisal or second coder was used. The taxonomy and its statistics describe the 179 coded papers; the search found 306 further eligible papers that are listed but not coded, and 341 candidates that were not assessed in full text (Appendix~\ref{app:review}). Taxonomy codes were assigned from titles and abstracts and may miss details given only in the full text. Oracle labels are relative to one reader, one retriever and one corpus, and are estimated from eight samples per question. The benchmark covers open models of 7--8B parameters, English QA, a Wikipedia corpus and greedy decoding; trained agents were run with their released checkpoints and prompts, so differences in output format affect their scores (\S\ref{sec:e1}). The tool-calling study (E6) uses two existing benchmarks and does not execute the tools.
+
+\section*{Statements and Declarations}
+\textbf{Funding.} The author received no funding and no sponsored compute.\\
+\textbf{Competing interests.} The author declares no competing interests.\\
+\textbf{Data and code availability.} Code, the annotated corpus, results, the lists of newly included, excluded and pending records, the search strategy and the audit sample are at \url{https://github.com/bhaskargurram-ai/survey-paper}. All screening and coding records are included.\\
+\textbf{Use of generative AI.} Language models were used for part of the screening (Appendix~\ref{app:review}) and for coding assistance (writing analysis code and pre-filling taxonomy labels). The author checked the output and takes responsibility for the content.\\
+\textbf{Ethics.} No human participants or personal data were involved.
 
 \section*{Broader Impact}
 
