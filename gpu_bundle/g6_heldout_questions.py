@@ -37,7 +37,7 @@ def fresh_data(cfg, n, seed):
     out = {}
     for ds, exs in orig.items():
         out[ds] = load_qa(ds, split=cfg["data"].get("split"), n=n, seed=seed, cache_dir=cfg["data"].get("cache_dir"),
-                          exclude_ids={e.id for e in exs})
+                          exclude_ids={e.id.split(":", 2)[2] for e in exs})  # load_qa compares raw dataset ids, e.id is "<ds>:<split>:<raw id>"
         assert not ({e.id for e in out[ds]} & {e.id for e in exs})
     return orig, out
 
