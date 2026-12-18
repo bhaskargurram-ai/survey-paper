@@ -1,0 +1,500 @@
+{"id": "musique:dev:dev_2245", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The tallest building in the state where KZAR is located is the One Shell Plaza", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2177", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "San Francisco", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_916", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "German", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1766", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1975", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1671", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thailand", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_419", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1798", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1094", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Army", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2209", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Cabot", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_286", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Britney Spears", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1976", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The President of the United States", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1213", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_725", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Washington, D.C", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2124", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fort Hill's town", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_232", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Alain Lascoux's employer is located in Paris", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1043", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1986", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "musique:dev:dev_2316", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Sea level", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1653", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mao Yushi's birthplace, Yaxing, has been the capital city of Yaxing Coach's headquarters location for a long time", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_901", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Bowie", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1587", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1979", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1193", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rodrigo Duterte", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_936", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Netherlands", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1353", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edinburgh Castle", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1272", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1900-01", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1765", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2018", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_547", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1967", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1187", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Radiansyah", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_313", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Harvard University", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1555", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sir Henry Clinton", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1235", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Atlantic Records", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1953", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Question: The German priest, who wanted to reform the religious denomination now the largest in the US, preached a sermon on Marian devotion soon before his death in which", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1844", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "East", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1085", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_913", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "18th century", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "musique:dev:dev_1137", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ocala", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1939", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1998", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_924", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queen Elizabeth II", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1415", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Woodrow Wilson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2178", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1868", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1977", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "World War II", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_807", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Iran", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1383", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Castle Howard", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1299", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nintendo's limit on games per developer per year on the platform of Yoshi was 10", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_295", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mrs. Smokey", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1827", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "10 days", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_314", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "FDA", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_830", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "306 BC", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_926", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Raytheon", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_485", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "50%", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_128", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_974", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "LeBron James", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_723", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "101-150", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1987", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1989", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_199", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Golden State Warriors", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_695", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Elizabeth Olsen", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2113", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "St. Louis County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1761", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1970", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1747", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1861", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_364", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Question: What is the birth place of the US president with whose election the republican ascendancy of the 1920's began?", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1860", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1990", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1562", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Three times", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_348", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nephalion's mother is unknown", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1631", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Roncalli left the place where Crucifixion's creator died because he was appointed as the Pope", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2127", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "University of Alabama", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_921", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queen Elizabeth II", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_561", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Pole", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_565", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Bublé", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1303", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Navy", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_122", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Northumberland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_460", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The group performing Ask the Fish is The National", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1204", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_205", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "May", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_531", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2006", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2224", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Austria", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_2181", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pennsylvania", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_678", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Season 10", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1785", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1845", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The river by the city sharing a border with Elizabeth Berg's birthplace, which is New Orleans, empties into the Gulf of Mexico", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_685", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "193-196", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1561", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Three times", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1228", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_994", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fort Deposit is located in Houston County, Alabama, and the capital of Alabama is Montgomery", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1556", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sir John Moore", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2394", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Gulf of Mexico", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1687", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mount Hood", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_688", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The dynasty the oldest wooden buildings in China be dated to an example of is the Tang Dynasty", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_262", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "38 games", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "musique:dev:dev_2291", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Princess Margaret", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_436", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sony Music Entertainment", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1465", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Southeast Asia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_12", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "West Ham", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_390", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "San Francisco", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_15", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Red Tree by Shaun Tan won the 2002 CILIP Carnegie Medal", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1268", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1999", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2027", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1987", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_296", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Grace's wife", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1598", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hurt", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_998", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Guido d'Arezzo", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_347", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Germans", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1833", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "NES", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_2248", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "George H.W. Bush", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_223", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Pitt the Younger", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1715", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A. J. Jenkins", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_969", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frances Freeling Broderip's sibling is John Broderip", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1092", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "150,000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_587", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Astrophysics", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "musique:dev:dev_254", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The cast member of Escape from L.A. played a character in The Matrix", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1161", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jay-Z", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1739", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Korea", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1623", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "10 million", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_153", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rajendra Prasad", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2301", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Jackson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_97", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Oxford", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_412", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Chaya Mushka Schneerson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1254", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Genesis had better graphics and sound capabilities compared to the platform of Nightshade", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1755", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1991", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_946", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hennepin County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2349", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beijing-Hankou Railway", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_875", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Barack Obama", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_911", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert De Niro", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_422", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The mascot of the school that owns Goss Stadium at Coleman Field is the Red Raiders", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_940", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "500 mA", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_809", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Minudasht County is located in the western part of the country", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_290", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Luke Spencer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1316", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The owner of the record label of the Please Remember Me performer is not specified in the given information", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_537", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1561", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_728", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "36", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_844", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Avicenna's", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1174", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_651", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Unknown", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2268", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Earthquake", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_653", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "38.3%", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_749", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Disney", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1487", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "South Vietnam", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_24", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tim Dubois was born in the county of St. Tammany", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2095", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1971", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1209", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "José Ramos-Horta", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_447", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David E. Kelley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1662", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thailand", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_2115", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "St. Tammany Parish", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1608", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1.3 million", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1893", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "WAPL is licensed to broadcast to the county seat of WAPL", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2056", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Phoenix", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_95", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The competition is named after the Federation Cup", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1260", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1996", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1365", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1995", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_610", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Newspaper", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1340", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jim Wilson plays for the Pittsburgh Pirates, which is a part of the National League. The All-Star MVP for the National League in 202", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1584", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1978", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1349", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Greyhound buses leave from the Greyhound station in Los Angeles, where the band that recorded the album Never Too Loud formed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_892", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Denver", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_315", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "FDA", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_538", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rafael Nadal", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_649", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Ommatidae is part of the class Insecta", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1830", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100 years", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1186", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bustami's birth country and a second country that had Boris Yeltsin as president after declaring independence", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1610", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beijing", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1380", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Greyhound buses leave from the Greyhound station in Los Angeles, where the performer of Spirit If... was formed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1347", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Las Vegas", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1421", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2004", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2097", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1971", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_786", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Kamen", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_630", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Knicks", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_13", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Riverside County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2114", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Burke County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_804", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Iran", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_664", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1999", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_576", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Car", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_530", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2010", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2261", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_949", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1.1", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1362", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1933", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1936", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sunday", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2028", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1948", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1129", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zhu Qinan was born in the county of Shandong", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1634", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,000 miles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1567", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "13", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2098", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1946", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2130", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "University of Alabama", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2157", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "2016", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1494", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2017", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1355", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edinburgh Castle", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_497", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Gmina Jordanow is in the same county as the city of Jordanow", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_726", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "101-150", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_274", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Big Machine Records", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2172", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "California", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_226", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2016", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1497", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2017", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1691", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mount Hood", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1620", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1.3 million", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_912", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Franklin was born in the administrative territorial entity of England", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1603", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Germany", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1015", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1763", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1008", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "111 votes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1206", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_202", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1676", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1760", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1970", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2318", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "RAR", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_846", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Sunni", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "musique:dev:dev_676", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "September 15, 2006", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1240", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "$50,000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_299", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pulitzer Prize", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1133", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Southwest Florida", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1142", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Grumman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_189", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Albert", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_137", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The river where Long Spruce Generating Station is located is a tributary of the Churchill River", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1171", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jay-Z", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1054", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John D. Rockefeller", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2061", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1983", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_612", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "French Polynesia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1726", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_349", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The mother of Andreogeus' father is not mentioned in the given information", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_542", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "10-12 years", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1927", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Different leagues and cultures", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1017", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1192", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Los Angeles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2120", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "San Diego County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1018", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,200", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_214", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "River Thames", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "musique:dev:dev_82", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Egyptian pantheon", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_89", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Assomada is located in the Republic of Guinea-Bissau", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_879", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "James Woods", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_65", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1960s", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_792", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "451", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1476", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Vietnam", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_655", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "26%", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_515", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The Thuli River flows into the Limpopo River", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "musique:dev:dev_2038", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1948", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_662", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1516", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2370", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "90%", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_270", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The mission for the bank that began to increase their coverage of weaker debts is found in the United States", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1116", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100 miles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_17", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ira Haupt", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1528", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Treaty of Paris", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "musique:dev:dev_528", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2006", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2196", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Veoh's headquarters city ranks 4th among the top five largest urban areas in the state where Getting Away with Murder's performer was formed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1735", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Korea", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_783", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Wayne", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1595", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Golden Gate Bridge", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1772", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1519", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1124", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Eurovision Song Contest", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_621", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Best Actress", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_647", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "180 AD", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_980", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Boston Celtics", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2218", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hurricanes occur in the Atlantic Ocean, which borders the state where Williamsburg, Main Street Station, and another share a track", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_776", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Abraham", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1010", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Randolph Hearst", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2407", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "19th century", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1872", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "July 16", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1016", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,500", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_573", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Chris O'Donnell", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1312", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Special Operations Forces", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_442", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The river flows into the Darling River", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_324", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Joey Lawrence", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1980", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Teak", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2299", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1.2 million", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_711", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The band is The Killers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1998", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Expelled", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1390", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Greyhound buses leave from the Greyhound station in Los Angeles, California", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_80", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The mouth of watercourse for the body of water where Bartram's Covered Bridge is located is the St. Johns River", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1170", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tupac Shakur", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_317", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ben-Hur", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1115", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100 miles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_815", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "IRS-1A", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_860", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_519", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Acquiring MV Macoma", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1244", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question, I will need to know the nationality of the producer of The Wild Women of Chastity Gulch. Once I have that information,", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1981", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hokkien was brought to the country by the Chinese immigrants", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2355", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Afnan al-Khalidi", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_479", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1066", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1257", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Genesis had better graphics and more advanced hardware compared to the platform that plays Sunman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1870", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "October 2", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_760", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "France", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_435", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1772", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_551", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1972", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2240", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1778", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1799", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Yankees", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "musique:dev:dev_1803", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Summit, South Dakota", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1614", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Yongle emperor greeted the envoys of the edict addressed to GDP per person in 2013", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_53", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Banana Island", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2260", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1474", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "CBS", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1709", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Roger Daltrey", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_948", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "One of the members of the music group that performed \"Good Little Girls\" is Miley Cyrus", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_525", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Stanford University", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "musique:dev:dev_1068", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Adam Sandler", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1042", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1999", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_869", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1812", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1982", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1225", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1795", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2 years", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1559", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The monuments were built in 1992", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1039", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gene Wilder", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2179", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "San Francisco Bay Area", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_768", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Justin Trudeau", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_817", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jennifer Jason Leigh", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1535", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frankish", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2232", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1.3 million", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2187", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "3rd", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_852", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Burt Reynolds", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1176", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Richard Stallman", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "musique:dev:dev_276", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1931", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_899", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Bowie", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1356", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edinburgh Castle", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_977", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Springer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2357", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1941", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1285", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Seal", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_713", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York University", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_831", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1316 CE", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_841", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_431", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wealth and success", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2396", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Abraham Lincoln", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1473", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2016", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_972", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "ACM", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "musique:dev:dev_225", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2018", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_76", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fairfield, Connecticut", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1759", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1866", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_238", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100th", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_8", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "TSN", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_698", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gwyneth Paltrow", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_360", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of Abel's Island wrote the 1982 book \"The Mouse and the Motorcycle\" featuring a mouse-dentist", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_77", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Scotland", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1740", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Korea", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1063", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jennifer Aniston", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_577", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Japanese", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1773", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1949", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1506", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Phil McGraw", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_512", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2008", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1475", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The birthplace of John Phan is located in the region of the country containing Mount Can", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_712", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yael Yashar", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1692", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Latin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_481", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1018", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_687", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Romance languages", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_272", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Atlantic Records", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1926", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carlos Barral died in Madrid, while Real Madrid is based in Madrid", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_177", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Patsy Stone", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_487", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1/3", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2348", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Yasyn Khamid was born in the Soviet Union, which is now Russia. After the Soviet president visiting the country of citizenship of Yasyn Kham", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "musique:dev:dev_1683", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mount Hood", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_26", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Scarlet Letter", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1915", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "NBC", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "musique:dev:dev_1434", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "South Vietnam", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1277", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1900-01", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_494", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Bank of England", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1878", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "October 1", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_131", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Walt Disney", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "musique:dev:dev_1629", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1500s", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2125", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "University of Alabama", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1199", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_2342", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "104", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_881", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "2006", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_539", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Donetsk Oblast", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_449", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Katharine Smith Salisbury's mother is the mother of her brother", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2040", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1800s", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1067", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Adam Sandler", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_979", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Springer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1557", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The symbol of the Saints from the headquarters location of Ten High's manufacturer is the \"Saints\" logo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1518", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ohio River", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1442", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Central Highlands", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_6", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marie Louise d'Orléans", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1900", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "San Francisco", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_509", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "SmackDown", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_705", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1553", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Blanton's", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2324", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "32°F", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1613", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100 years", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1265", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1900–01", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_346", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "German", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1160", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kanye West", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_632", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The New York Giants", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1582", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Roncalli left the place of death of The Punishment of Tythus' creator to continue his work and spread the message of peace and love", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_221", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sir Robert Peel", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_434", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "France", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_677", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"The Doug\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1202", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sambas is located in Indonesia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1632", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "He became Pope", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2233", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Daytona Beach", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_321", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The brother of the artist who made Nothin' My Love Can't Fix's album is Dwayne Michael Carter Jr., also known as Lil Wayne", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_861", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The 6th Day", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_240", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100th", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2257", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Woodrow Wilson", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1643", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Roncalli left the city where the creator of Flora died because he was appointed as the new Pope, John XXIII", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_396", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of The Accidental Husband was nominated for the Academy Award for Best Director", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1521", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ohio River", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1029", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Manchester United", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1826", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Xanana Gusmão", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_398", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1950-1953", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_2025", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1918", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_61", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The 1949 election", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1946", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "San Diego County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_151", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rajendra Prasad", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2005", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Expelled", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1150", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "FIFA", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "musique:dev:dev_75", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Westminster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1895", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Boston", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1751", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1970", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2226", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anne Frank", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_161", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Walt Disney", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "musique:dev:dev_2366", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "1939", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1863", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Korea", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1346", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Greyhound buses leave from the Greyhound station in Los Angeles, where the band that recorded the album I'm Alive and on Fire formed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1889", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The language is Old High German", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1869", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to know which league the team that has won the most titles from the competition they give out MVP awards plays for. Can you", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1520", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The body of water by the city that Astronautalis is from empties into the Gulf of Mexico", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1341", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "565 feet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_0", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The spouse of the Green performer is not mentioned in the given information", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1388", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edinburgh Castle", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1714", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Cusack", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_591", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rurouni Kenshin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_521", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "MV Rapana's owner announced it was the process of selling the ship in April 2010", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_832", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Henry VIII", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1086", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Clara Peeters is a citizen of Belgium. According to the United Nations High Commissioner for Refugees (UNHCR), as of 2021", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_540", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dmitry Borisovich was born in the city of Yekaterinburg, which is located in the Ural Mountains region of Russia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1126", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Central Florida", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_187", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2023", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1575", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "To become Pope", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1462", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1986", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1647", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Three parties rule the city", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2035", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "638 AD", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_769", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stephen Harper", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_668", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Moses", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1167", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sahara Desert", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2080", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mario Andretti", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "musique:dev:dev_866", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2008", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2108", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lenoir County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_877", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jennifer Aniston", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2055", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "12", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1720", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beyoncé", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2141", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Forsyth County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2189", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "3rd", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1337", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Peyton Manning", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_72", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Nicole and Natalie album's band is named after Nicole and Natalie", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1922", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1924", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_2162", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1855", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1163", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jay-Z", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_756", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ashkenazi Jews", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1232", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Jackson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_330", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Los Angeles County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1488", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "CBS", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1690", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mount Hood", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_281", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "October 2022", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1052", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Orange River", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2229", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "El Valle is located in Panama, and the Panama Canal connects the Pacific Ocean and the Atlantic Ocean", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1551", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "George S. Patton", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1686", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The US believes that the country where Bodindecha was born helped Japan because of its strategic location and resources", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1956", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Question: Where is the district that the person who wanted to reform and address Bernhard Lichtenberg's religion preached a sermon on Marian devotion before his death located", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_357", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Director of NSA", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_483", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1066", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2283", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "In 2009, the team won the first match in the 1943 Copa del Generalissimo with a series of 10", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1564", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Three times", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1256", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nintendo Entertainment System (NES)", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_878", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Proposition 8", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1645", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Roncalli left the place where Violante's painter died because he was called to Rome", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "musique:dev:dev_387", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1630", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beijing", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1022", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_501", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Luger", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1724", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1003", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Vladimir Putin", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1696", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mount Hood", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_773", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stephen Harper", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2338", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Catherine Tate", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1391", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2011", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_645", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Bourne Betrayal", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1672", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thailand", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1492", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Columbia Records", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_451", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Burt Ward", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2403", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1992", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cairo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2253", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1.3 million", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_559", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rudolph the red-nosed reindeer lives in the North Pole", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1959", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Question: The German priest, who wanted Jean Hengen's religious denomination to reform, preached a sermon on Marian devotion a month before his death in what German", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_271", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vítor Constâncio", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1533", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2018", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1253", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Genesis had better graphics and sound capabilities compared to the platform that plays Drac's Night Out", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_138", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kamchatka River", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_423", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1954", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1143", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Princess Mia Thermopolis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_500", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Luger", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_432", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The assets were seized", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2205", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Amerigo Vespucci", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1734", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1923", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1992", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1550", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The form of the language that the last name Sylvester comes from is Latin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_703", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2004", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_320", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Godfather", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_614", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "San Mateo County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1693", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mount Hood", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1680", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1940", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1625", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,000 square miles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2387", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Conscription was introduced in the United States during World War II", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_560", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_264", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lucian Freud", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_93", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "University of Cambridge", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_933", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Theodore Roosevelt Jr", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1604", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "10 days", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_57", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dane County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_716", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Discovery of atomic number", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1910", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Little Rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1424", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1997", "cb_greedy_correct": false, "consistency": 0.125}

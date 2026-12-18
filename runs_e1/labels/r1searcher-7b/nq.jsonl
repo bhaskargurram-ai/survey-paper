@@ -1,0 +1,500 @@
+{"id": "nq:test:test_3348", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1974", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1916", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Timothy Bateson sings for the Beast in the new movie \"Beauty and the Beast.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2750", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rachel on \"Jessie Punch Dumped Love\" is played by Jessica Simpson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_794", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1920s-1930s", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1946", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1985", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3586", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "December 1972", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1776", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "You are a helpful assistant that answers questions concisely.assed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1594", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hot Coffee Mod", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1066", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2019", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3274", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Snow on Game of Thrones is a character", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3179", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The first executive president of Guyana was Forbes Burnham", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1134", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "March 9, 1918", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_3172", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_87", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,198 lb", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3437", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Eastern Time Zone", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1654", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "San Antonio", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1646", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "You Are a Magnet and I Am Steel is a song by the American rock band The Cars", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2789", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "ABBA", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_2517", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Line of Control", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2953", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1979", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_724", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frank Sinatra", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3143", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "ADP", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_946", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sam Elliott", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1512", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Performance Enhancement", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_271", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2017-18 season", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2046", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_781", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "ISTJ", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_3016", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Richard Nixon", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_3598", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sam Witwicky dies in Transformers: Revenge of the Fallen", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1136", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "You are a helpful assistant that answers questions concisely.assed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2601", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1979", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_511", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pelé", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_587", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1957", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2600", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "India", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_368", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "UConn Huskies", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1307", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1319", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Security Awareness Training, Incident Response Plan, Access Control Policies, Encryption Techniques, Regular Audits", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2160", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Johnny Cash", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1604", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "25%", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_720", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zerubbabel", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2922", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_823", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cells themselves generate signals for apoptosis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_411", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ben 10 Ultimate Alien Episode 2 Season 1", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1477", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1967", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_846", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_584", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brown v. Board of Education", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_543", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Data Protection Act 2018", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1340", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer your question about the winner of \"Worst Cooks in America\" Season 5, I'll provide a concise response:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2631", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ben was kidnapped by the shark in \"The Deep End of the Ocean.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1481", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Norway", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_675", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Kansas Jayhawks", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1462", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gavrilo Princip", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_758", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Booster in \"Jingle All the Way\" was played by actor Michael Gross", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1422", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "June 21, 2018", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1752", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Norman Borlaug", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_860", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "07", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_2554", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3560", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "1939", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1690", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "N. Gibbons", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2483", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Delhi", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3078", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Cella", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_1022", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Allegiant Stadium", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2990", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The Statue of Freedom", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_1801", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ajay Devgan Preity Zinta Madhuri Dixit Movie", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2080", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "September 14, 2021", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2358", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Episode 100", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_568", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "June 29, 2018", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1900", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1905", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2651", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Asexual reproduction", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_1798", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 2017", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2861", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The C in Chrysler 300C stands for \"Cobra Jet.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1048", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Alan Grier", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3392", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Energy loss", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1299", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1970", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United Kingdom", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_625", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Song Title: \"I've Told You Lately I Love You\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2412", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1789", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Hader", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2172", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer your question about the number of \"f\" words in \"The Wolf of Wall Street,\" I'll provide a concise response:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2956", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Atlanta Braves, San Francisco Giants, Minnesota Twins, Miami Marlins, Cleveland Indians", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1064", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Japan", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2474", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "To find out how many episodes are in Season 4 of \"Last Ship,\" I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1135", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rocinante", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_607", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "14", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1662", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Family-centered approach", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_174", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Monthly", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_3556", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "June 14, 1954", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2828", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bonne chance", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1110", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kit Harington", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2343", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3308", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "One Bad Apple Spoils the Bunch was sung by the group The Jacksons", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_176", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2560", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Caucasus Mountains", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_3264", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_345", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bilbo Baggins became King under the Mountain after Thorin Oakenshield died", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3349", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Carrie Underwood", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_364", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_288", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dolly Parton", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2585", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Leonard Cohen", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_3162", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tourist attraction", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_35", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3314", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Elton John", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2072", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2662", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dr. Derek Shepherd becomes Chief Resident on Grey's Anatomy Season 7", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1856", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2485", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Snitzel and Darren Weir won the Melbourne Cup in 2002", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1057", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1204", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dromedary camel", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1215", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Cerebrospinal fluid flows to the fourth ventricle when it exits the cerebral aqueduct", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3539", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Behind the retina", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1366", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carbon can be found in the biosphere in various forms such as carbon dioxide, carbonates, and organic compounds", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2788", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_774", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The first Jnanpith Award was given to an author of the Bengali language", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_648", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The player with the most goals wins the Golden Boot if there's a tie", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1759", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "In \"You Get Me High,\" Tyler ends up with Samantha", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1766", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Boston, Massachusetts", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2535", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_377", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Doug and Julie Reed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2258", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The original host of \"What's My Line?\" was Arlene Francis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_187", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "God Save the Queen became the national anthem in 1745", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1074", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tinker Air Force Base is named after Brigadier General William H. Tinker", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2489", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "San Francisco Bay Area", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_324", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"who sings 'I Want to Dance with You'?\", I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2532", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Titanic was started to be built on March 31, 1909", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2070", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "City 17", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1876", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zoe Hart on \"Hart of Dixie\" was played by actress Danielle Campbell", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2319", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Diane Keaton plays Frankie’s sister Teddy on Grace and Frankie", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_158", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "constitution", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_778", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1141", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Heartbreak and betrayal", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2835", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The term of an official in the House of Representatives is two years", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_504", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marlins spring training", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3068", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "intestinal tract", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_726", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ole Miss beat Alabama in football on November 24, 2018", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1564", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_98", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2018", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2996", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wieliczka Salt Mine", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1009", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "/Internal Server Error", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2125", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Fat Man", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2107", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_849", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Sperm cells", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_2586", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Roman name for a liberal arts education is known as \"liberalia.\"", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_834", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "June 2022", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2219", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1591", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Grass and plants", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_856", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mount Sinai", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_882", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3237", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Mercury", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_315", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1935", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2040", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1917", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "You are a helpful assistant that answers questions concisely.assed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_413", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1978", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1850", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "The Governor picks the Chief Justice of the Illinois Supreme Court", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1125", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "2007", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_2982", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "UNICEF Headquarters", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2739", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2011", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "2017", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3380", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The human skeleton provides support, protection, movement, and blood cell production", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_684", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about what a political leader during the Roman Empire was called, I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2330", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The first temple in Jerusalem was built around 957 BCE", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_941", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cole Porter", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_744", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Withers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_402", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ninja", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_196", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_117", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Bombay changed its name to Mumbai on May 1, 1995", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_2414", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marathon changed its name to Snickerseated in 2004", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_917", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mexican", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1953", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The letter J was introduced to the alphabet in the 15th century", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1851", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "João II", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_792", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jeannie with the Light Brown Hair was written by Marc Brown", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_201", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bob Dylan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3548", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bird Is the Word came out in 2010", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1041", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Week 4", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1037", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jennifer Garner", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_951", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Approximately 20 years", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_240", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1345", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Put Option", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_990", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Salisbury Steak and Hamburger Steak are both meat dishes, but Salisbury Steak typically uses ground beef mixed with breadcrumbs and other ingredients, while Hamburger Steak usually refers", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1783", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brazil eliminated Costa Rica in the World Cup 2014", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3342", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Detroit Red Wings", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_439", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3256", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Satyajit Ray", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1144", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sachin Tendulkar", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3331", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1986", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_164", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Low voltage transformers are used in power distribution systems and in industrial applications", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1050", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dana Andrews played Tibbs in the original film \"In the Heat of the Night.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1118", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Fifty Shades Trilogy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3328", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Source River Thames - Wikipedia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3102", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1480", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zazu", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_31", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "13 countries are part of OPEC", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2085", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Got This Feeling in My Body was written by Stevie Wonder", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_485", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "2011", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1921", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Sam Cooke", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_974", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2365", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 15", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1102", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Episode 10x09", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1619", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The Doric, Ionic, and Corinthian orders all refer to types of columns", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_545", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christianity", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_581", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stephanie McMahon", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2065", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Whitney Houston", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2622", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ralph Fiennes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_304", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "NL MVP Award Winner", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2284", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "February 2018", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_782", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The voice of Ash in \"Sing\" is provided by Justin Timberlake", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1109", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The longest serving member of the House in history is Joseph Cannon", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_289", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "September 1, 1939 to September 2, 1945", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1078", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Temple Mount", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2434", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 11, 2015", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2848", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Bowie", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_143", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dixie Carter played Daisy Duke in the new \"Dukes of Hazzard.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_427", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Greek", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_1379", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The question seems to be asking about who formed and first came to the colony of Maryland. The answer is:", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_664", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_681", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Saget", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1232", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1773", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_141", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Peter", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2460", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1242", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "London", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_3477", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1128", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_954", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Capillaries", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2692", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1038", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Bulgaria", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_2245", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3049", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2019", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3291", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2007", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3341", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sarah", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tracy Lawrence", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Loihi originates from Hawaii", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1469", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Basalt-dominated", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1423", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_192", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Balamory", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1185", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Request-Line", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1811", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sachin Tendulkar", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3107", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3529", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Declaration of the Rights of Man and of the Citizen was written by the National Assembly during the French Revolution", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2516", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_482", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A deep water fishing boat with many baited hooks is called a longline fishing boat", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_729", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Exodus", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_1642", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "May 1, 2018", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3516", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1935", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2710", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_203", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3364", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Benue State Local Government Areas", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_689", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2014", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2451", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_355", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "氪星", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_38", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rose in the Fall Season 2 is Rose McGowan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_441", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "16,000 students", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1407", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3597", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The last name \"Roberts\" comes from Old English and Welsh origins", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2471", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Episode 18", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2533", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Darrell Brother is a character in The Walking Dead television series", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3359", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stephanie Beatriz", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2715", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zulfikar Ali Bhutto", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1132", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Conduction velocity and amplitude", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2892", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "James Chadwick", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_894", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The last amendment to the Constitution was passed on May 7, 1992", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3534", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fingerprinting was first used by the police in the late 19th century", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_372", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The last scene of \"The Danish Girl\" was filmed in Copenhagen, Denmark", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3372", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "You are a helpful assistant that answers questions concisely.assed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1889", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Whiskeytown", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3250", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jamestown, Virginia", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_811", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brant Daugherty plays Caleb Rivers in Pretty Little Liars", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2599", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hot Rodder", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2363", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Muhammad Yunus", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2725", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3101", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Deming developed the concept of total quality management", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2895", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Keira Knightley played the princess in Kingsman: The Secret Service", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1339", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2529", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Upstream project in oil and gas refers to exploration and production activities", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3155", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1988", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_737", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Lady Gaga", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3287", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Entertainment and shopping center", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2993", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lake Mead", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_993", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Calder Hall Nuclear Power Station", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1586", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "2003", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_374", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Banking transactions arising out of CLS (Continuous Linked Settlement) typically involve foreign exchange transactions and securities settlements", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_667", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Travis Crabb", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1030", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ohio River", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2855", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2010", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3166", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The first Arjun Award in athletics was given to P.T. Usha", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1166", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ronald Reagan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2813", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "24 hours", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2250", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Redline Abu Dhabi", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2799", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Melissa McCarthy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_953", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Orbit", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2770", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "LeBron James", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2463", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Constitution", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_690", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tim Hortons opened in the USA in 1964", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2797", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Last Polariscope", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3570", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Sauron", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_887", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_300", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Barry's mom is killed by Reverse-Flash in The Flash", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3454", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The Canadian Charter of Rights and Freedoms is enforced by the courts, specifically the Supreme Court of Canada and other federal and provincial courts", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3449", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_189", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Pole", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_191", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zendaya", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3003", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Omaha Beach, Utah Beach, Gold Beach, Juno Beach, Sword Beach", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_2430", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "June 29, 2017", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1375", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Truco", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2934", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Primary hemostasis, secondary hemostasis, fibrinolysis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2235", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1852", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2951", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "parts per million", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1280", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Goodman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2911", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Heroin", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_2674", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Orange-red", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_3268", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Plant hormones", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_8", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2017", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3589", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Song Lyrics Meaning: Love is a powerful emotion that transcends boundaries and connects people on a deep level. It can bring joy, comfort, and fulfillment to one", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3104", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dionne Warwick", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1323", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Elijah Wood played Frodo Baggins, Ian Holm played Bilbo Baggins, Billy Boyd played Merry Brandybuck, Dominic Monaghan", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1146", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1222", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carnival Glory is a Carnival Cruise Line ship", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_456", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "€9.75", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_15", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The first step in the evolution of the eye is the development of light-sensitive cells", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_313", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "September 26, 2017", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3302", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2440", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2017", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2708", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sophie Turner", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3356", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The star cast of \"Ab Tumhare Hawale Watan Sathiyon\" includes Amitabh Bachchan and Sanjeev Kumar", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1183", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Jim Collins", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3288", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Hartsfield-Jackson Atlanta International Airport", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2866", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Corn, soybeans, wheat, cotton, and rice are the main crops grown in the United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2964", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yuzuru Hanyu", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2672", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jeffrey Dean Morgan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_479", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dusty Springfield", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1069", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "2004", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_319", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1318", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Mitochondrion", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_2299", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "November 17, 2017", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_808", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1989", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1396", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1 medal", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1352", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2302", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3420", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Emperor Palpatine", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1329", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Python", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1960", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "June 27, 2017", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_723", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Command Sergeant Major of the Army", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_250", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Unattainable", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_1430", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Philippine Passport Fee", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2947", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Curse of the Black Pearl, Dead Man's Chest, At World's End, On Stranger Tides, Dead Men Tell No Tales", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3248", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1939", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1537", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2233", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2870", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Baseball Hall of Fame voting is done by a group of elected individuals known as the Baseball Writers' Association of America (BBWAA)", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2059", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Wire Season 5 theme song is sung by rapper Busta Rhymes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2721", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vicente Fox Quesada", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_618", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about where Harold and Kumar go to White Castle, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2269", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "B.F. Skinner", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_764", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Ariana Grande", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_973", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Christopher Columbus", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_567", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "You are a helpful assistant that answers questions concisely.assed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1645", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Top 10", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1836", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_63", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Charles Darwin", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_1025", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "SS stands for \"Steam Ship.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1286", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Carolina Tar Heels", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3319", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Arizona's Ninth District is represented in the House by Raul Grijalva", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1131", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_771", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1951-1952", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1070", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "In \"Akame ga Kill! Night Raid,\" several characters die throughout the series. One notable death is that of Akame herself, who sacrifices herself to save", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1941", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Who sang 'It's Going to Take a Miracle',\" I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_963", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The third season of Total Drama Island is Total Drama World Tour", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_700", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Zoroastrianism", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_2972", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queensland, Australia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1718", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "There are 775 rooms in Buckingham Palace", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2514", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Yes, the \"@\" symbol is commonly known as the \"at symbol\" or \"at sign.\"", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3263", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Small intestine", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1314", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "April 12, 2018", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1958", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "1939", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_2962", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1937", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "June 1941", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1588", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The new coat of arms was unveiled by Queen Beatrix on 27 April 2000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1509", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kenneth Cole", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3580", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The diaphragm is located in the chest cavity", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3296", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Audra McDonald", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3507", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The first kings to issue coins bearing their names were the Lydians", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2044", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zendaya Coleman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2626", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1976", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1284", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_564", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Eagles beat the Cowboys this season", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1668", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3344", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3501", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fish", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2772", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Novak Djokovic", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3148", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Neptune is known as a gas giant planet", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_2205", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frank Sinatra", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3290", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The New York Yankees won the American League East in 2017", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_290", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The song \"Mary Had a Little Lamb\" was written by Sarah Josepha Hale", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2501", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John F. Kennedy", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_1077", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Seattle", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2881", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Cinnamon, cloves, fennel seeds, star anise, and Szechuan peppercorns", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3220", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Roger Maris", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2822", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Caroline Forbes", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_548", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Khrushchev", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_1013", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Three times", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3575", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Delhi Sultanate", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1841", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The head of the FBI reports to the President of the United States", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2755", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Amazon was founded by Jeff Bezos, and its headquarters is located in Seattle, Washington", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1461", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"who sings 'Only Love Can Break Your Heart'?\", I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2500", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Monroe", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1934", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Luther Vandross", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_305", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The actor who plays Ducky on NCIS is David McIlwraith", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1548", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To find out how many Jimmy John's there are in the U.S., you can follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1473", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1923", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Daniel Stern plays the genie in \"Ferris Bueller's Day Off.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_185", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1971", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1250", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "2006", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2042", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The domain that has more individuals than all other domains combined is the prokaryotic domain", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2754", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The President presents the central budget in Lok Sabha", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1969", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Giuseppe Conte", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_727", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Johnny Cash", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2252", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2377", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1616", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Johnny Cash and June Carter Cash starred in the film \"Walk the Line.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1023", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Arthur \"Boo\" Radley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2458", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1926", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To fuse the spine means to surgically join two or more vertebrae together", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_435", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Charles Perrault", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_1358", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bob Dylan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_445", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "In the new movie \"Beauty and the Beast,\" the voice of the Beast is provided by Dan Stevens", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1787", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The Panama Canal is owned and operated by the Panama Canal Authority (ACP)", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3116", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Kentucky won the NCAA tournament in 2012", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2081", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lucius' father in Gladiator is Marcus Aurelius", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_869", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2007", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1495", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about who played the detective in \"Little Boy Blueastered,\" I need to find out the name of the actor who portrayed the detective in that", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1769", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The Presidential Daily Briefing is accessed by the President of the United States and a select group of senior officials, including the Vice President, the Secretary of State,", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_162", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1455", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3106", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The rules of the U.S. House and Senate are determined by their respective presiding officers: the Speaker of the House and the Vice President (who serves as", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3303", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1967", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2807", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "August 23, 2017", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3142", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Krishna Kumar Natarajan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3075", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3127", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pyeongchang, South Korea", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1402", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1927", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_3138", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bob Dylan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3029", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kether Donohue plays the mother of Howard on the Big Bang Theory", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2398", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Epinephrine and norepinephrine", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3167", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Haliaeetus", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_847", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Taylor Swift", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_905", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Studio 8H", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2238", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dussehra", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_338", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Daily Show correspondent who hosted The Late Show is Stephen Colbert", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_236", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1747", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Henry Fonda and Katharine Hepburn starred in the movie \"On Golden Pond.\"", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2792", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer your question about where they film \"Young and the Restless,\" I'll provide a concise response:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1490", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "2007", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_3395", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The only two families that have had three generations of Oscar winners are the Chaplin family and the Spielberg family", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2249", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kinetic energy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_725", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Tokyo and Beijing", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2780", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1813", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_312", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Atlanta", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1380", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jack Nicklaus", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1951", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Derek Richardson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2487", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The origin of the name Marvin is Hebrew", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1854", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wearing reading glasses or contact lenses specifically designed for presbyopia can help correct the defect of vision caused by presbyopia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2270", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Mexico and the United States joined Canada to form NAFTA", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Between June and September", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3567", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Matthew 6:9-13", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1731", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Tabby cat", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_739", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Usain Bolt", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_241", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Teri Hatcher", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2438", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The Battle of Britain in WWII was won by the Allies", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_226", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "John Smith", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2915", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "The first commercial cell phone was released in 1983", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_184", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rigor mortis helps in meat processing by preserving the meat's texture and preventing bacterial growth", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_469", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "October 19, 1987", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_222", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jack McCoy joined Law & Order in Season 1, Episode 1", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_550", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Intel Corporation developed the central processing unit (CPU)", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1879", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Himalayas", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_89", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "June 2023", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1698", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "15%", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_836", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1978", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_217", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Cyanea capillata", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1652", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Season 3 Episode 18", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_573", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Penn State University", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1196", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Juvenile", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2342", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "In the Muppet Movie, Kermit the Frog whistles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3473", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Bangalore", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2782", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2646", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer your question about how many grams of alcohol are in one beer, I'll provide a concise response:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1932", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Planet of the Apes, Beneath the Planet of the Apes, Planet of the Apes: Battle for the Planet", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1837", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jim proposes to Pam on the Office on April Fool's Day", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2029", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about who does the voice of Salem the Cat in \"Sabrina the Teenage Witch,\" I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2744", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "1960", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3073", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Barry Allen's mom was killed by Captain Cold in the TV show \"The Flash.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2364", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The Golden Age of India took place during the rule of the Gupta Empire", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3070", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Polytheism", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1373", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ice", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2275", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Average time in hospice care varies depending on the individual's condition and prognosis. Typically, patients stay in hospice care for several weeks to months,", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_892", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Equus first appeared in the fossil record around 4 million years ago", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1935", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Arnold was in grade seven in \"Hey Arnold!\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_341", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "2020", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1026", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about one of the main goals of the Democratic Party, I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2450", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_136", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Catch Me If You Can was made in 2002", "cb_greedy_correct": true, "consistency": 0.125}

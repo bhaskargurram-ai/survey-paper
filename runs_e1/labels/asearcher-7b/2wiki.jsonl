@@ -1,0 +1,500 @@
+{"id": "2wiki:dev:dev_11275", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_2247", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Back To Bosnia", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "2wiki:dev:dev_1452", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Sister Act", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_617", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Min Kone Er Uskyldig is a Danish film directed by Susanne Bier. The spouse of Susanne Bier is Lars Munch-Peters", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5816", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Elisabeth of Nassau", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4706", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Condannato A Nozze", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_10410", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lady Mary Berkeley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8572", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Golmaal Again", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_11409", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Sankat City", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_2668", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Giuseppe Frezzolini's child-in-law is his son-in-law or daughter-in-law", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11980", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queen Isabella II of Spain", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7088", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Mauro Massironi", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_5942", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will need to identify the performer of the song \"Hard Feelings/Loveless\" and then find their birthplace. Let me", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10911", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Harzgerode", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_6822", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will first identify the director of the film \"Frozen Assets\" and then find their place of birth", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2697", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Cloud Dancer", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_3560", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Turks In Space", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_1153", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Poland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5429", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Devil In The Flesh 2", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_3485", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1774", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_4607", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will need to identify the composer of the song \"By The Beautiful Sea\" and then research their birthplace. Let me do that", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_6388", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "And The Violins Stopped Playing", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "2wiki:dev:dev_9875", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Heart attack", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4866", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tlaloc", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3721", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lovely Rita", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_1182", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Cross of Love", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_8071", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Lawrence S. Margolis", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_4881", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_1927", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The Storyteller Of Venice", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_12171", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Louis XII of France", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_109", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stockholm", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_9346", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Austrian", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_8467", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Last Days of Pompeii", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_5584", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The Fog Of War", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_8513", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7670", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "La Desconocida", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_5650", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United Kingdom", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_6821", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Heart attack", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_8570", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Something Like Happiness", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_10170", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12364", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Varakatnam", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_7104", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_10043", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Oh, Grandmother'S Dead", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_8412", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to identify the performer of the song \"An Easier Affair\" and then find out where they died. Let me do", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11890", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Where does the director of film Le Pont Du Nord work at?\", I need to identify the director of the film and then find out where", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5044", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Elisabeth Raiser's paternal grandfather is Joseph Raiser", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3322", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1437", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_6213", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "The King On Main Street", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_3945", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "But I'm a Cheerleader", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_5140", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Tillers Of The Soil", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_10875", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The Palace Of Angels", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_7107", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will need to identify the director of the film \"The Air Pirates\" and then find out where they were born. Let me do", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8790", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "John Curtiss Underwood", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_11559", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1968", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2834", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The First Day Of Freedom", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_6496", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "James Kennedy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8802", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_2901", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The Stranger's Return", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_11811", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Love Is On The Air", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_12472", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Germany", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_7934", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Japan", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_10153", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_4339", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Baha Al-Dawla's father died in Damascus", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5250", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "A Nice Neighbor", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_2096", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "You are a helpful assistant that answers questions concisely.assed", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_2880", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "English", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_11605", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Landing At Low Tide", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_8835", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_10896", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Pesadilla Para Un Rico", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_12506", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Log Kya Kahenge", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_10109", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The Story Of Three Loves", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_6493", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Mary Lou Marzian", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_7664", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Portuguese", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_5222", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5718", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Uzbekistan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1039", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The Night The Prowler", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_1602", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The Story of Dr. Wassell", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_11063", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_8246", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Grammy Award", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_5430", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to identify the director of the film \"Strange Boarders\" and then find their place of birth. Let me do that now", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3389", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "New York City", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_3905", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_1719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Ugly Ones", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_3382", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Norway", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10847", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "You are a helpful assistant that answers questions concisely.assed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3650", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_4695", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12161", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Muirchertach Nár Mac Guairi's paternal grandfather is Niall Glúndub", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_222", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will first identify the director of the film \"Aurora (2018 Film)\" and then find their place of birth", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11356", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "A New Breed Of Female", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_9944", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Polish", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_2882", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "The Millionaire's Double", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_9383", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edward III", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3474", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ferdinand I of Castile", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11363", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The Raindrop", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_5258", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1925", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_11584", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1945", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8270", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to know the name of Henry Petre's wife and then research her place of birth. However, I don't have that", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10429", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Avalalpam Vaikippoyi", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_1022", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dortmund", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11494", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will need to identify the director of the film \"Torrents of Spring\" and then find out where they were born. Let me", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11249", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The Raggedy Rawney", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_10393", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The Princess On Broadway", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_9044", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gerald Fitzgerald, 17th Earl of Kildare", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10106", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Bati Del Wambara's father is from Senegal", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2709", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Le Paria", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_6593", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Norberto Bravo", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_1855", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Alias Billy The Kid", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_3606", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thailand", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_6974", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_8886", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Perween Warsi", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_8278", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Blind Man's Eyes", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_10695", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frank Sinatra", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8481", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_2642", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Australia", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_7229", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Trade Winds (Film)", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_983", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will search for the director of the film \"Driftwood (2006 Film)\" and then find out where they were", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_343", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_5645", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Aboud Omar", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_7030", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Frankenstein And The Monster From Hell", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_3106", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Harvard Law School", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9342", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Commando Leopard", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_2183", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Racing Romance", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_6442", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Marcus Browne", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_8874", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1965", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4447", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Frank Kühne", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "2wiki:dev:dev_7452", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2518", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kiril Makedonski", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "2wiki:dev:dev_2728", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1513", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3720", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Carter Lee", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1629", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3434", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_6830", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_654", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "All The Sins Of The Earth", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_2543", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Taste Of Cherry", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_3370", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Blue Is The Warmest Colour", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_1567", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Where was the director of film Drömsemester born?\", I need to identify the director of the film \"Drömsemester\" and then", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11415", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "You are a helpful assistant that answers questions concisely.assed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8458", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_6547", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_1829", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Marock", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_7047", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Belgium", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_10798", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Grammy Award", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_647", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Isabella of Portugal", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7183", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to know the name of Áine Furey's father and then find his place of birth. However, the information provided", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11002", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Man Under Cover", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_206", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to identify the performer of the song \"Down Ass Bitch\" and then find their place of birth. Let's proceed step", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_478", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Red Sparrow", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_3881", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4184", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1745", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9558", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Unknown", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3264", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hollywood Cemetery", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2913", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Gambling On The High Seas", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_8375", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_529", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Step 1: Identify the subject of the question, which is the place of burial of Neith (Wife Of Pepi II)'s husband", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_12346", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Matula", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_6510", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paris", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_5460", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "James VI of Scotland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7427", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_11335", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_1949", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marguerite Norris's father died in a hospital", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2233", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "George Nevill", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5616", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Hell's Crossroads", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_7460", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Vi Har Det Jo Dejligt", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "2wiki:dev:dev_11813", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Rising Low", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_8793", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Netherlands", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_138", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Where was the director of film Age-Old Friends born?\", I need to identify the director of the film \"Age-Old Friends\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3616", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Provence", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10970", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pyotr Karatygin's sibling-in-law is Nikolai Stepanovich Mityushov", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4580", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The White Buffalo", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_5864", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Spirit of the Beehive", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_11947", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Duke Frederick I of Holstein", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_371", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Rhythm And Weep", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_3267", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Texas", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10198", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1844", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1863", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Mazdoor", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_10838", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1525", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7311", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Princess Calixta of Lippe is the daughter of Prince Wilhelm of Lippe and Princess Marie of Hesse. Therefore, her mother-in-law would", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10083", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frederick II, Duke of Schleswig-Holstein-Sonderburg-Glücksburg", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8922", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will need to identify the director of the film \"The Obsessed of Catulle\" and then research where that director passed away", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10956", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_10630", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Italy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_943", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Tom Mix In Arabia", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_10248", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "English", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_2494", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Chinese", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_3627", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Valence, France", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4966", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Where was the director of film The Girl From Fano born?\", I need to identify the director of the film and then find their place", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_348", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_1009", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frederick William IV of Prussia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8122", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "L'Assiette Au Beurre", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_8294", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_8798", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ferdinand I of Naples", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10008", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will first identify the director of the film \"Undiscovered\" and then find their place of birth", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10150", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Albania", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_6064", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Marriage Playground", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_9107", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1938", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8905", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Un Uomo Ritorna", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_3798", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Germany", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11454", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "A Woman's Man", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4363", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Dying God", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_9353", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "The Aryan", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_12304", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thuringia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10484", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_5337", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Kizhakke Varum Paattu", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_10926", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ontari (Film)", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_3321", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Robert De Vere, Duke of Ireland", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_402", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Heart attack", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2151", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_8849", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Conall Mac Comgaill's father died in 1178", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_777", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Where did the director of film Mary Jane's Pa die?\", I will need to identify the director of the film \"Mary Jane's Pa", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_6438", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Louise Lindh's father was born in Sweden", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1070", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1801-03-18", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2916", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_331", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "A Dream Or Two Ago", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_2138", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Satan's Cheerleaders", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_8187", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Shiban's paternal grandmother is not mentioned in the given text", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12268", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "American", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_2715", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "When The Legends Die", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_9310", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Madras", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2698", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Sirivantha", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_5274", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "American", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_6787", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_12518", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Isabella I of Castile", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_194", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Where was the director of film At The End Of The Tunnel born?\", I need to identify the director of this film and then find their", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2288", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "United Kingdom", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "2wiki:dev:dev_6692", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1948", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1115", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_926", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Saulo Torón Navarro", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_11828", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The Battle of El Alamein (Film)", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_11488", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8668", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wenceslaus I of Bohemia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1832", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1948", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8301", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Grace Frankland's husband works at the Royal Bank of Scotland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2552", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Free Hand For A Tough Cop", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_4734", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The King Of England Will Not Pay", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_5500", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dresden", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7220", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Murad I was born in Edirne, which is now in modern-day Turkey", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_3673", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Iran", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_6949", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1962", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1387", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will first identify the director of the film \"Goodbye, Franziska (1941 Film)\" and then research the place", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4779", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_11543", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ögedei Khan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12523", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Chae Rim", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_2047", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "24/7: The Passion Of Life", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_263", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Alien Origin", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_5411", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "A Thief In The Dark", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_5444", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_2861", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_9277", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "India", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4817", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "University of Southern California", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12421", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Adventures Of A Taxi Driver", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_10563", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to identify the director of the film \"A Perfect Ending\" and then find out where they were born. Let me do that", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8277", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will need to identify the director of the film \"Nothing To Declare\" and then find out where they were born. Let me do", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_961", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Theophanu", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_1786", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Suicide", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1013", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Germany", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4032", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Spurius Lucretius Tricipitinus had a child-in-law named Tiberius Sempronius Gracchus", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11159", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Angels With Broken Wings", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_4088", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kentucky", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_7187", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Teofila Zofia Sobieska's father died in Warsaw", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9023", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Dreamville Presents: Revenge", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_9836", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Down Three Dark Streets", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_10212", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_1974", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tharrawaddy Min is the son of King Thado Minye Thein, who was the brother of King Thado Minye Thein. Therefore,", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5845", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Before The Bat's Flight Is Done", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "2wiki:dev:dev_5879", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bermudo I of Asturias was the son of Alfonso III of Asturias and his wife, Urraca of Castile. Al", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11039", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Stockholm", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_11447", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "American", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_6304", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "James Drummond, 1st Viscount Strathmore and Kinghorne", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3410", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Norway", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_10060", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Fire Over England", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_294", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Ireland", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_9233", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Look Both Ways", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_9497", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "University of California, Los Angeles (UCLA)", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7899", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The Secret Of Mountain Lake", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_1608", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fast Five", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "2wiki:dev:dev_8846", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Lady Margaret Douglas", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8157", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to identify the director of the film \"Clegg\" and then find out where that director died. Let's break it down", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10552", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_5472", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will need to identify the performer of the song \"Comin' Out Strong\" and then research their birthplace. Let me do", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12172", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_5199", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Poola Rangadu", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_10270", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Hungarian", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12107", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Charles II, Elector Palatine", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_6948", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lady Frances Cavendish", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1840", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "National Film Institute, Mumbai", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10717", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "American", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_9394", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Earl Valiquette", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_357", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Gold For The Caesars", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_11053", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "University of London", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9839", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_2928", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ermengarde of Verdun", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12389", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lady Margaret Douglas", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7676", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Philip II of Macedon", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_453", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Philippines", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9692", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_4777", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marguerite de Lorraine", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8984", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Bernhard I, Prince of Anhalt-Bernburg", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1243", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "François D'Escoubleau De Sourdis", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "2wiki:dev:dev_305", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Portuguese", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_3893", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Araripe", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1721", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Marshall", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_6506", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "L'Eclisse", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_10685", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "French", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_8250", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "King John of England died at Newark Castle in Nottinghamshire, England", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7551", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will first identify the director of the film \"A Coach for Cinderella\" and then find their place of birth", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7309", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Adventures Of Kitty O'Day", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_1637", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Manuel Antonio", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_1576", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marjorie Barretto's father-in-law is Jose Barretto", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3234", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The Decline And Fall Of Heavenly", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_12572", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Vincent Cobos", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_12248", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "2wiki:dev:dev_3520", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Where was the director of film The Endless Road born?\", I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2320", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Herod Agrippa I", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_7693", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "King George V of the United Kingdom", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8586", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "What Do You Say To A Naked Lady?", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_7817", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "T. O. Bobe", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_1802", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Hills Of Hate", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_9706", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Swedish", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_6642", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "King Frederick Augustus III of Saxony", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9258", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "A Dream Of Happiness", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_8718", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Spain", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "2wiki:dev:dev_2071", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of film \"The Asphyx\" studied at the National Film and Television School in Beaconsfield, England", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2635", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cornelia", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_1296", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1878", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5521", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to know the name of Carolyn Wright's husband and then find his place of birth. However, I don't have that information", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10555", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dale Berra's father, Tony Berra, died in St. Louis, Missouri", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9753", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Cipriano Castro", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_527", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Besix", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_2738", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_9431", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_6271", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Prague", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2935", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queen Constance of Sicily", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12119", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1960-02-14", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7171", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Monaco", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_8620", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New Zealand", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_10735", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will first identify the director of the film \"Desperate Acquaintances\" and then research their place of birth", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9486", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Louis XIV", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5371", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Eisenach", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3336", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "June 10", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5073", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_12291", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The Gay Nighties", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_9400", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "S. P. Balasubrahmanyam", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8567", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Constantinople", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_10541", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "All About My Mother", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_1423", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Joan of France, Duchess of Brittany's maternal grandmother is Blanche of Castile", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7789", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "The Prophecy 3: The Ascent", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_864", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "I do not have information on the performer of the song \"Pump-Pump\" or their spouse. Please provide more context or information for me to", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5789", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_4574", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Under The Rainbow", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_12537", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_5183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Komnenos", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10469", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Princess Máxima of Orange", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9726", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Coming To Terms With The Dead", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_1104", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "2wiki:dev:dev_7521", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1290", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10957", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Portugal", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_9917", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1830", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7503", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_9224", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will need to identify the director of the film \"Bulletproof Heart\" and then find out where they were born. Let me do", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3525", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Flack", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8533", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Maria Marten, Or The Murder In The Red Barn", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_4394", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queen Christina of Sweden", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1708", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Guido Lauri", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_3278", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Prague", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5867", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "2wiki:dev:dev_2119", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The More The Merrier", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_5270", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "American", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_4436", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1885", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8827", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hanau", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_3067", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Maytime In Mayfair", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_5367", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Archie Pitt's wife died in a hospital", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8085", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Taxi!", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_3702", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Italian", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_10834", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sultan Hatun's mother-in-law is Sultan Hatun's mother-in-law", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10714", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Oscar", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8795", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "A Touch Of Zen", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_4337", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No Talking, Just Head", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_11920", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Burmese", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7833", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The Gaucho War", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_1533", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Francis W. Rockwell's father studied at Harvard University", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7481", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Four Steps In The Clouds", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_4768", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Michal Pavlů", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_7591", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Yavvanam Katesindi", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_6347", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Erbil", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_9945", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Studley-Herbert", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12126", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Alma Francis's husband died in a hospital", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11815", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Victoriana Mejía Marulanda", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_11424", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Liu Xiang", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7033", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Valdemar Riise's father died in Denmark", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8794", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Germany", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8434", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Harold Nicolson", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_7728", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Spain", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_7530", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mendieta", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5995", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1883", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1596", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Prussia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12434", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1998", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9228", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Vortex, The Face Of Medusa", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_1456", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Noel, 5th Earl of Gainsborough", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_6228", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "One Hamlet Less", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_3949", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Where was the director of film Cadavres born?\", I need to identify the director of the film \"Cadavres\" and then", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8199", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1140", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "London", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2357", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "El Lazarillo de Tormes", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_6938", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "La Playa DC", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_10361", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The Samurai In Autumn", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_2332", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Murder, He Says", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_4741", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7588", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Japan", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_8772", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Tuchet, 6th Earl of Castlehaven", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2504", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nafiseh Khanum", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3794", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will need to identify the director of the film \"The Mills of Power\" and then find out where they were born. Let me", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3472", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stockholm, Sweden", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_648", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will first identify the director of the film \"We (1982 Film)\" and then research the place of death of that", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2945", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Italian", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_11740", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Royal College of Art", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10664", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Assistant: To answer the question \"Where did the director of film Riders Of The Plains die?\", I will follow these steps:", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1650", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to know the father of Emily Eavis and then find his birthplace. Let me search for that information", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_986", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3719", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "American Scary", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_10259", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_3201", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "American", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_10723", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_3823", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1980", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_1123", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Om Prakash Mukerji", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1067", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Adam & Paul", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_5054", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Domenico Distilo", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_8568", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Poland", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_499", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Who is Albert G. Simms's father-in-law?\", I need to know the name of Albert G. Simms's spouse and", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_6275", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Juanita (1935 Film)", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_5889", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_7324", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to identify the performer of the song \"Spring Affair\" and then find out where they died. Let me do that now", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_636", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "A Daughter Of Two Worlds", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_1888", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "I do not have information on the performer of the song \"Les Rois Du Monde\" to provide the spouse's name", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_12539", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_10375", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Venice", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_1849", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "A Gun In Each Hand", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_12093", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Modra (Film)", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_3246", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "American", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10434", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "American", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_7448", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frederick II, Duke of Saxe-Gotha-Altenburg", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_5242", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The Princess of Neutralia", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_11696", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Dos Basuras", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_7563", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "jugband blues", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_2938", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Eric Boulton", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_9144", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Augusta of Saxe-Weimar-Eisenach", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5670", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_6406", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Calcutta", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_7626", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rose Tint My World is a song by composer Richard Rodgers. His spouse is actress and singer, Oscar Hammerstein II", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_6364", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "American", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_10794", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "538 AD", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5333", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_5642", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1848", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10335", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stockholm", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_1612", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Russia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1150", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Asthram", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "2wiki:dev:dev_462", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Torments Of The Night", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_5887", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_5875", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_5912", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Del Rosa Al Amarillo", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_706", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to identify the director of the film \"A Gun & A Ring\" and then find their place of birth. Let me do", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_10602", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thieves Like Us (Film)", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "2wiki:dev:dev_10887", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Poland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_2127", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will first identify the composer of the film \"Don Giovanni\" (1979 Film) and then find the place of death", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4592", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1567", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7393", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Rescue Dawn", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "2wiki:dev:dev_4461", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I will first identify the director of the film \"One, But A Lion!\" and then find their place of birth", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_11106", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jeanne Moreau", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9367", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "2wiki:dev:dev_3958", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Reginald II, Count of Bar's father died in England", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_7870", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Shawn Lewfatt", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_1907", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Domhnall Mac Alasdair's paternal grandfather is Domhnall Mac Alasdair", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_9102", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Where was the director of film Nights In Andalusia born?\", I will first identify the director of the film \"Nights In And", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4315", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I need to know the name of Emily Davenport's husband. Please provide that information so I can look up his birthplace", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8190", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "2wiki:dev:dev_4163", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Japanese", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_11523", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "UCLA", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3163", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1885", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5449", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mathru Devata", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "2wiki:dev:dev_7502", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Spain", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_9916", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The Magic of Belle Isle", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_4111", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_476", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Ford", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_3317", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1861", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_8565", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The Abyss", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_10236", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Ang Kwento Ni Mabuti", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_10898", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Prussia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_584", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Salin Mibaya's husband died in a place called \"Kampala.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_1193", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Common Clay (1919 Film)", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "2wiki:dev:dev_5749", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "In London", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "2wiki:dev:dev_8936", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Man On The Tracks", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "2wiki:dev:dev_389", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Bitch Slap", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "2wiki:dev:dev_4022", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Panic On The Air", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_7709", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Gandharvakshetram", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "2wiki:dev:dev_6252", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Elizabeth de Clare", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_4813", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1595", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_5267", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Apariencias", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "2wiki:dev:dev_4216", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Oman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_614", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Spain", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "2wiki:dev:dev_6015", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Un Ticket Pour L'Espace", "cb_greedy_correct": true, "consistency": 0.875}

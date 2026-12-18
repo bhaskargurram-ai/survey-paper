@@ -1,0 +1,500 @@
+{"id": "musique:dev:dev_2245", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bank of America Tower", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2177", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "San Francisco", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_916", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "British", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_1766", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1960", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1671", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thailand", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_419", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "November 22, 1796", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1094", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Navy", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_2209", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vasco da Gama's son", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_286", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Joey Fatone", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1976", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Maurice Michel", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1213", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_725", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Washington, D.C", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_2124", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "University of South Carolina", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "musique:dev:dev_232", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paris", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1043", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "1986", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "musique:dev:dev_2316", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Glaciers", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1653", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Over 2000 years", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_901", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Alanis Morissette", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1587", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1975", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_1193", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Filipino", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_936", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dutch Governor-General", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1353", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edinburgh Castle", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_1272", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2012", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1765", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2021", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_547", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Not specified", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1187", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Xiumi Ubi", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_313", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yale", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1555", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sir Henry Clinton", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1235", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Berry Gordy Jr", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1953", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hesse", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1844", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_1085", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Five", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_913", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "18th century", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "musique:dev:dev_1137", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Miami", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1939", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Unknown", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_924", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Prince Philip", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1415", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Jr", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_2178", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1973", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1977", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "World War I", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_807", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "East Azerbaijan Province, Iran", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1383", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edinburgh Castle", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1299", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "3 games", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_295", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Not specified", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1827", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beijing", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_314", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "FSMA", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_830", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "323 BCE", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "musique:dev:dev_926", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "BAE Systems", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_485", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "30-50%", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_128", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kabhi Alvida Naa Kehna", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_974", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Top overall pick", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_723", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Not ranked in QS World University Rankings data provided", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1987", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1989", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_199", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Phoenix Suns", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_695", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Halle Berry", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2113", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marion County", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1761", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1981", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1747", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1054", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_364", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Chicago", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1860", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1873", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1562", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Three times", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_348", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nephalion's grandmother", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_1631", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Papal duties", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_2127", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "University of Maryland", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_921", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queen Elizabeth II's spouse", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_561", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Pole", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_565", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Norah Jones", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1303", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Seal stands for Naval Construction Battalion", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_122", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yorkshire", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_460", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sufjan Stevens", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1204", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_205", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "September", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_531", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2015", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2224", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Australia", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_2181", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "California", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_678", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Season 9 finale", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1785", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2,379", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1845", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mississippi River", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_685", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "168-165 BCE", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1561", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Three", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1228", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_994", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Montgomery", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1556", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Grouchy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2394", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gulf of Mexico", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_1687", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cascades", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_688", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Song Dynasty", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_262", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "38", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "musique:dev:dev_2291", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kate Winslet", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_436", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Decca Records", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1465", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Southeastern Minnesota", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_12", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hammersmith and Fulham", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_390", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hartford, Connecticut", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_15", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Copperplate Award", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1268", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2019", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2027", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1980s", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_296", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lily James' sister", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1598", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "James Remar", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_998", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Guido d'Arezzo", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_347", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "German monarchists and right-wing extremists", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1833", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Better graphics, more games, cheaper", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2248", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "George H. W. Bush", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_223", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nelson Mandela", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1715", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "SZA sang \"Adorn,\" Mereba wrote it", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_969", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Peter Broderip", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1092", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2,000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_587", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Physics", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "musique:dev:dev_254", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Die Hard", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1161", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jay-Z", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_1739", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Moscow", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1623", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Over 10 million", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_153", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Mother Teresa", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_2301", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Witherspoon", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_97", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jackson", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_412", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Chaya Musha", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1254", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Better graphics, more levels, faster gameplay", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1755", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "December 31, 2022", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_946", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hennepin County", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2349", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beijing Subway Line 1", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_875", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kanye West", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_911", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert De Niro", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_422", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bobcat", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_940", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "127 mA", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_809", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Iran, northeastern province", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_290", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hank Camden", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1316", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lyor Cohen", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_537", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1571", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_728", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "38", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_844", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Avicenna's interpretation", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1173", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_651", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carlo Rubbia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2268", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Plate tectonics", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_653", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "-19.5%", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_749", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "ViacomCBS", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1487", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mekong Delta", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_24", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rensselaer County", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2095", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1724", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1209", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Xaverius Guterres", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_447", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David E. Kelley", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1662", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thailand", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_2115", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "St. Bernard Parish, Louisiana", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1608", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1 million", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1893", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Bend", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2056", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Phoenix", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_95", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Federation of Football Associations", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1260", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2016", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1365", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2021", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_610", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Barnacle Bill's Tavern", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1340", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Luka Dončić", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1584", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "St. Louis, 2018", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1349", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Union Station", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_892", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brad Paisley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_315", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "FDA", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_538", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Phil Mickelson", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_649", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Arthropoda, Hexapoda, Insecta, Diptera", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1830", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Since 1368", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1186", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fidel Castro", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1610", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Nanjing", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "musique:dev:dev_1380", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Times Square", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1347", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Las Vegas", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1421", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2012", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2097", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1867", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_786", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael M. Robin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_630", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York Mets", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_13", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "San Diego County", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2114", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Greenville County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_804", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Iran", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_664", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "August 19, 2012", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_576", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nissan", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_530", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2018", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2261", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Massachusetts", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_949", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1100VA", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1362", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2021", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1936", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christmas Day", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_2028", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Not applicable; regions and bodies of water exist naturally", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1129", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ji'an City, Jiangxi Province", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1634", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Unknown", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1567", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Three times", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_2098", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1789", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_2130", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "University of Florida", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2157", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2022", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_1494", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fall 2023", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1355", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edinburgh Castle", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_497", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Poznań", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_726", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "51-100", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_274", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Interscope Records", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_2172", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "California", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_226", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2023", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1497", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fall 2023", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1691", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mount Hood", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1620", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,000,000", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_912", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Northern Ireland", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1603", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Germany", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_1015", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1763", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_1008", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "17 votes", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1206", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Hinduism", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "musique:dev:dev_202", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1631", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1760", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1975", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2318", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "DEFLATE", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_846", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hanafi", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_676", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "September 14, 2007", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1240", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "$50,000", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_299", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "National Book Award", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_1133", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Panhandle", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1142", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Northrop Grumman", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_189", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "George V", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_137", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "St. John's River", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1171", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Taylar Swift", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1054", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Wright Brothers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2061", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2017", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_612", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tennessee", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1726", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "China", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_349", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Great-Grandmother", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_542", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "10-12 years", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1927", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Post-war control, language, culture, football style", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1017", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "About 2000 students", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1192", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brooklyn, NY", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2120", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Harris County", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1018", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "10,000", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_214", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "River Thames", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "musique:dev:dev_82", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Egyptian pantheon", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_89", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cape Verde", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_879", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bob Gunton", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_65", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cold War Era", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_792", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "451 AD", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1476", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Vietnam", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_655", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "-10%", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_515", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Congo River", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2038", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1948", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_662", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Unknown", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_2370", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "50% Christian", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_270", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Latin America", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1116", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "150 miles", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_17", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sarah Braynen", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1528", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gadsden Purchase", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_528", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2015", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2196", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Third", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1735", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "UN headquarters", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_783", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tommy Lee Jones", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1595", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Golden Gate Bridge", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1772", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1822", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1124", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ferrari Challenge", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_621", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Best Featured Actress", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_647", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "180 CE", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_980", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "None, individual record", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2218", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "June to November", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_776", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rebecca", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1010", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gannett Company", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2407", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1950s", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1872", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "July 19, 2023", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_1016", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Not specified", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_573", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Chris Pine", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1312", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "SEAL stands for Special Operations Forces SEAL Team", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_442", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Hawkesbury River", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_324", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dennis Hopper", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1980", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Teak", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_2299", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "150,000", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_711", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Bowie, Mick Jagger", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1998", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Between Thailand and Somalia", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1390", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Times Square", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_80", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "St. Johns River", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1170", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Notorious B.I.G", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_317", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Shape of Water", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1115", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "35 miles", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_815", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Eden-P1", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_860", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Three", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_519", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Exploring deepwater wells", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1244", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Data insufficient", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1981", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Chinese immigrants", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2355", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Leila Traboulsi", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_479", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1066 with Norman Conquest", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1257", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Better graphics, faster processing", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1870", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 30", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_760", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Canada", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_435", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1773", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_551", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1852", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2240", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1942", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1799", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "New York Yankees", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "musique:dev:dev_1803", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Carolina", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1614", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Forbidden City", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_53", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Banshan Island", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2260", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "3", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1474", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fall 2023", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1709", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Miley Cyrus", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_948", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tori Amos", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_525", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Stanford University", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "musique:dev:dev_1068", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sunny Hostin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1042", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1994", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_869", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1812", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1982", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1225", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_1795", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2 years", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1559", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1920s", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1039", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Danny DeVito", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_2179", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "California", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_768", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Justin Trudeau", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_817", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lea Thompson played Marty McFly's girlfriend", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1535", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Charlemagne", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_2232", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "160 million", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2187", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "4", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_852", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Linda Hamilton", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1176", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Richard Stallman", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "musique:dev:dev_276", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1716", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_899", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robbie Williams", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1356", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edinburgh Castle", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_977", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Springer Nature", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_2357", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "1948", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "musique:dev:dev_1285", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States Navy", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_713", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "NYU Tisch School of the Arts", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_831", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "326 BCE", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_841", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Over 100", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_431", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wealth, Success", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_2396", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ulysses S. Grant", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1473", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fall 2023", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_972", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "ACM", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "musique:dev:dev_225", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "TBD", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_76", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Oakland, Vermont", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1759", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1929", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_238", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "41st wealthiest", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_8", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tribune Broadcasting", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_698", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kay Panabaker", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_360", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Tale of Despereaux", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_77", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Scottish Parliament", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1740", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "At the United Nations", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1063", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jennifer Aniston", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_577", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No model made by Datsun Type 12 exists", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1773", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1948", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1506", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mark Burnett", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_512", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "WrestleMania XXIV", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1475", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Northeastern United States", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_712", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Moses", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1692", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Latin", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_481", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1075", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_687", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Romance languages", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_272", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "ATO Records", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1926", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Time period differences", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_177", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Penny Smith", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_487", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "30-60%", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2348", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Protests continued", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1683", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cascades", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_26", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Sunstone", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1915", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "ABS-CBN", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1434", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Southeastern Asia", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1277", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1927", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_494", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bank of England", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1878", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_131", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Walt Disney", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "musique:dev:dev_1629", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Renaissance period", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_2125", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "University of Florida", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1199", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_2342", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "104", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_881", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2004", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_539", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Donetsk Oblast", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_449", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Katharine Smith", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_2040", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "After 1500 BCE", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1067", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jennifer Coolidge", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_979", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Microsoft Research", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1557", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cross", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1518", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mississippi River", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_1442", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Central Highlands", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_6", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marie Joséphe of Saxony", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1900", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Boston", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_509", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "WrestleMania XXIV", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_705", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1553", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lily", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2324", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "30°F to 40°F", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1613", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Since 1368", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1265", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2019", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_346", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "German citizens", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1160", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jay Z", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_632", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Houston Rockets", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1582", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To avoid controversy", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_221", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Peel", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_434", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Department of Alpes-de-Haute-Provence", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "musique:dev:dev_677", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Season 6, Episode 19", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1202", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gravesande", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1632", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Papal appointment to Venice", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2233", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Charlotte, North Carolina", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_321", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ty Dolla $ign", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_861", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "USA PATRIOT Act", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_240", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "QS Top 100", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2257", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Franklin D. Roosevelt", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1643", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "To become Pope John XXIII", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_396", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Best Director Oscar nomination", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_1521", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pittsburgh", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1029", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Not specified in question", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1826", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Umar Wiranto", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_398", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1950-1953", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_2025", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ancient times", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_61", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Election victory", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1946", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nevada", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_151", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Abdul Kalam", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "musique:dev:dev_2005", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "By force", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1150", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "FIFA", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "musique:dev:dev_75", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United Kingdom", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1895", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Montgomery", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1751", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "June 29, 2023", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2226", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jan van Riebeeck", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_161", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ian Stewart", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2366", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "1939", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1863", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Havana", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1346", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Times Square", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1889", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frisian", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1869", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mike Trout", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1520", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mississippi River", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_1341", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "162 feet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_0", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Unknown", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1388", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edinburgh Castle", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_1714", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mike Myers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_591", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tengen Toppa Gurren Lagann", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_521", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Selling the ship", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_832", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thomas Clere", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1086", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Data insufficient", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_540", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Northwestern Russia", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1126", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Florida", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_187", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "TBA", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1575", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "For new opportunities", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1462", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1964", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1647", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "One", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_2035", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "638 AD", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_769", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Justin Trudeau", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_668", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Abraham Lincoln", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1167", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sahara Desert", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_2080", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Scott Dixon", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_866", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2008", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_2108", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Daviess County", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_877", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Melissa George", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2055", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Three", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1720", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beyoncé played herself; Whoopi Goldberg sang \"Is She Really Going Out with Him?\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2141", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wake County", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2189", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Third", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1337", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tiki Barber", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_72", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The band name is not specified in the question", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1922", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1948", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_2162", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1855", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1163", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jay-Z", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_756", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sephardic Jews", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1232", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Columbia Records", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_330", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Oklahoma City Metropolitan Area", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1488", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "CBS Records", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ginnifer Goodwin", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1690", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cascades", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_281", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "October", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1052", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Orange River", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_2229", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Panamanian government", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1551", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gustavus Woodhouse", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1686", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "US believes WWII atrocities caused it", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1956", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Berlin", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_357", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ethan Hunt", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_483", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Never abolished, still remembered", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_2283", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "La Coruña's 12-match unbeaten streak", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1564", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Three times", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1256", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Better graphics, more games, faster load times", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_878", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "California's Dignity for Incarcerated Persons Act", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1645", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To fulfill papal duties", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_387", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Detroit", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1630", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Washington Wizards", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1022", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1500", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_501", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pistol", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1724", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United Nations", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1003", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vladimir Putin", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_1696", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cascades", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_773", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Maxime Bernier", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_2338", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Emma Corrin", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1391", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2019", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_645", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Robert Ludlum's novels", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "musique:dev:dev_1672", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cambodia", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "musique:dev:dev_1492", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "CBS", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_451", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beyoncé Knowles-Carter", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2403", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "California: 39.56 million", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1992", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vienna", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_2253", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "190 million", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_559", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Northern Norway", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1959", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bavaria", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_271", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christine Lagarde", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1533", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2017 World Series", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_1253", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Better graphics, faster processing", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_138", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kamloops River", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_423", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "October 24, 1960", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_1143", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mona Van Duyn", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_500", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Smith & Wesson Model 29", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_432", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Transferred to successor body", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_2205", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cristoforo Colombo", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_1734", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "At the Potsdam Conference", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1923", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1992", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_1550", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Latin", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_703", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2012", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_320", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gandhi", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_614", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Santa Clara", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_1693", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mount Hood", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1680", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1940", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "musique:dev:dev_1625", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "144.2 square miles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_2387", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1940s", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "musique:dev:dev_560", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Julia Kristeva", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_264", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lucian Freud", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "musique:dev:dev_93", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "MIT", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "musique:dev:dev_933", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Teddy Roosevelt Jr", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_1604", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "43 years", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "musique:dev:dev_57", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Montgomery County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "musique:dev:dev_716", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Scientific research", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1910", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frankfort", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "musique:dev:dev_1424", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1995", "cb_greedy_correct": false, "consistency": 0.25}
