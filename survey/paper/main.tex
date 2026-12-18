@@ -1,28 +1,19 @@
 % =============================================================================
-% Know When to Search: A Survey and Benchmark of Search Calibration in
+% Know When to Search: Formalizing and Benchmarking Search Calibration in
 % Language Models
 %
-% Target: NeurIPS Datasets & Benchmarks track (arXiv preprint first).
-% Style file: the official neurips_2026.sty is NOT included in this repository.
-% See paper/README.md for how to drop it in. Until then this file falls back to
-% a plain article layout so the draft still compiles.
+% arXiv preprint layout (standard article with 1-inch margins).
+% Build: pdflatex main; bibtex main; pdflatex main; pdflatex main.
 % =============================================================================
 \documentclass{article}
 
-\IfFileExists{neurips_2026.sty}{%
-  % Official style. For the camera-ready / submission, change [preprint] to the
-  % option the D&B call specifies (check the 2026 CFP and the .sty header).
-  \usepackage[preprint]{neurips_2026}%
-}{%
-  \typeout{*** neurips_2026.sty not found: using fallback layout (see paper/README.md) ***}%
-  \usepackage[letterpaper,margin=1in]{geometry}%
-  \usepackage[numbers,sort&compress]{natbib}%
-}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[numbers,sort&compress]{natbib}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{times}
-\usepackage[pdftitle={Know When to Search: A Survey and Benchmark of Search Calibration in Language Models},pdfauthor={Bhaskar Gurram},pdfsubject={Survey and benchmark of search calibration in language models},pdfkeywords={search calibration; adaptive retrieval; retrieval-augmented generation; tool use; survey; benchmark}]{hyperref}
+\usepackage{hyperref}
 \usepackage{url}
 \usepackage{booktabs}
 \usepackage{amsfonts}
@@ -35,7 +26,9 @@
 \usepackage{graphicx}
 \usepackage{multirow}
 \usepackage{enumitem}
+\usepackage{array}
 \usepackage{longtable}
+\usepackage{placeins}
 
 % ---------------------------------------------------------------- theorem envs
 \newtheorem{definition}{Definition}
@@ -43,15 +36,12 @@
 \newtheorem{remark}{Remark}
 
 % ---------------------------------------------------------------- macros
-\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 \newcommand{\NumIncluded}{179}
 \newcommand{\NumScreened}{3,873}
 \newcommand{\NumIdentified}{6,060}
 \newcommand{\NumExtended}{306}
 \newcommand{\NumFinal}{463}
 \newcommand{\NumPending}{341}
-% Second screener: the author (human).
-\newcommand{\SecondScreener}{a human screener (the author)}
 \newcommand{\FreezeDate}{2026-11-30}
 \newcommand{\Bench}{\textsc{SearchCal}}       % working name of the unified benchmark
 \newcommand{\act}[1]{\texttt{#1}}
@@ -65,7 +55,9 @@
 \newcommand{\Fixable}{\ensuremath{\mathsf{F}}}
 \newcommand{\Hopeless}{\ensuremath{\mathsf{H}}}
 
-\title{Know When to Search: A Survey and Benchmark of\\Search Calibration in Language Models}
+\title{Know When to Search: Formalizing and Benchmarking\\Search Calibration in Language Models}
+
+\date{18 December 2026}
 
 \author{%
   Bhaskar Gurram\\
@@ -74,12 +66,21 @@
   ORCID: \href{https://orcid.org/0009-0005-2947-102X}{0009-0005-2947-102X}
 }
 
+\hypersetup{
+  pdftitle={Know When to Search: Formalizing and Benchmarking Search Calibration in Language Models},
+  pdfauthor={Bhaskar Gurram},
+  pdfsubject={Formal framework and benchmark for search calibration in language models},
+  pdfkeywords={search calibration, adaptive retrieval, retrieval-augmented generation, search agents, tool use, benchmark, selective prediction},
+  pdfcreator={pdfLaTeX},
+  colorlinks=true, linkcolor=blue!50!black, citecolor=blue!50!black, urlcolor=blue!50!black
+}
+
 \begin{document}
 
 \maketitle
 
 \begin{abstract}
-Language models increasingly decide for themselves whether to query a retriever, a search engine or a tool, and how many times to do so before answering. Searching on a question the model can already answer costs latency and can replace a correct answer with a wrong one; not searching leaves errors uncorrected. Work on this decision is split across adaptive retrieval-augmented generation, reinforcement-learning (RL) search agents, tool-use agents and abstention, and each line uses its own metrics, retrievers and baselines. We code 179 papers from 2022 to 2026 and organise them by decision granularity, decision signal, learning paradigm and objective. A PRISMA-style update search of 6,060 records found 306 further eligible papers; 463 papers passed automated screening (157 coded papers and the 306 new ones), and the other 22 coded papers were kept by hand, giving 485 distinct papers. We formalise the decision with a utility that charges for calls and confident errors, define oracle necessity labels relative to a fixed model and retriever, and from them derive over-search, under-search and harm rates. We then re-evaluate 25 methods and baselines, including seven released RL search agents, under one retriever, corpus and cost accounting on six QA datasets. RL agents gain 12--16 points over single-call retrieval on multi-hop questions but none on single-hop questions, search on 96--100\% of the questions they could answer without search, and turn 13--29\% of their correct closed-book answers into errors. Uncertainty-based gates come within two points of a random gate at the same call rate, whereas an oracle gate gains 5--6 points over always retrieving with about 40\% fewer calls. No multi-step method abstains when the evidence is missing, and in tool calling no model's call decisions beat never calling. Code, data and the annotated corpus are released.
+We present \Bench{}, a formal framework and benchmark for the decision a language model faces at each step: answer from memory, retrieve, keep searching, or abstain. We formalise it with a utility that charges for calls and confident errors, separate realisable policies from privileged oracles, define reader-relative necessity labels (known, fixable, hopeless), distinguish configuration-level from realised harm, and give an exact accuracy decomposition. A structured synthesis of 179 coded papers (2022--2026) maps the design space; a PRISMA-style update search, reported with deviations, finds 463 consensus-screened eligible papers (485 with 22 retained by hand). We re-evaluate 25 methods and baselines, including seven released RL search agent checkpoints, and realisable learned gates under one retriever and cost accounting, for English short-answer QA over Wikipedia-2018 with 7--8B open models and greedy decoding. RL agents gain 12--16 points over single-call retrieval on multi-hop questions but none on single-hop ones, and search on 99--100\% of the questions they already know. Realisable learned gates match always-retrieve accuracy with 23--53\% fewer calls but do not beat it. Uncertainty signals predict whether the model knows an answer (AUROC up to 0.90, well calibrated after out-of-fold recalibration) but barely predict whether retrieval will fix a wrong one (AUROC 0.49--0.61), so uncertainty gates are only 1--3 points above a random gate at the same call rate, an inconclusive difference at this sample size. A privileged oracle gate is an upper bound 4--6 points above always retrieving. An LLM-judge audit of 440 answers finds that string matching overstates harm by up to a quarter (one retrieval call turns about a fifth of known answers into errors) but leaves the method ranking intact. Code, per-question outputs and audit labels are released.
 \end{abstract}
 
 \input{sections/01_introduction}
@@ -94,12 +95,21 @@ Language models increasingly decide for themselves whether to query a retriever,
 \input{sections/10_open_problems}
 \input{sections/11_conclusion}
 
+\FloatBarrier
+\clearpage
 \bibliographystyle{plainnat}
 \bibliography{references}
 
 \newpage
 \appendix
 \input{sections/appendix_review_method}
+\FloatBarrier
 \input{sections/appendix_datasheet}
+\FloatBarrier
+\clearpage
+\input{sections/appendix_results}
+\FloatBarrier
+\clearpage
+\input{sections/appendix_supplement}
 
 \end{document}

@@ -1,6 +1,6 @@
-\begin{table}[t]
+\begin{table}[tbp]
 \centering\small
-\caption{E3: accuracy under four retrievers (NQ, PopQA, HotpotQA, MuSiQue; 500 questions each). E5-deg replaces each retrieved passage with probability 0.5 by a topical distractor from ranks 20--50. $\Delta$ = E5-deg $-$ E5. The last two columns show whether the policy searches more when retrieval gets worse.}
+\caption{E3: accuracy under four retrievers (NQ, PopQA, HotpotQA, MuSiQue; 500 questions each; Wikipedia-2018; greedy decoding; Qwen rows use the Qwen2.5-7B-It reader, agents their own checkpoints). Table~\ref{tab:e3-strat} stratifies the changes by necessity cell with 95\% intervals. E5-deg replaces each retrieved passage with probability 0.5 by a topical distractor from ranks 20--50. $\Delta$ = E5-deg $-$ E5. The last two columns show whether the policy searches more when retrieval gets worse.}
 \label{tab:e3}
 \resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrrr}
 \toprule

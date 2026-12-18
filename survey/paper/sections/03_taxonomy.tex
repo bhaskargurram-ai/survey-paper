@@ -3,6 +3,34 @@
 
 We classify each method paper on four axes (Table~\ref{tab:taxonomy}); a paper can carry several codes on one axis. Table~\ref{tab:axc} gives the coverage of granularity (Axis A) against learning paradigm (Axis C) for the 119 method papers, and Figure~\ref{fig:growth} shows how the corpus grew. Sparse cells are discussed as open problems in \S\ref{sec:open}.
 
+\paragraph{Positioning against concurrent evaluations.} Table~\ref{tab:concurrent} compares \Bench{} with the closest evaluation studies from 2025--2026 on the properties that determine whether search decisions can be compared across method families. The Src column says how each row was checked: F, against the full text, with the sections that support the cells; A, from the abstract only, in which case a dash means ``not stated in the abstract'' and the paper may do more. Three studies are closest. \citet{qian2026when} define a retrieval decision's utility as the change in correctness over a no-retrieval answer (their Eq.~1, the quantity $p_1-p_0$ of Proposition~\ref{prop:value}), report retrieval harm, train utility routers with thresholds set on a calibration split and evaluate realised usage against budget targets, all for a single query-level decision with BM25 over multi-hop QA and 1.5--2B models. \citet{kim2026when} build the same counterfactual oracle (no-search against forced-search outcomes, with abstention among the no-search actions) and train routing policies on it. \citet{chhikara2026evaluating} replay matched trajectories with fixed evidence, budgets and costs to compare confidence-to-action mappings over retrieval depths, report correct-to-wrong transitions, and note that confidence does not estimate the benefit of another retrieval. The gain-based decision criterion is therefore not new; what \Bench{} adds is its evaluation across method families (query-level gates, step-level triggers and released RL agents) under one retriever, corpus and cost accounting, the separation of configuration-level from policy-level harm, realisable learned gates reported against a rate-matched random gate and a privileged ceiling, and the measurement that decision signals rank necessity well but gain poorly. Other close single studies are \citet{moskvoretskii2025adaptive} for query-level methods, \citet{xie2026over} for over-searching with a token cost, \citet{mccleary2026quantifying} for budgets in agentic search and \citet{zhao2026when} for a cost-aware routing policy learned from pre-decision features.
+
+\begin{table}[t]
+\centering\scriptsize
+\caption{\Bench{} against concurrent evaluation studies (\checkmark{} stated; $\circ$ partial or one method family; -- not stated). Src: F, checked against the full text (sections in brackets); A, abstract only, so a dash means ``not stated in the abstract''. Columns: matched retriever and corpus across the compared methods; cost accounting; a decision criterion based on the gain $p_1-p_0$ (the change in correctness over not retrieving); harm reported, and whether configuration and policy harm are separated; a realisable learned gate evaluated out of sample; granularities A1--A4; abstention as an action; budgets (hard caps or targets); released harness or prompts.}
+\label{tab:concurrent}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lcccccccccl@{}}
+\toprule
+Study & Matched & Cost & $p_1{-}p_0$ & Harm & Learned gate & A1--A4 & Abstain & Budget & Open & Src \\
+\midrule
+\citet{moskvoretskii2025adaptive} & $\circ$ & \checkmark & -- & -- & -- & A1 & -- & -- & -- & A \\
+\citet{searchwisely_2025} & -- & -- & -- & -- & -- & A3 & -- & -- & -- & A \\
+\citet{xie2026over} & -- & \checkmark & -- & -- & -- & A3 & \checkmark & -- & \checkmark & A \\
+\citet{ferrazzi2026is} & -- & \checkmark & -- & -- & -- & A1, A3 & -- & -- & -- & A \\
+\citet{mccleary2026quantifying} & $\circ$ & \checkmark & -- & -- & -- & A3 & -- & \checkmark & \checkmark & A \\
+\citet{feng2026rethinking} & -- & \checkmark & -- & -- & -- & A1 & -- & -- & -- & A \\
+\citet{zhao2026when} & -- & \checkmark & \checkmark & -- & \checkmark & A1 & -- & -- & \checkmark & A \\
+\citet{chandradevan2026search} & $\circ$ & -- & -- & -- & -- & A3 & \checkmark & -- & -- & A \\
+\citet{qian2026when} & $\circ$ & \checkmark & \checkmark & $\circ$ & \checkmark & A1 & -- & $\circ$ & -- & F [\S3--5, Tab.~1--4] \\
+\citet{kim2026when} & -- & -- & \checkmark & -- & \checkmark & A1 & \checkmark & -- & -- & A \\
+\citet{chhikara2026evaluating} & \checkmark & $\circ$ & -- & $\circ$ & $\circ$ & A3 & \checkmark & \checkmark & -- & F [\S3--5, Tab.~3] \\
+\midrule
+\Bench{} (this paper) & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & A1--A3 (A4 suppl.) & suppl. & \checkmark & \checkmark & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \begin{table}[t]
 \centering
 \small
