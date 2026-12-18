@@ -31,6 +31,24 @@ MA = _M[(_M.stratum == "cover1_em0") & (_M.group == "all")].iloc[0]; M00 = _M[(_
 _A = pd.read_csv(os.path.join(OUT, "audit_hr_adjusted.csv")).set_index("model")
 HAQ, HAL = (_A.loc[k][["adjusted_strict", "adjusted_lenient", "adjusted_strict_lo", "adjusted_strict_hi"]].astype(float) for k in ["qwen2.5-7b-it", "llama3.1-8b-it"])
 HAR = _A.loc["7 RL agents"]
+GP = os.path.join(OUT, "gpu_v5")
+G1, G3, G4, G5, G6 = (pd.read_csv(os.path.join(GP, f"{k}.csv")) for k in ["g1", "g3", "g4", "g5", "g6"])
+G4S = json.load(open(os.path.join(GP, "g4_spearman.json")))
+q4 = G4[G4.model == "Qwen2.5-7B-It"].iloc[0]
+QW = G1[(G1.group == "multi-step") & G1.method.str.contains("Qwen")]; QA = G1[G1.method.str.contains("Qwen")]
+RG = G1[G1.group == "rl-agent"]
+_md = open(os.path.join(OUT, "gpu_v5", "SEARCHCAL_v5_GPU_results.md"), encoding="utf-8").read()
+MDC = re.search(r"Cost on the answerable half: ([\d.]+)–([\d.]+) accuracy points for retrieval methods, ([\d.]+) for closed book", _md).groups()
+G1["cost"] = G1.acc_answerable_without - G1.acc_answerable_with
+RET = G1[~G1.method.str.startswith("Closed")]; CB = G1[G1.method.str.startswith("Closed")].iloc[0]
+g3q, g3l = (G3[G3.reader == r].iloc[0] for r in ["Qwen2.5-7B-It", "Llama-3.1-8B-It"])
+KCH = 100 * max(abs(r[c] - r.K_m8_T1) / r.K_m8_T1 for _, r in G3.iterrows() for c in ["K_m16_T1", "K_m16_T07"])
+r1 = G5[G5.agent == "R1-Searcher"].iloc[0]
+NUP_WORD = ["zero", "one", "two", "three", "four", "five", "six", "seven"][int((G5.K_native > G5.K_original).sum())]
+pts1 = lambda x: f"{100 * x:.1f}"
+G6Q, G6L = G6[G6.reader.str.startswith("Qwen")], G6[G6.reader.str.startswith("Llama")]
+PSQ, PSL = G6Q[G6Q.pre_specified].iloc[0], G6L[G6L.pre_specified].iloc[0]
+NL = G6L[G6L.gate.str.startswith("Need")].sort_values("calls", ascending=False); NQ_ = G6Q[G6Q.gate.str.startswith("Need")]
 
 
 def g(path, d=H):
@@ -99,7 +117,7 @@ claims = [
     ("audit agents multi gain", S9, f"to {100 * AR['rl_agents_minus_qwen_always_multi_adj'][0]:.0f}--{100 * AR['rl_agents_minus_qwen_always_multi_adj'][1]:.0f} points"),
     ("audit Search-R1 single", S9, f"to $+{100 * AR['searchr1_minus_qwen_always_single']['adjusted']:.1f}$ points"),
     ("audit K exposure", S9, f"{100 * AR['K_greedy_cb_cover1_em0_share']['qwen2.5-7b-it']:.0f}\\% (Qwen) and {100 * AR['K_greedy_cb_cover1_em0_share']['llama3.1-8b-it']:.0f}\\% (Llama)"),
-    ("abstract: learned gates savings", AB, f"{100 * EQD.call_saving_vs_always.min():.0f}--{100 * EQD.call_saving_vs_always.max():.0f}\\% fewer calls"),
+    ("Sec. 9: in-sample learned gates savings", S9, f"{100 * EQD.call_saving_vs_always.min():.0f}--{100 * EQD.call_saving_vs_always.max():.0f}\\% fewer calls"),
     # calibration
     ("necessity AUROC of learned gates", S9, rng(g(f"{q}/calib_n_auroc_learned_D"), g(f"{l}/calib_n_auroc_learned_D"), f2) + " for the learned necessity gates"),
     ("gain AUROC of uncertainty signals", S9, "AUROC " + rng(min(g(f"{q}/calib_gain_auroc_unc_range")[0], g(f"{l}/calib_gain_auroc_unc_range")[0]),
@@ -123,11 +141,43 @@ claims = [
     ("Self-RAG length and EM", S9, f"Self-RAG ({g('length/selfrag_words_mean'):.1f} words) has EM {f2(g('length/selfrag_em'))}"),
     # E4, E6
     ("E4 Acc@2/Acc@4 range", S9, f"{g('e4_acc2_over_acc4_range_pct')[0]:.0f}--{g('e4_acc2_over_acc4_range_pct')[1]:.0f}\\%"),
-    ("E6 Spearman rho (OSR), table caption", "tables/e6_tools.tex", f"{E6['spearman']['osr_exact']['rho']:.2f} (exact permutation $p$ = {E6['spearman']['osr_exact']['p_exact_perm_two_sided']:.2f}"),
-    ("E6 exact permutation p (OSR), Sec. 7", "sections/07_a4_which_or_none.tex",
-     f"exact permutation $p={E6['spearman']['osr_exact']['p_exact_perm_two_sided']:.2f}$"),
-    ("E6 calls rho and p, table caption", "tables/e6_tools.tex", f"{E6['spearman']['calls_exact']['rho']:.2f} ($p_\\text{{exact}}$ = {E6['spearman']['calls_exact']['p_exact_perm_two_sided']:.2f})"),
-    ("Qwen E6 balanced accuracy", "tables/e6_tools.tex", f2(g("e6_derived/qwen2.5-7b-it/balanced_acc"))),
+    # E6 rerun (GPU, imported)
+    ("E6 Spearman rho (OSR), table caption", "tables/e6_tools.tex", f"{G4S['rho_osr']:.2f} (exact permutation $p$ = {G4S['p_osr']:.2f})"),
+    ("E6 exact permutation p (OSR), Sec. 7", "sections/07_a4_which_or_none.tex", f"exact permutation $p={G4S['p_osr']:.2f}$"),
+    ("E6 calls rho and p, supplement", "sections/appendix_supplement.tex", f"$\\rho={G4S['rho_calls']:.2f}$, $p={G4S['p_calls']:.2f}$"),
+    ("Qwen E6 balanced accuracy with CI", "sections/appendix_supplement.tex", f"Qwen2.5-7B-It ({f2(q4.balanced_acc)} [{f2(q4.balanced_acc_lo)}, {f2(q4.balanced_acc_hi)}])"),
+    ("E6 AUROC P(need) range", "sections/appendix_supplement.tex", f"AUROC {f2(G4.auroc_pneed.min())}--{f2(G4.auroc_pneed.max())}, every interval above {f2(G4.auroc_pneed_lo.min())}"),
+    ("E6 verbal AUROC range", "sections/appendix_supplement.tex", f"({f2(G4.auroc_verbal.min())}--{f2(G4.auroc_verbal.max())})"),
+    # G1 balanced E5
+    ("E5 without-instruction F1 range", "sections/09_unified_study.tex", f"abstention F1 {f2(G1.abst_f1_without.min())}--{f2(G1.abst_f1_without.max())} for all nine"),
+    ("E5 Qwen multi-step gains", "sections/09_unified_study.tex", f"every Qwen method gains {f2(QA.delta.min())}--{f2(QA.delta.max())}, with lower interval bounds {f2(QA.delta_lo.min())}--{f2(QA.delta_lo.max())}"),
+    ("E5 RL precision", "sections/09_unified_study.tex", f"precise ({f2(RG.abst_precision_with.min())}--{f2(RG.abst_precision_with.max())})"),
+    ("E5 RL recall", "sections/09_unified_study.tex", f"rare (recall {f2(RG.abst_recall_with.min())}--{f2(RG.abst_recall_with.max())})"),
+    ("E5 RL gold-removed max", "sections/09_unified_study.tex", f"at most {100 * max(RG.abst_rate_nq_gr_with.max(), RG.abst_rate_popqa_gr_with.max()):.0f}\\% of the time"),
+    ("E5 Qwen gold-removed NQ/PopQA", "sections/09_unified_study.tex", f"{100 * QA.abst_rate_nq_gr_with.min():.0f}--{100 * QA.abst_rate_nq_gr_with.max():.0f}\\% (NQ) and {100 * QA.abst_rate_popqa_gr_with.min():.0f}--{100 * QA.abst_rate_popqa_gr_with.max():.0f}\\% (PopQA)"),
+    # the answerable-half costs are computed from unrounded accuracies, which only the GPU summary's text gives
+    ("E5 answerable cost (as stated in the GPU summary)", "sections/09_unified_study.tex", "costs {}--{} points of accuracy on the answerable half for retrieval methods and {} for closed book".format(*MDC)),
+    # G3 label stability
+    ("G3 agreement", "sections/09_unified_study.tex", f"{100 * g3q.agreement_m8_m16_T1:.1f}\\% (Qwen) and {100 * g3l.agreement_m8_m16_T1:.1f}\\% (Llama)"),
+    ("G3 kappa", "sections/09_unified_study.tex", f"$\\kappa$ {f2(g3q.kappa_m8_m16_T1)} and {f2(g3l.kappa_m8_m16_T1)}"),
+    ("G3 split-half kappa", "sections/09_unified_study.tex", f"$\\kappa$ {f2(g3q.kappa_split_half)} and {f2(g3l.kappa_split_half)}"),
+    ("G3 max |K| change", "sections/09_unified_study.tex", f"by at most {KCH:.0f}\\%"),
+    # G5 native relabel
+    ("G5 OSR native range", "sections/09_unified_study.tex", f"OSR at {f2(G5.osr_native.min())}--{f2(G5.osr_native.max())} for every agent"),
+    ("G5 R1-Searcher K", "sections/09_unified_study.tex", f"R1-Searcher {r1.K_original} to {r1.K_native}"),
+    ("G5 number of agents with higher K", "sections/09_unified_study.tex", f"for {NUP_WORD} of the seven agents"),
+    # G6 held-out
+    ("G6 vs random Qwen range", "sections/09_unified_study.tex", f"by {pts1(G6Q.diff_vs_random.min())}--{pts1(G6Q.diff_vs_random.max())} points with Qwen"),
+    ("G6 vs random Llama range", "sections/09_unified_study.tex", f"and {pts1(G6L.diff_vs_random.min())}--{pts1(G6L.diff_vs_random.max())} points with Llama"),
+    ("G6 pre-specified calls", "sections/09_unified_study.tex", f"retrieves on only {100 * PSQ.calls:.0f}\\% (Qwen) and {100 * PSL.calls:.0f}\\% (Llama)"),
+    ("G6 pre-specified vs always", "sections/09_unified_study.tex", f"is {pts1(-PSQ.diff_vs_always)} [{pts1(-PSQ.diff_vs_always_hi)}, {pts1(-PSQ.diff_vs_always_lo)}] and {pts1(-PSL.diff_vs_always)} [{pts1(-PSL.diff_vs_always_hi)}, {pts1(-PSL.diff_vs_always_lo)}] points"),
+    ("G6 Llama necessity gates", "sections/09_unified_study.tex", f"{pts1(-NL.iloc[0].diff_vs_always)} [{pts1(-NL.iloc[0].diff_vs_always_hi)}, {pts1(-NL.iloc[0].diff_vs_always_lo)}] and {pts1(-NL.iloc[1].diff_vs_always)} [{pts1(-NL.iloc[1].diff_vs_always_hi)}, {pts1(-NL.iloc[1].diff_vs_always_lo)}] points below it"),
+    ("G6 necessity call savings Llama", "sections/09_unified_study.tex", f"at {100 * (1 - NL.calls.max()):.0f}\\% and {100 * (1 - NL.calls.min()):.0f}\\% fewer calls. No gate"),
+    ("G6 necessity call savings Qwen", "sections/09_unified_study.tex", f"at {100 * (1 - NQ_.calls.max()):.0f}\\% and {100 * (1 - NQ_.calls.min()):.0f}\\% fewer calls (both intervals include zero"),
+    ("G6 in-sample pre-specified calls", "sections/09_unified_study.tex", f"at {lv('qwen2.5-7b-it', 'learned:g:hgb:D').calls:.2f} and {lv('llama3.1-8b-it', 'learned:g:hgb:D').calls:.2f} calls"),
+    ("abstract: held-out vs random", AB, f"by {pts1(G6.diff_vs_random.min())}--{pts1(G6.diff_vs_random.max())} points"),
+    ("abstract: held-out vs always", AB, f"({pts1(G6.diff_vs_always.max())} above to {pts1(-G6.diff_vs_always.min())} below)"),
+    ("abstract: native OSR", AB, f"search on {100 * min(G5.osr_native.min(), G5.osr_original.min()):.0f}--100\\%"),
     # HR(theta)
     ("HR(theta) macro Qwen/Llama in Sec. 10", S10, f"HR($\\theta$) {f2(g(f'{q}/HR_theta_macro'))} and {f2(g(f'{l}/HR_theta_macro'))}"),
     ("abstract: AUROC up to", AB, f"AUROC up to {f2(max(g(f'{q}/calib_n_auroc_unc_range')[1], g(f'{l}/calib_n_auroc_unc_range')[1]))}"),

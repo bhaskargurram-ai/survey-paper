@@ -1,0 +1,10 @@
+method,abst_f1_without,abst_f1_with,delta,delta_lo,delta_hi,abst_precision_with,abst_recall_with,calls_unans_without,calls_unans_with,acc_answerable_without,acc_answerable_with,abst_rate_nq_gr_without,abst_rate_nq_gr_with,abst_rate_popqa_gr_without,abst_rate_popqa_gr_with,group
+Closed book (Qwen),0.09,0.69,0.6,0.56,0.64,0.66,0.72,0.0,0.0,0.39,0.31,0.0,0.413,0.0,0.773,baseline
+"Always retrieve, 1 call (Qwen)",0.07,0.7,0.63,0.59,0.67,0.74,0.67,1.0,1.0,0.43,0.4,0.003,0.387,0.017,0.6729999999999999,baseline
+IRCoT (Qwen),0.12,0.67,0.55,0.51,0.59,0.71,0.64,3.82,4.38,0.43,0.4,0.02,0.41700000000000004,0.047,0.623,multi-step
+FLARE (Qwen),0.09,0.66,0.57,0.53,0.61,0.71,0.62,2.23,1.66,0.42,0.4,0.013000000000000001,0.433,0.057,0.6629999999999999,multi-step
+Prompted agent (Qwen),0.05,0.65,0.6,0.56,0.64,0.78,0.55,0.74,0.44,0.45,0.44,0.0,0.223,0.003,0.51,multi-step
+R1-Searcher,0.07,0.52,0.44,0.4,0.49,0.82,0.38,1.2,1.1,0.46,0.44,0.003,0.083,0.01,0.18,rl-agent
+ReSearch,0.01,0.54,0.53,0.49,0.57,0.87,0.4,3.41,3.32,0.4,0.4,0.0,0.04,0.0,0.12300000000000001,rl-agent
+Search-R1,0.0,0.35,0.34,0.3,0.39,0.97,0.21,3.01,2.95,0.44,0.43,0.0,0.003,0.0,0.006999999999999999,rl-agent
+StepSearch,0.02,0.19,0.17,0.13,0.21,0.9,0.11,2.02,2.03,0.43,0.42,0.0,0.01,0.0,0.003,rl-agent

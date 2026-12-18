@@ -2,6 +2,44 @@
 
 The article itself is written without version history; this file records what changed between versions.
 
+## v6 (18 December 2026), GPU results of the v4-review experiments
+
+All GPU numbers below come from runs made by the author on RunPod (A100 SXM, L40S, RTX 6000 Ada). They were imported from the author's results summary (`SEARCHCAL_v5_GPU_results.md`) by `revision_scripts/import_gpu_results.py`, which checks each table for internal consistency. The raw run files were not available to the revision, so these numbers were not recomputed from them.
+
+**New results**
+- **E5, balanced 2×2 (G1)** moves back into the main text as §9.6 with Table 19. The confounded E5 table is removed.
+  - Without the "I don't know" instruction, no policy abstains: Abst-F1 0.00–0.12.
+  - With it, the multi-step Qwen methods score 0.65–0.67, against 0.69–0.70 for the baselines.
+  - With it, the RL agents score 0.19–0.54: precision 0.82–0.97, recall 0.11–0.40.
+  - On gold-removed questions with the instruction, the RL agents abstain at most 18% of the time.
+- **Held-out gate test (G6),** §9.2 and Table 11. Four frozen D-feature gates were run on 3,000 fresh questions per reader.
+  - Every gate beats a rate-matched random gate by 1.9–3.5 points.
+  - The pre-specified gate falls 5.0 points (Qwen) and 3.7 points (Llama) below always-retrieve.
+  - The necessity gates land between 0.1 points above and 1.7 points below always-retrieve, with 18–37% fewer calls.
+  - The learned-gate headline in the abstract, the claims table, the summary of findings and the conclusion now rests on this test.
+- **Label stability (G3),** Table 29.
+  - Labels from m = 8 and m = 16 samples agree on 97.0% (Qwen) and 95.4% (Llama) of questions, with κ 0.90 and 0.88.
+  - Split-half κ is 0.82 and 0.74.
+  - The "larger-sample relabelling pending" limitation is replaced.
+- **Native-format agent labels (G5),** Table 30. |K| rises for 6 of 7 agents, and OSR stays 0.97–1.00. The "relabelling pending" sentence is replaced.
+- **E6 rerun with per-request records (G4),** Table 36, which stays in the supplement as exploratory.
+  - Exact balanced accuracy, F1 and intervals are reported.
+  - The Spearman correlation is ρ = 0.10 (p = 0.79). The calls correlation is ρ = −0.02 (p = 0.98).
+  - The p-value in §7 is updated.
+
+**Other changes**
+- Abstract rewritten: learned gates on held-out data, the abstention result, and OSR stated as 97–100%.
+- Limitations now cover:
+  - the E5 agent prompt;
+  - a held-out test drawn from the same datasets;
+  - GPU tables imported, not recomputed.
+- Broader Impact: revision GPU hardware is listed and GPU-hours are stated as not recorded. Datasheet: new reproducibility paragraph and repro-table row.
+- Claims table: the learned-gate row is updated, and an abstention row is added.
+- `verify_claims.py` now checks 92 claims, 27 more than in v5. All pass.
+- `phase6_checks.py`: the outdated "p = 0.79" forbidden string is retired.
+- GPU bundle: the G6 question-draw bug is fixed. `exclude_ids` now passes raw dataset ids.
+- Still not run: G2 (native retriever) and G7 (abstention-aware agent).
+
 ## v5 (18 December 2026), response to the v4 review
 
 **Validation added**

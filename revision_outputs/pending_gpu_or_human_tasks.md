@@ -1,7 +1,12 @@
-# Pending GPU and human tasks (SEARCHCAL, v5 revision, 18 December 2026)
+# Pending GPU and human tasks (SEARCHCAL, v6 revision, 18 December 2026)
 
-Revision environment: 2 CPU cores, 15 GB RAM, **no GPU** (`nvidia-smi` not present). Every number in the v5
-manuscript is computed on CPU from the released per-question run files. No GPU experiment was run.
+Revision environment: 2 CPU cores, 15 GB RAM, **no GPU**. The CPU analyses are computed here from the released
+per-question run files. The GPU tasks G1, G3, G4, G5 and G6 were **run by the author** on 18 December 2026 on RunPod
+(A100 SXM, L40S, RTX 6000 Ada); their results were supplied as `revision_outputs/gpu_v5/SEARCHCAL_v5_GPU_results.md` and imported by
+`revision_scripts/import_gpu_results.py`, which checks each table for internal consistency
+(`revision_outputs/gpu_v5/import_checks.json`). The raw run files (`raw_g1_e5_abst2x2.tgz`, `raw_e6_labels.tgz`) and
+the author's `make_tables_v5_gpu.py` outputs were not available to this revision, so the GPU numbers were **not
+recomputed** here. GPU-hours were not recorded.
 
 **Correctness audit (done in v5, LLM judge only).** The 180 harmful-flip, 200 match-disagreement and 60
 gold-removed rows were labelled by **one LLM judge: Claude Opus 5.5**, the AI assistant that also drafted the
@@ -9,19 +14,18 @@ revision analyses. **Zero human annotators.** No agreement statistic exists. Lab
 `revision_outputs/audits_judged/*_llm_judge.csv` (rubric in `revision_scripts/audit_labels_llm_judge.py`).
 These are LLM-judge labels, not human judgements; the blank human templates remain in `revision_outputs/audits/`.
 
-## GPU tasks — runnable bundle `gpu_bundle/` (README, `run_all.sh`), none run yet
+## GPU tasks — bundle `gpu_bundle/` (README, `run_all.sh`, Colab notebook)
 
-| ID | Task | Review item | Script | Estimate |
-|---|---|---|---|---|
-| G1 | Balanced 2×2 abstention study (instruction × policy) on OverSearchQA and gold-removed NQ/PopQA | Major 2 | `g1_abstention_2x2.py` | 3–4 GPU-h per arm |
-| G2 | Native-retriever check for R1-Searcher and ReSearch (Search-R1 already native); BGE query prefix patched | Major 3 | `g2_native_retriever.py` | index build hours; 0.5–1.5 h per agent |
-| G3 | Label stability, m = 16 at T = 0.7 and 1.0 | Major 4 | `g3_label_stability.py` | 0.5–1 h |
-| G4 | E6 rerun keeping per-request records (exact balanced accuracy, F1, intervals) | Major 7 | `g4_e6_rerun.py` | ~1 h |
-| G5 | Relabel each RL agent with a closed-book prompt in its own trained format; report \|K\|,\|A\|,\|U\| and OSR | Major 3 | `g5_agent_relabel_native_format.py`, `g5_summarize.py` | 5–10 min per agent |
-| G6 | One-time held-out test of the pre-specified learned gate on 3,000 fresh questions (seed 1, disjoint from E1) | Majors 5, 8 | `g6_heldout_questions.py`, CPU `g6_score_heldout.py` (smoke-tested on CPU) | 1–2 h per reader |
-| G7 | Evaluate an efficiency- or abstention-aware agent (AdaSearch, Search-P1, GRACE, AWA-RL) if a checkpoint is released | Major 3 | add an `AgentSpec` (paper App. B.7) | per agent ~1 h |
-
-Estimates come from the repository timing table; none is measured.
+| ID | Task | Status | Where in v6 |
+|---|---|---|---|
+| G1 | Balanced 2×2 abstention study (instruction × policy) | **Done** (54/54 runs) | §9.6, Table 19 |
+| G2 | Native-retriever check for R1-Searcher and ReSearch | **Not run** (optional) | stated in §9 and Limitations |
+| G3 | Label stability, m = 16 at T = 0.7 and 1.0 | **Done** | §9 Labels, Table 29 (App. C) |
+| G4 | E6 rerun keeping per-request records | **Done** | App. D, Table 36 |
+| G5 | Agent relabel in each agent's own trained format | **Done** | §9.3, Table 30 (App. C) |
+| G6 | One-time held-out test of the pre-specified learned gate on 3,000 fresh questions per reader | **Done** (question-draw bug fixed before the run; fix now in the bundle) | §9.2, Table 11 |
+| G7 | Efficiency- or abstention-aware agent (AdaSearch, Search-P1, GRACE, AWA-RL) if a checkpoint is released | **Not run** (optional) | — |
+| G8 | Upload the raw GPU outputs (`raw_g1_e5_abst2x2.tgz`, `raw_e6_labels.tgz`, `g1/`, `g3/`, `g5/`, `e6/` CSVs, `make_tables_v5_gpu.py`) to the repository so the GPU tables can be recomputed from raw files | **Author** | `revision_outputs/gpu_v5/raw/` |
 
 ## Human or author tasks
 

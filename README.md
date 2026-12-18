@@ -14,7 +14,7 @@ retrievers, prompts and metrics. This repository holds both halves of the paper:
 > `runs/` is git-ignored). E6 summary statistics are reported in the paper, but its per-request outputs are not in
 > the release. Revision analyses (CPU-only) are in `revision_scripts/` and `revision_outputs/`.
 
-## Version 5 (18 December 2026)
+## Version 6 (18 December 2026)
 
 The manuscript (`survey/paper/`, compiled `survey/paper/main.pdf`) was revised in response to two rounds of review;
 `CHANGELOG.md` lists the changes.
@@ -23,8 +23,8 @@ The manuscript (`survey/paper/`, compiled `survey/paper/main.pdf`) was revised i
 |---|---|
 | `revision_scripts/` | CPU analysis chain that regenerates every number in the paper from the per-question runs (about 9 minutes on 2 CPU cores); `verify_claims.py` checks the numbers quoted in the LaTeX against the outputs |
 | `revision_outputs/` | All CSV/JSON outputs; `audits_judged/` holds the correctness-audit labels from **one LLM judge (Claude Opus 5.5), with no human annotator**; `audits/` holds blank templates for human annotation; `pending_gpu_or_human_tasks.md` lists what is still to do |
-| `gpu_bundle/` | GPU experiments requested by the reviewers (G1-G6), **not yet run**: open `gpu_bundle/SEARCHCAL_v5_all_GPU_tasks.ipynb` in Colab to run setup, the index and every task in one notebook, or see `gpu_bundle/README.md` |
-| `survey/paper/` | LaTeX source of the v5 manuscript (standard `article` class) |
+| `gpu_bundle/` | GPU experiments requested by the reviewers (G1-G7). G1, G3, G4, G5 and G6 were run by the author on 18 December 2026 (results in `revision_outputs/gpu_v5/`); G2 and G7 were not run. `gpu_bundle/SEARCHCAL_v5_all_GPU_tasks.ipynb` runs everything in one Colab notebook; see `gpu_bundle/README.md` |
+| `survey/paper/` | LaTeX source of the v6 manuscript (standard `article` class) |
 
 Data licences: see `DATA_LICENSE.md`. Records derived from OverSearchQA (CC BY-NC-ND 4.0) are not covered by the
 repository's CC BY 4.0 data licence.

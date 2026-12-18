@@ -15,6 +15,9 @@ PW = pd.read_csv(os.path.join(OUT, "s10_tost_power.csv"))
 RH = pd.read_csv(os.path.join(OUT, "audit_rates_hr.csv"))
 RM = pd.read_csv(os.path.join(OUT, "audit_rates_match.csv"))
 HA = pd.read_csv(os.path.join(OUT, "audit_hr_adjusted.csv"))
+GP = os.path.join(OUT, "gpu_v5")
+G1 = pd.read_csv(os.path.join(GP, "g1.csv")); G3 = pd.read_csv(os.path.join(GP, "g3.csv"))
+G5 = pd.read_csv(os.path.join(GP, "g5.csv")); G6 = pd.read_csv(os.path.join(GP, "g6.csv"))
 q, l = H["qwen"], H["llama"]
 pt = lambda x: f"{100 * x:+.1f}"
 ci = lambda a, b: f"[{100 * a:+.1f}, {100 * b:+.1f}]"
@@ -121,32 +124,39 @@ cn = lambda a, b: f"{min(a[0], b[0]):.2f}--{max(a[1], b[1]):.2f}"
 sr1s, sr1m = AR["searchr1_minus_qwen_always_single"], AR["searchr1_minus_qwen_always_multi"]
 ln = L[(L.model == "llama3.1-8b-it") & (L.gate == "learned:n:lr:D")].iloc[0]
 pre = L[L.gate == "learned:g:hgb:D"].set_index("model")
+PS = G6[G6.pre_specified].set_index("reader"); NG = G6[G6.gate.str.startswith("Need")]
+QG = G1[G1.group == "multi-step"]; BG = G1[G1.group == "baseline"]; RG = G1[G1.group == "rl-agent"]
 rows = [
     ("RL agents improve multi-hop but not single-hop accuracy (same backbone family)", "Tab.~\\ref{tab:e1-main}, \\ref{tab:per-dataset}",
      f"Search-R1 $-$ always: multi-hop $+13.6$ [$+11.3$, $+15.9$]; single-hop $-0.7$ [$-2.6$, $+1.1$] pts; LLM-judge adjusted {pt(sr1m['adjusted'])} and {pt(sr1s['adjusted'])}",
      "Released checkpoints under this harness; only Search-R1 uses its native retriever"),
     ("Trained agents search on almost every question they already know", "Tab.~\\ref{tab:e1-main}, Fig.~\\ref{fig:overunder}",
      f"OSR {H['agents_summary']['osr_range_rl'][0]:.2f}--{H['agents_summary']['osr_range_rl'][1]:.2f} for the seven RL agents",
-     "Agent labels are policy-specific (each checkpoint's own closed-book prompt)"),
+     f"Unchanged with labels in each agent's own prompt format (OSR {G5.osr_native.min():.2f}--{G5.osr_native.max():.2f}; Tab.~\\ref{{tab:native-relabel}})"),
     ("One retrieval call turns some known answers into errors", "Tab.~\\ref{tab:e1-main}, \\ref{tab:audit-hr}",
      f"HR($\\theta$) {q['HR_theta_macro']:.2f} [{q['HR_theta_macro_ci'][0]:.2f}, {q['HR_theta_macro_ci'][1]:.2f}] (Qwen), "
      f"{l['HR_theta_macro']:.2f} [{l['HR_theta_macro_ci'][0]:.2f}, {l['HR_theta_macro_ci'][1]:.2f}] (Llama); LLM-judge adjusted "
      f"{qa.adjusted_strict:.2f}--{qa.adjusted_lenient:.2f} and {la.adjusted_strict:.2f}--{la.adjusted_lenient:.2f}",
-     "Rests on about 90--100 known questions per dataset; one LLM judge"),
+     f"About 90--100 known questions per dataset; one LLM judge; 8-sample labels agree with 16-sample labels on {100 * G3.agreement_m8_m16_T1.min():.0f}--{100 * G3.agreement_m8_m16_T1.max():.0f}\\% ($\\kappa$ {G3.kappa_m8_m16_T1.min():.2f}--{G3.kappa_m8_m16_T1.max():.2f})"),
     ("Uncertainty gates versus a random gate at the same call rate: inconclusive", "Tab.~\\ref{tab:calibration}",
      f"{uq[0]:+.1f} to {max(uq[1], ul[1]):+.1f} pts; 0/14 equivalent ($\\pm$2), 0/14 superior after Holm",
      f"SE {pw.se_pts.min():.1f}--{pw.se_pts.max():.1f} pts: TOST power at $\\pm$2 is {pw.power_tost_2pt_if_true_diff_0.max():.2f}; detectable effect {pw.mde_superiority_80pct_pts.min():.1f}--{pw.mde_superiority_80pct_pts.max():.1f} pts"),
     ("Signals predict necessity, not the gain from retrieval", "Tab.~\\ref{tab:calibration}, Fig.~\\ref{fig:calibration}",
      f"AUROC for $n(x)$ 0.85--0.90 (learned 0.91--0.93); for $g^{{+}}$ {cn(q['calib_gain_auroc_unc_range'], l['calib_gain_auroc_unc_range'])} (learned {cn(q['calib_gain_auroc_learned_g_range'], l['calib_gain_auroc_learned_g_range'])})",
      "Two 7--8B readers; recalibration fitted out of fold"),
-    ("Realisable learned gates keep always-retrieve accuracy with fewer calls", "Tab.~\\ref{tab:learned-random}, \\ref{tab:learned-random-full}",
-     f"{len(eq)}/24 configurations equivalent to always ($\\pm$2, unadjusted); D/DSC ones save {100 * eqD.call_saving_vs_always.min():.0f}--{100 * eqD.call_saving_vs_always.max():.0f}\\% of calls; "
-     f"best {pt(ln.diff_vs_always)} {ci(ln.diff_vs_always_lo, ln.diff_vs_always_hi)} pts",
-     f"Selected among 24; pre-specified gate is {pt(pre.loc['qwen2.5-7b-it'].diff_vs_always)} and {pt(pre.loc['llama3.1-8b-it'].diff_vs_always)} pts below always"),
+    ("Realisable learned gates beat a random gate on fresh questions but not always-retrieve", "Tab.~\\ref{tab:heldout}, \\ref{tab:learned-random}",
+     f"3{{,}}000 fresh questions per reader: every gate {100 * G6.diff_vs_random.min():+.1f} to {100 * G6.diff_vs_random.max():+.1f} pts over rate-matched random; "
+     f"pre-specified gate {pt(PS.loc['Qwen2.5-7B-It'].diff_vs_always)} {ci(PS.loc['Qwen2.5-7B-It'].diff_vs_always_lo, PS.loc['Qwen2.5-7B-It'].diff_vs_always_hi)} (Qwen) and "
+     f"{pt(PS.loc['Llama-3.1-8B-It'].diff_vs_always)} {ci(PS.loc['Llama-3.1-8B-It'].diff_vs_always_lo, PS.loc['Llama-3.1-8B-It'].diff_vs_always_hi)} (Llama) vs always",
+     f"Necessity gates come within {abs(100 * NG.diff_vs_always.min()):.1f} pts of always with {100 * (1 - NG.calls.max()):.0f}--{100 * (1 - NG.calls.min()):.0f}\\% fewer calls; none is above always"),
     ("Better gating has bounded headroom", "Tab.~\\ref{tab:e1-main}",
      f"Oracle $+{q['oracle_gain_over_always_pts']:.1f}$ (Qwen), $+{l['oracle_gain_over_always_pts']:.1f}$ (Llama) pts over always with "
      f"{100 * q['oracle_call_saving_vs_always']:.0f}--{100 * l['oracle_call_saving_vs_always']:.0f}\\% fewer calls",
      "Privileged upper bound, scored on the same greedy outputs that define it"),
+    ("Multi-step search does not suppress abstention; RL agents rarely abstain", "Tab.~\\ref{tab:e5}",
+     f"With the same instruction: Abst-F1 {QG.abst_f1_with.min():.2f}--{QG.abst_f1_with.max():.2f} (multi-step, Qwen) vs {BG.abst_f1_with.min():.2f}--{BG.abst_f1_with.max():.2f} (one call or none); "
+     f"RL agents {RG.abst_f1_with.min():.2f}--{RG.abst_f1_with.max():.2f} (recall {RG.abst_recall_with.min():.2f}--{RG.abst_recall_with.max():.2f}); without it {G1.abst_f1_without.min():.2f}--{G1.abst_f1_without.max():.2f} for all",
+     "One reader; the instruction is appended to the agents' question text, which their training may not support"),
     ("Two calls keep most of four-call accuracy", "Tab.~\\ref{tab:e4}, Fig.~\\ref{fig:budget}",
      f"Acc@2/Acc@4 {H['e4_acc2_over_acc4_range_pct'][0]:.0f}--{H['e4_acc2_over_acc4_range_pct'][1]:.0f}\\%", "HotpotQA and MuSiQue; one run per cap"),
     ("Policies do not adapt their number of calls to retriever quality", "Tab.~\\ref{tab:e3}, \\ref{tab:e3-strat}",
@@ -158,8 +168,8 @@ rows = [
 table("claims.tex", "p{3.6cm}p{2.0cm}p{5.6cm}p{3.6cm}", "Claim & Evidence & Estimate [95\\% CI] & Caveat",
       [" & ".join(r) for r in rows],
       "Claims and the evidence behind them (English short-answer QA, Wikipedia-2018, E5-base-v2, 7--8B readers and released agent "
-      "checkpoints, greedy decoding). Point differences are in accuracy points. The missing-evidence (E5) and tool-calling (E6) studies "
-      "support no claim and are reported only in the supplement (Appendix~\\ref{app:supplement}).", "tab:claims", size="\\scriptsize", pos="t", star=True)
+      "checkpoints, greedy decoding). Point differences are in accuracy points. The tool-calling study (E6) is exploratory, supports no "
+      "claim and is reported only in the supplement (Appendix~\\ref{app:supplement}).", "tab:claims", size="\\scriptsize", pos="t", star=True)
 print("tables written:", "claims, learned_vs_random, learned_vs_random_full, per_dataset_random, audit_hr, audit_match")
 print("equivalent:", len(eq), "D/DSC savings", eqD.call_saving_vs_always.min(), eqD.call_saving_vs_always.max())
 print(eq[["model", "gate", "calls", "diff_vs_always", "p_tost_vs_always_2pt"]].to_string())

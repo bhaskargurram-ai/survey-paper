@@ -36,9 +36,11 @@ def fresh_data(cfg, n, seed):
     orig = load_data(cfg["data"])
     out = {}
     for ds, exs in orig.items():
+        # load_qa matches exclude_ids against the RAW dataset id, while Example.id is "name:split:raw_id"
+        raw = {e.id.split(":", 2)[2] for e in exs}
         out[ds] = load_qa(ds, split=cfg["data"].get("split"), n=n, seed=seed, cache_dir=cfg["data"].get("cache_dir"),
-                          exclude_ids={e.id for e in exs})
-        assert not ({e.id for e in out[ds]} & {e.id for e in exs})
+                          exclude_ids=raw)
+        assert not ({e.id for e in out[ds]} & {e.id for e in exs}), f"{ds}: fresh questions overlap the E1 questions"
     return orig, out
 
 

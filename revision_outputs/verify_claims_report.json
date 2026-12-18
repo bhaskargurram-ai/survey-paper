@@ -1,5 +1,5 @@
 {
- "n_claims": 65,
+ "n_claims": 92,
  "n_failed": 0,
  "results": [
   {
@@ -231,8 +231,8 @@
    "status": "ok"
   },
   {
-   "claim": "abstract: learned gates savings",
-   "file": "main.tex",
+   "claim": "Sec. 9: in-sample learned gates savings",
+   "file": "sections/09_unified_study.tex",
    "expected": "23--53\\% fewer calls",
    "status": "ok"
   },
@@ -347,25 +347,187 @@
   {
    "claim": "E6 Spearman rho (OSR), table caption",
    "file": "tables/e6_tools.tex",
-   "expected": "0.10 (exact permutation $p$ = 0.78",
+   "expected": "0.10 (exact permutation $p$ = 0.79)",
    "status": "ok"
   },
   {
    "claim": "E6 exact permutation p (OSR), Sec. 7",
    "file": "sections/07_a4_which_or_none.tex",
-   "expected": "exact permutation $p=0.78$",
+   "expected": "exact permutation $p=0.79$",
    "status": "ok"
   },
   {
-   "claim": "E6 calls rho and p, table caption",
-   "file": "tables/e6_tools.tex",
-   "expected": "0.03 ($p_\\text{exact}$ = 0.96)",
+   "claim": "E6 calls rho and p, supplement",
+   "file": "sections/appendix_supplement.tex",
+   "expected": "$\\rho=-0.02$, $p=0.98$",
    "status": "ok"
   },
   {
-   "claim": "Qwen E6 balanced accuracy",
-   "file": "tables/e6_tools.tex",
-   "expected": "0.70",
+   "claim": "Qwen E6 balanced accuracy with CI",
+   "file": "sections/appendix_supplement.tex",
+   "expected": "Qwen2.5-7B-It (0.71 [0.69, 0.73])",
+   "status": "ok"
+  },
+  {
+   "claim": "E6 AUROC P(need) range",
+   "file": "sections/appendix_supplement.tex",
+   "expected": "AUROC 0.67--0.79, every interval above 0.63",
+   "status": "ok"
+  },
+  {
+   "claim": "E6 verbal AUROC range",
+   "file": "sections/appendix_supplement.tex",
+   "expected": "(0.46--0.52)",
+   "status": "ok"
+  },
+  {
+   "claim": "E5 without-instruction F1 range",
+   "file": "sections/09_unified_study.tex",
+   "expected": "abstention F1 0.00--0.12 for all nine",
+   "status": "ok"
+  },
+  {
+   "claim": "E5 Qwen multi-step gains",
+   "file": "sections/09_unified_study.tex",
+   "expected": "every Qwen method gains 0.55--0.63, with lower interval bounds 0.51--0.59",
+   "status": "ok"
+  },
+  {
+   "claim": "E5 RL precision",
+   "file": "sections/09_unified_study.tex",
+   "expected": "precise (0.82--0.97)",
+   "status": "ok"
+  },
+  {
+   "claim": "E5 RL recall",
+   "file": "sections/09_unified_study.tex",
+   "expected": "rare (recall 0.11--0.40)",
+   "status": "ok"
+  },
+  {
+   "claim": "E5 RL gold-removed max",
+   "file": "sections/09_unified_study.tex",
+   "expected": "at most 18\\% of the time",
+   "status": "ok"
+  },
+  {
+   "claim": "E5 Qwen gold-removed NQ/PopQA",
+   "file": "sections/09_unified_study.tex",
+   "expected": "22--43\\% (NQ) and 51--77\\% (PopQA)",
+   "status": "ok"
+  },
+  {
+   "claim": "E5 answerable cost (as stated in the GPU summary)",
+   "file": "sections/09_unified_study.tex",
+   "expected": "costs 0.5--3.5 points of accuracy on the answerable half for retrieval methods and 7.4 for closed book",
+   "status": "ok"
+  },
+  {
+   "claim": "G3 agreement",
+   "file": "sections/09_unified_study.tex",
+   "expected": "97.0\\% (Qwen) and 95.4\\% (Llama)",
+   "status": "ok"
+  },
+  {
+   "claim": "G3 kappa",
+   "file": "sections/09_unified_study.tex",
+   "expected": "$\\kappa$ 0.90 and 0.88",
+   "status": "ok"
+  },
+  {
+   "claim": "G3 split-half kappa",
+   "file": "sections/09_unified_study.tex",
+   "expected": "$\\kappa$ 0.82 and 0.74",
+   "status": "ok"
+  },
+  {
+   "claim": "G3 max |K| change",
+   "file": "sections/09_unified_study.tex",
+   "expected": "by at most 11\\%",
+   "status": "ok"
+  },
+  {
+   "claim": "G5 OSR native range",
+   "file": "sections/09_unified_study.tex",
+   "expected": "OSR at 0.97--1.00 for every agent",
+   "status": "ok"
+  },
+  {
+   "claim": "G5 R1-Searcher K",
+   "file": "sections/09_unified_study.tex",
+   "expected": "R1-Searcher 168 to 417",
+   "status": "ok"
+  },
+  {
+   "claim": "G5 number of agents with higher K",
+   "file": "sections/09_unified_study.tex",
+   "expected": "for six of the seven agents",
+   "status": "ok"
+  },
+  {
+   "claim": "G6 vs random Qwen range",
+   "file": "sections/09_unified_study.tex",
+   "expected": "by 3.3--3.5 points with Qwen",
+   "status": "ok"
+  },
+  {
+   "claim": "G6 vs random Llama range",
+   "file": "sections/09_unified_study.tex",
+   "expected": "and 1.9--3.2 points with Llama",
+   "status": "ok"
+  },
+  {
+   "claim": "G6 pre-specified calls",
+   "file": "sections/09_unified_study.tex",
+   "expected": "retrieves on only 38\\% (Qwen) and 44\\% (Llama)",
+   "status": "ok"
+  },
+  {
+   "claim": "G6 pre-specified vs always",
+   "file": "sections/09_unified_study.tex",
+   "expected": "is 5.0 [3.7, 6.3] and 3.7 [2.5, 5.1] points",
+   "status": "ok"
+  },
+  {
+   "claim": "G6 Llama necessity gates",
+   "file": "sections/09_unified_study.tex",
+   "expected": "1.3 [0.2, 2.3] and 1.7 [0.6, 2.8] points below it",
+   "status": "ok"
+  },
+  {
+   "claim": "G6 necessity call savings Llama",
+   "file": "sections/09_unified_study.tex",
+   "expected": "at 33\\% and 37\\% fewer calls. No gate",
+   "status": "ok"
+  },
+  {
+   "claim": "G6 necessity call savings Qwen",
+   "file": "sections/09_unified_study.tex",
+   "expected": "at 18\\% and 23\\% fewer calls (both intervals include zero",
+   "status": "ok"
+  },
+  {
+   "claim": "G6 in-sample pre-specified calls",
+   "file": "sections/09_unified_study.tex",
+   "expected": "at 0.60 and 0.47 calls",
+   "status": "ok"
+  },
+  {
+   "claim": "abstract: held-out vs random",
+   "file": "main.tex",
+   "expected": "by 1.9--3.5 points",
+   "status": "ok"
+  },
+  {
+   "claim": "abstract: held-out vs always",
+   "file": "main.tex",
+   "expected": "(0.1 above to 5.0 below)",
+   "status": "ok"
+  },
+  {
+   "claim": "abstract: native OSR",
+   "file": "main.tex",
+   "expected": "search on 97--100\\%",
    "status": "ok"
   },
   {

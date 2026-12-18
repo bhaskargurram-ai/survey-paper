@@ -327,7 +327,9 @@ for r in E6.sort_values("over_call").itertuples():
     rows.append(f"{nm6[r.model]} & {r.call_rate:.2f} & {r.over_call:.2f} & {r.under_call:.2f} & {r.dec_acc:.2f} & {r.balanced_acc:.2f} & "
                 f"{r.macro_f1:.2f} & {r.call_f1:.2f} & {r.bfcl_over_call:.2f} & {r.auroc_pneed:.2f} & {r.auroc_verbal:.2f} & {r.osr_exact:.3f}")
 so, sc = E6S["osr_exact"], E6S["calls_exact"]
-table("e6_tools.tex", "lrrrrrrrrrrr",
+# v6: tab:e6 is now written by make_tables_gpu.py from the E6 rerun with per-request records;
+# the v3 derived-rate version is kept here only as an unused tuple for reference.
+_e6_v3_derived_unused = dict(name="e6_tools.tex", cols="lrrrrrrrrrrr", args=(
       "Model & Call rate & Over-call & Under-call & Dec.\\ acc & Bal.\\ acc & Macro-F1 & Call F1 & BFCL over-call & AUROC $P$(need) & AUROC verbal & E2 OSR",
       rows,
       "E6 (exploratory): transfer to tool calling. When2Call (1{,}000 requests; a call is correct for 36\\%) and BFCL v4 irrelevance (240). "
@@ -335,7 +337,7 @@ table("e6_tools.tex", "lrrrrrrrrrrr",
       "accuracy, macro-F1 and call F1 are derived from the reported rounded rates (per-request outputs are not in the release; "
       "\\S\\ref{sec:e6}). E2 OSR is recomputed exactly (prompted agent for the two readers). Spearman $\\rho$ between E2 OSR and When2Call "
       f"over-calling: {so['rho']:.2f} (exact permutation $p$ = {so['p_exact_perm_two_sided']:.2f}; $t$ approx.\\ {so['p_t_approx']:.2f}); between "
-      f"calls/question and over-calling: {sc['rho']:.2f} ($p_\\text{{exact}}$ = {sc['p_exact_perm_two_sided']:.2f}); $n = 9$.", "tab:e6", size="\\scriptsize")
+      f"calls/question and over-calling: {sc['rho']:.2f} ($p_\\text{{exact}}$ = {sc['p_exact_perm_two_sided']:.2f}); $n = 9$.", "tab:e6"), size="\\scriptsize")
 
 # ------------------------------------------------------------------ appendix: leaderboard with tokens_per_correct and lengths
 rows = []

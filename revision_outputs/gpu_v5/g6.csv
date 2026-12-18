@@ -1,0 +1,9 @@
+reader,gate,pre_specified,closed_book_acc,always_acc,acc,acc_lo,acc_hi,calls,diff_vs_always,diff_vs_always_lo,diff_vs_always_hi,random_matched,diff_vs_random,diff_vs_random_lo,diff_vs_random_hi
+Qwen2.5-7B-It,"Gain target, boosted trees (pre-specified)",True,0.236,0.404,0.354,0.338,0.37,0.38,-0.05,-0.063,-0.037,0.319,0.035,0.027,0.044
+Qwen2.5-7B-It,"Gain target, logistic",False,0.236,0.404,0.394,0.378,0.41,0.61,-0.01,-0.021,0.0,0.359,0.035,0.028,0.043
+Qwen2.5-7B-It,"Need target, boosted trees",False,0.236,0.404,0.399,0.383,0.416,0.77,-0.005,-0.013,0.003,0.364,0.035,0.027,0.042
+Qwen2.5-7B-It,"Need target, logistic",False,0.236,0.404,0.406,0.389,0.422,0.82,0.001,-0.006,0.008,0.373,0.033,0.026,0.039
+Llama-3.1-8B-It,"Gain target, boosted trees (pre-specified)",True,0.297,0.423,0.385,0.369,0.401,0.44,-0.037,-0.051,-0.025,0.362,0.024,0.015,0.032
+Llama-3.1-8B-It,"Gain target, logistic",False,0.297,0.423,0.373,0.357,0.389,0.35,-0.05,-0.064,-0.035,0.354,0.019,0.011,0.027
+Llama-3.1-8B-It,"Need target, boosted trees",False,0.297,0.423,0.41,0.393,0.427,0.67,-0.013,-0.023,-0.002,0.379,0.031,0.023,0.04
+Llama-3.1-8B-It,"Need target, logistic",False,0.297,0.423,0.406,0.39,0.423,0.63,-0.017,-0.028,-0.006,0.374,0.032,0.023,0.041

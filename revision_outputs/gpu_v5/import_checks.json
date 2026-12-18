@@ -1,0 +1,68 @@
+[
+ {
+  "check": "G1: delta = F1(w/) - F1(w/o) within rounding (0.015)",
+  "max_abs_err": 0.010000000000000009,
+  "ok": true
+ },
+ {
+  "check": "G1: F1(w/) = 2PR/(P+R) within rounding (0.015)",
+  "max_abs_err": 0.008031496062992138,
+  "ok": true
+ },
+ {
+  "check": "G1: point estimate inside its CI",
+  "ok": true
+ },
+ {
+  "check": "G3: K+A+U = 3000 in every labelling",
+  "ok": true
+ },
+ {
+  "check": "G3: paper's m=8 K/A shares match E1 headline (qwen)",
+  "K_share": 0.17833333333333334,
+  "E1_p_K": 0.1783333333333333,
+  "A_share": 0.05,
+  "E1_p_A": 0.05,
+  "ok": true
+ },
+ {
+  "check": "G3: paper's m=8 K/A shares match E1 headline (llama)",
+  "K_share": 0.20433333333333334,
+  "E1_p_K": 0.2043333333333333,
+  "A_share": 0.10533333333333333,
+  "E1_p_A": 0.1053333333333333,
+  "ok": true
+ },
+ {
+  "check": "G4: balanced acc = 1 - (over-call + under-call)/2 within rounding (0.015)",
+  "max_abs_err": 0.0050000000000000044,
+  "ok": true
+ },
+ {
+  "check": "G5: K+A+U = 3000 for every agent and labelling",
+  "ok": true
+ },
+ {
+  "check": "G5: original OSR within E1 range of RL agents",
+  "osr_range": [
+   0.988,
+   1.0
+  ],
+  "E1_range": [
+   0.9888888888888889,
+   1.0
+  ],
+  "ok": true
+ },
+ {
+  "check": "G6: diff vs always and vs random = acc differences within rounding (0.0015)",
+  "max_abs_err": 0.0010000000000000018,
+  "ok": true
+ },
+ {
+  "check": "G6 (information only): pooled-rate approximation of the matched random gate; not checkable exactly because the gate's per-dataset call rates are not in the summary",
+  "max_abs_gap": 0.020519999999999983,
+  "ok": true,
+  "informational": true
+ }
+]

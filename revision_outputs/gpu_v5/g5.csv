@@ -1,0 +1,8 @@
+agent,K_original,A_original,U_original,K_native,A_native,U_native,greedy_acc_original,greedy_acc_native,osr_original,osr_native
+Search-R1,411,261,2328,552,187,2261,0.22,0.23,0.998,0.998
+R1-Searcher,168,294,2538,417,191,2392,0.21,0.22,0.988,0.966
+ReSearch,551,132,2317,520,190,2290,0.22,0.22,1.0,1.0
+ASearcher,259,337,2404,469,298,2233,0.22,0.25,1.0,1.0
+StepSearch,366,319,2315,523,212,2265,0.22,0.24,1.0,1.0
+ZeroSearch,284,364,2352,553,164,2283,0.23,0.23,0.993,0.996
+HiPRAG,542,146,2312,603,280,2117,0.22,0.28,1.0,1.0
