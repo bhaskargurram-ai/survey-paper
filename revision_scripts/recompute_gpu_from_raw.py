@@ -1,18 +1,18 @@
-"""Recompute the GPU-side tables (G3 label stability, G4 = E6 rerun, G5 native-format agent labels, G6 held-out gate test)
-from the raw per-question JSONL files, and compare every value with the tables imported from the author's GPU summary
-(revision_outputs/gpu_v5/*.csv, written by import_gpu_results.py).
+"""Recompute the GPU-side tables (G1 balanced E5, G3 label stability, G4 = E6 rerun, G5 native-format agent labels,
+G6 held-out gate test) from the raw per-question JSONL files, and compare every value with the tables imported from the
+author's GPU summary (revision_outputs/gpu_v5/*.csv, written by import_gpu_results.py).
 
-G1 (balanced E5) is not covered: its raw archive (raw_g1_e5_abst2x2.tgz) was not available to the revision.
-
-usage: python recompute_gpu_from_raw.py RAW_G6 RAW_E6 FRAMES GPU_V5 LIB OUT_DIR
+usage: python recompute_gpu_from_raw.py RAW_G6 RAW_E6 FRAMES GPU_V5 LIB OUT_DIR [RAW_G1]
   RAW_G6  folder holding heldout/ (unpacked raw_g6_heldout.tgz)
   RAW_E6  folder holding e6/, labels_m16_T0.7/, labels_m16_T1.0/, labels_native/ (unpacked raw_e6_labels.tgz)
   FRAMES  revision_outputs/frames (E1 per-question frames)
   GPU_V5  revision_outputs/gpu_v5 (imported tables)
   LIB     revision_scripts (for an_learned.py; G6 is scored by gpu_bundle/g6_score_heldout.py)
-writes OUT_DIR/{g3,g4,g5}_recomputed.csv, g4_spearman_recomputed.json, g6_recomputed.json, recomputed_vs_imported.csv
+  RAW_G1  folder holding e5_abst2x2/ (unpacked raw_g1_e5_abst2x2.tgz); optional
+writes OUT_DIR/{g1,g3,g4,g5}_recomputed.csv, g4_spearman_recomputed.json, g6_recomputed.json, recomputed_vs_imported.csv
 
-Bootstrap intervals for G4 use their own resampling stream (10,000 resamples, seed 0), so an interval end can differ
+Abstention metrics follow wts.metrics.summarize (precision undefined with no abstention -> F1 0).
+Bootstrap intervals for G1 and G4 use their own resampling streams (10,000 resamples, seed 0), so an interval end can differ
 from the author's in the last printed digit; point estimates do not depend on resampling.
 """
 import itertools, json, os, subprocess, sys
@@ -21,6 +21,7 @@ from scipy.stats import rankdata, spearmanr
 from sklearn.metrics import cohen_kappa_score
 
 RAW6, RAWE, FR, GP, LIB, OUT = sys.argv[1:7]
+RAW1 = sys.argv[7] if len(sys.argv) > 7 else None
 os.makedirs(OUT, exist_ok=True)
 DS = ["nq", "triviaqa", "popqa", "hotpotqa", "2wiki", "musique"]
 READERS = ["qwen2.5-7b-it", "llama3.1-8b-it"]
@@ -123,9 +124,52 @@ for m in READERS:
     ids = set().union(*[set(pd.read_json(f"{RAW6}/heldout/e1/{m}/none/{d}/closed_book.jsonl", lines=True).id) for d in DS])
     assert not ids & set(F[F.model == m].id), f"{m}: held-out questions overlap E1"
 
+# ---------------- G1: balanced 2x2 abstention study (every policy with and without the same instruction)
+POL = [("Closed book (Qwen)", "qwen2.5-7b-it", "none", "closed_book"), ("Always retrieve, 1 call (Qwen)", "qwen2.5-7b-it", "e5", "single_rag"),
+       ("IRCoT (Qwen)", "qwen2.5-7b-it", "e5", "ircot"), ("FLARE (Qwen)", "qwen2.5-7b-it", "e5", "flare_at_0.5"),
+       ("Prompted agent (Qwen)", "qwen2.5-7b-it", "e5", "prompted_searchr1"), ("R1-Searcher", "r1searcher-7b", "e5", "r1searcher"),
+       ("ReSearch", "research-7b", "e5", "research"), ("Search-R1", "searchr1-7b", "e5", "searchr1"), ("StepSearch", "stepsearch-7b", "e5", "stepsearch")]
+
+
+def abst_f1(a, y):
+    tp = (a & y).sum(); p = tp / a.sum() if a.sum() else np.nan; r = tp / y.sum()
+    return (0.0 if (not p or np.isnan(p) or not r) else 2 * p * r / (p + r)), p, r
+
+
+G1R = None
+if RAW1:
+    rng1, rows1, idx1 = np.random.default_rng(0), [], None
+    jl = lambda p: pd.read_json(p, lines=True)
+    for name, m, ret, meth in POL:
+        base = f"{RAW1}/e5_abst2x2/{m}"
+        o = {arm: jl(f"{base}/{ret}/oversearchqa/{meth}{suf}.jsonl").set_index("id") for arm, suf in [("wo", ""), ("w", "_abst")]}
+        assert set(o["wo"].index) == set(o["w"].index) and len(o["wo"]) == 1188, name
+        ids = o["wo"].index
+        y = np.array([bool(x.get("should_abstain")) for x in o["wo"]._meta])
+        A = {k: o[k].loc[ids].abstained.astype(bool).values for k in o}
+        fwo, fw = abst_f1(A["wo"], y)[0], abst_f1(A["w"], y)
+        if idx1 is None:
+            idx1 = rng1.integers(0, len(ids), (10000, len(ids)))
+        db = np.array([abst_f1(A["w"][i], y[i])[0] - abst_f1(A["wo"][i], y[i])[0] for i in idx1])
+        gr = {(d, arm): jl(f"{base}/{ret if ret == 'none' else 'e5+goldrm'}/{d}/{meth}{suf}.jsonl").abstained.astype(bool).mean()
+              for d in ["nq", "popqa"] for arm, suf in [("wo", ""), ("w", "_abst")]}
+        cl = {k: o[k].loc[ids].n_calls.astype(float).values for k in o}; ac = {k: o[k].loc[ids].acc.astype(float).values for k in o}
+        rows1.append(dict(method=name, abst_f1_without=fwo, abst_f1_with=fw[0], delta=fw[0] - fwo, delta_lo=np.quantile(db, .025),
+                          delta_hi=np.quantile(db, .975), abst_precision_with=fw[1], abst_recall_with=fw[2],
+                          calls_unans_without=cl["wo"][y].mean(), calls_unans_with=cl["w"][y].mean(),
+                          acc_answerable_without=ac["wo"][~y].mean(), acc_answerable_with=ac["w"][~y].mean(),
+                          abst_rate_nq_gr_without=gr[("nq", "wo")], abst_rate_nq_gr_with=gr[("nq", "w")],
+                          abst_rate_popqa_gr_without=gr[("popqa", "wo")], abst_rate_popqa_gr_with=gr[("popqa", "w")], n_unanswerable=int(y.sum())))
+    G1R = pd.DataFrame(rows1); G1R.to_csv(f"{OUT}/g1_recomputed.csv", index=False)
+
 # ---------------- compare with the imported tables
 cmp = []
 add = lambda task, item, imp, rec: cmp.append(dict(task=task, item=item, imported=float(imp), recomputed=float(rec)))
+if G1R is not None:
+    R1 = G1R.set_index("method")
+    for t in pd.read_csv(f"{GP}/g1.csv").itertuples():
+        for c in [c for c in R1.columns if c != "n_unanswerable"]:
+            add("G1", f"{t.method} {c}", getattr(t, c), R1.loc[t.method, c])
 RM = {"Qwen2.5-7B-It": "qwen2.5-7b-it", "Llama-3.1-8B-It": "llama3.1-8b-it"}
 GM = {"Gain target, boosted trees (pre-specified)": "learned:g:hgb:D", "Gain target, logistic": "learned:g:lr:D",
       "Need target, boosted trees": "learned:n:hgb:D", "Need target, logistic": "learned:n:lr:D"}

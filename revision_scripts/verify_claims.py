@@ -37,8 +37,14 @@ G4S = json.load(open(os.path.join(GP, "g4_spearman.json")))
 q4 = G4[G4.model == "Qwen2.5-7B-It"].iloc[0]
 QW = G1[(G1.group == "multi-step") & G1.method.str.contains("Qwen")]; QA = G1[G1.method.str.contains("Qwen")]
 RG = G1[G1.group == "rl-agent"]
-_md = open(os.path.join(OUT, "gpu_v5", "SEARCHCAL_v5_GPU_results.md"), encoding="utf-8").read()
-MDC = re.search(r"Cost on the answerable half: ([\d.]+)–([\d.]+) accuracy points for retrieval methods, ([\d.]+) for closed book", _md).groups()
+# answerable-half costs need unrounded accuracies: from the raw-file recomputation (gpu_v6_check), else the GPU summary's text
+_g1r = os.path.join(OUT, "gpu_v6_check", "g1_recomputed.csv")
+if os.path.exists(_g1r):
+    _r = pd.read_csv(_g1r); _c = 100 * (_r.acc_answerable_without - _r.acc_answerable_with); _cb = _r.method.str.startswith("Closed")
+    MDC = (f"{_c[~_cb].min():.1f}", f"{_c[~_cb].max():.1f}", f"{_c[_cb].iloc[0]:.1f}")
+else:
+    _md = open(os.path.join(OUT, "gpu_v5", "SEARCHCAL_v5_GPU_results.md"), encoding="utf-8").read()
+    MDC = re.search(r"Cost on the answerable half: ([\d.]+)–([\d.]+) accuracy points for retrieval methods, ([\d.]+) for closed book", _md).groups()
 G1["cost"] = G1.acc_answerable_without - G1.acc_answerable_with
 RET = G1[~G1.method.str.startswith("Closed")]; CB = G1[G1.method.str.startswith("Closed")].iloc[0]
 g3q, g3l = (G3[G3.reader == r].iloc[0] for r in ["Qwen2.5-7B-It", "Llama-3.1-8B-It"])
@@ -156,7 +162,7 @@ claims = [
     ("E5 RL gold-removed max", "sections/09_unified_study.tex", f"at most {100 * max(RG.abst_rate_nq_gr_with.max(), RG.abst_rate_popqa_gr_with.max()):.0f}\\% of the time"),
     ("E5 Qwen gold-removed NQ/PopQA", "sections/09_unified_study.tex", f"{100 * QA.abst_rate_nq_gr_with.min():.0f}--{100 * QA.abst_rate_nq_gr_with.max():.0f}\\% (NQ) and {100 * QA.abst_rate_popqa_gr_with.min():.0f}--{100 * QA.abst_rate_popqa_gr_with.max():.0f}\\% (PopQA)"),
     # the answerable-half costs are computed from unrounded accuracies, which only the GPU summary's text gives
-    ("E5 answerable cost (as stated in the GPU summary)", "sections/09_unified_study.tex", "costs {}--{} points of accuracy on the answerable half for retrieval methods and {} for closed book".format(*MDC)),
+    ("E5 answerable cost (recomputed from raw outputs)", "sections/09_unified_study.tex", "costs {}--{} points of accuracy on the answerable half for retrieval methods and {} for closed book".format(*MDC)),
     # G3 label stability
     ("G3 agreement", "sections/09_unified_study.tex", f"{100 * g3q.agreement_m8_m16_T1:.1f}\\% (Qwen) and {100 * g3l.agreement_m8_m16_T1:.1f}\\% (Llama)"),
     ("G3 kappa", "sections/09_unified_study.tex", f"$\\kappa$ {f2(g3q.kappa_m8_m16_T1)} and {f2(g3l.kappa_m8_m16_T1)}"),

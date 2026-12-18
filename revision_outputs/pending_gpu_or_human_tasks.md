@@ -4,11 +4,11 @@ Revision environment: 2 CPU cores, 15 GB RAM, **no GPU**. The CPU analyses are c
 per-question run files. The GPU tasks G1, G3, G4, G5 and G6 were **run by the author** on 18 December 2026 on RunPod
 (A100 SXM, L40S, RTX 6000 Ada); their results were supplied as `revision_outputs/gpu_v5/SEARCHCAL_v5_GPU_results.md` and imported by
 `revision_scripts/import_gpu_results.py`, which checks each table for internal consistency
-(`revision_outputs/gpu_v5/import_checks.json`). The author then supplied `raw_g6_heldout.tgz` and `raw_e6_labels.tgz`
-(now in `revision_outputs/gpu_v5/raw/`); `revision_scripts/recompute_gpu_from_raw.py` recomputes G3, G4, G5 and G6 from
-them: 339 of 341 imported values agree within rounding, the other two being G4 bootstrap interval ends that differ by
-0.01 (`revision_outputs/gpu_v6_check/recomputed_vs_imported.csv`). `raw_g1_e5_abst2x2.tgz` was not supplied, so **G1
-(Table 19) is still not recomputed**. GPU-hours were not recorded.
+(`revision_outputs/gpu_v5/import_checks.json`). The author then supplied all three raw archives
+(`raw_g1_e5_abst2x2.tgz`, `raw_g6_heldout.tgz`, `raw_e6_labels.tgz`, now in `revision_outputs/gpu_v5/raw/`);
+`revision_scripts/recompute_gpu_from_raw.py` recomputes G1, G3, G4, G5 and G6 from them: 474 of 476 imported values
+agree within rounding, the other two being G4 bootstrap interval ends that differ by 0.01
+(`revision_outputs/gpu_v6_check/recomputed_vs_imported.csv`). GPU-hours were not recorded.
 
 **Correctness audit (done in v5, LLM judge only).** The 180 harmful-flip, 200 match-disagreement and 60
 gold-removed rows were labelled by **one LLM judge: Claude Opus 5.5**, the AI assistant that also drafted the
@@ -27,7 +27,7 @@ These are LLM-judge labels, not human judgements; the blank human templates rema
 | G5 | Agent relabel in each agent's own trained format | **Done** | §9.3, Table 30 (App. C) |
 | G6 | One-time held-out test of the pre-specified learned gate on 3,000 fresh questions per reader | **Done** (question-draw bug fixed before the run; fix now in the bundle) | §9.2, Table 11 |
 | G7 | Efficiency- or abstention-aware agent (AdaSearch, Search-P1, GRACE, AWA-RL) if a checkpoint is released | **Not run** (optional) | — |
-| G8 | Raw GPU outputs in the repository | **Partly done**: G3–G6 raw files added and recomputed; **`raw_g1_e5_abst2x2.tgz` still missing** (G1 not recomputable) | `revision_outputs/gpu_v5/raw/` |
+| G8 | Raw GPU outputs in the repository | **Done**: all three archives added; G1 and G3–G6 recomputed from them | `revision_outputs/gpu_v5/raw/` |
 
 ## Human or author tasks
 

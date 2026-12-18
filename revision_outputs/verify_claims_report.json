@@ -417,7 +417,7 @@
    "status": "ok"
   },
   {
-   "claim": "E5 answerable cost (as stated in the GPU summary)",
+   "claim": "E5 answerable cost (recomputed from raw outputs)",
    "file": "sections/09_unified_study.tex",
    "expected": "costs 0.5--3.5 points of accuracy on the answerable half for retrieval methods and 7.4 for closed book",
    "status": "ok"

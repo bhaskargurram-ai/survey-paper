@@ -6,7 +6,7 @@ The article itself is written without version history; this file records what ch
 
 All GPU numbers below come from runs made by the author on RunPod (A100 SXM, L40S, RTX 6000 Ada). They were imported from the author's results summary (`SEARCHCAL_v5_GPU_results.md`) by `revision_scripts/import_gpu_results.py`, which checks each table for internal consistency.
 
-**Raw-file check (added the same day).** The raw per-question outputs for G3–G6 (`raw_g6_heldout.tgz`, `raw_e6_labels.tgz`) are now in `revision_outputs/gpu_v5/raw/`. `revision_scripts/recompute_gpu_from_raw.py` recomputes G3, G4, G5 and G6 from them. 339 of the 341 imported values agree within rounding, and every point estimate agrees. The two exceptions are G4 bootstrap interval ends that differ by 0.01 because the resampling stream differs. The manuscript is unchanged apart from provenance wording in Limitations, the AI statement, the datasheet and the README. The raw G1 archive was not supplied, so Table 19 is still checked only for internal consistency.
+**Raw-file check (added the same day).** All three raw per-question archives (`raw_g1_e5_abst2x2.tgz`, `raw_g6_heldout.tgz`, `raw_e6_labels.tgz`) are now in `revision_outputs/gpu_v5/raw/`. `revision_scripts/recompute_gpu_from_raw.py` recomputes G1, G3, G4, G5 and G6 from them. 474 of the 476 imported values agree within rounding, and every point estimate agrees. The two exceptions are G4 bootstrap interval ends that differ by 0.01 because the resampling stream differs. The manuscript is unchanged apart from provenance wording in Limitations, the AI statement, the datasheet and the README.
 
 **New results**
 - **E5, balanced 2×2 (G1)** moves back into the main text as §9.6 with Table 19. The confounded E5 table is removed.
