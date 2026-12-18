@@ -1,0 +1,342 @@
+task,item,imported,recomputed,abs_diff,within_rounding,bootstrap_interval_end
+G6,Qwen2.5-7B-It learned:g:hgb:D acc,0.354,0.3543333333333334,0.00033333333333340764,True,False
+G6,Qwen2.5-7B-It learned:g:hgb:D acc_lo,0.338,0.3383333333333333,0.0003333333333332966,True,True
+G6,Qwen2.5-7B-It learned:g:hgb:D acc_hi,0.37,0.3703333333333333,0.0003333333333332966,True,True
+G6,Qwen2.5-7B-It learned:g:hgb:D calls,0.38,0.37833333333333335,0.0016666666666666496,True,False
+G6,Qwen2.5-7B-It learned:g:hgb:D diff_vs_always,-0.05,-0.05000000000000001,6.938893903907228e-18,True,False
+G6,Qwen2.5-7B-It learned:g:hgb:D diff_vs_always_lo,-0.063,-0.06333333333333332,0.0003333333333333244,True,True
+G6,Qwen2.5-7B-It learned:g:hgb:D diff_vs_always_hi,-0.037,-0.03699999999999999,6.938893903907228e-18,True,True
+G6,Qwen2.5-7B-It learned:g:hgb:D random_matched,0.319,0.31893733333333335,6.266666666665532e-05,True,False
+G6,Qwen2.5-7B-It learned:g:hgb:D diff_vs_random,0.035,0.03539599999999999,0.00039599999999998664,True,False
+G6,Qwen2.5-7B-It learned:g:hgb:D diff_vs_random_lo,0.027,0.026755783333333328,0.00024421666666667174,True,True
+G6,Qwen2.5-7B-It learned:g:hgb:D diff_vs_random_hi,0.044,0.044040149999999986,4.0149999999988806e-05,True,True
+G6,Qwen2.5-7B-It learned:g:hgb:D closed_book_acc,0.236,0.2356666666666667,0.0003333333333332966,True,False
+G6,Qwen2.5-7B-It learned:g:hgb:D always_acc,0.404,0.4043333333333334,0.00033333333333335213,True,False
+G6,Qwen2.5-7B-It learned:g:lr:D acc,0.394,0.39399999999999996,5.551115123125783e-17,True,False
+G6,Qwen2.5-7B-It learned:g:lr:D acc_lo,0.378,0.37799999999999995,5.551115123125783e-17,True,True
+G6,Qwen2.5-7B-It learned:g:lr:D acc_hi,0.41,0.4103333333333334,0.00033333333333340764,True,True
+G6,Qwen2.5-7B-It learned:g:lr:D calls,0.61,0.6096666666666667,0.0003333333333332966,True,False
+G6,Qwen2.5-7B-It learned:g:lr:D diff_vs_always,-0.01,-0.010333333333333333,0.00033333333333333305,True,False
+G6,Qwen2.5-7B-It learned:g:lr:D diff_vs_always_lo,-0.021,-0.020666666666666663,0.00033333333333333826,True,True
+G6,Qwen2.5-7B-It learned:g:lr:D diff_vs_always_hi,0.0,0.0,0.0,True,True
+G6,Qwen2.5-7B-It learned:g:lr:D random_matched,0.359,0.3585386666666667,0.0004613333333332581,True,False
+G6,Qwen2.5-7B-It learned:g:lr:D diff_vs_random,0.035,0.03546133333333333,0.0004613333333333275,True,False
+G6,Qwen2.5-7B-It learned:g:lr:D diff_vs_random_lo,0.028,0.02813585,0.00013584999999999986,True,True
+G6,Qwen2.5-7B-It learned:g:lr:D diff_vs_random_hi,0.043,0.04291333333333333,8.666666666666545e-05,True,True
+G6,Qwen2.5-7B-It learned:g:lr:D closed_book_acc,0.236,0.2356666666666667,0.0003333333333332966,True,False
+G6,Qwen2.5-7B-It learned:g:lr:D always_acc,0.404,0.4043333333333334,0.00033333333333335213,True,False
+G6,Qwen2.5-7B-It learned:n:hgb:D acc,0.399,0.39933333333333326,0.0003333333333332411,True,False
+G6,Qwen2.5-7B-It learned:n:hgb:D acc_lo,0.383,0.38266666666666665,0.00033333333333335213,True,True
+G6,Qwen2.5-7B-It learned:n:hgb:D acc_hi,0.416,0.41567499999999996,0.0003250000000000197,True,True
+G6,Qwen2.5-7B-It learned:n:hgb:D calls,0.77,0.7693333333333333,0.0006666666666667043,True,False
+G6,Qwen2.5-7B-It learned:n:hgb:D diff_vs_always,-0.005,-0.004999999999999998,1.734723475976807e-18,True,False
+G6,Qwen2.5-7B-It learned:n:hgb:D diff_vs_always_lo,-0.013,-0.013333333333333334,0.0003333333333333348,True,True
+G6,Qwen2.5-7B-It learned:n:hgb:D diff_vs_always_hi,0.003,0.003333333333333334,0.0003333333333333339,True,True
+G6,Qwen2.5-7B-It learned:n:hgb:D random_matched,0.364,0.36449266666666663,0.0004926666666666413,True,False
+G6,Qwen2.5-7B-It learned:n:hgb:D diff_vs_random,0.035,0.034840666666666666,0.0001593333333333377,True,False
+G6,Qwen2.5-7B-It learned:n:hgb:D diff_vs_random_lo,0.027,0.027401683333333333,0.00040168333333333306,True,True
+G6,Qwen2.5-7B-It learned:n:hgb:D diff_vs_random_hi,0.042,0.04227335000000001,0.00027335000000000553,True,True
+G6,Qwen2.5-7B-It learned:n:hgb:D closed_book_acc,0.236,0.2356666666666667,0.0003333333333332966,True,False
+G6,Qwen2.5-7B-It learned:n:hgb:D always_acc,0.404,0.4043333333333334,0.00033333333333335213,True,False
+G6,Qwen2.5-7B-It learned:n:lr:D acc,0.406,0.4056666666666666,0.00033333333333340764,True,False
+G6,Qwen2.5-7B-It learned:n:lr:D acc_lo,0.389,0.3893333333333334,0.00033333333333340764,True,True
+G6,Qwen2.5-7B-It learned:n:lr:D acc_hi,0.422,0.422,0.0,True,True
+G6,Qwen2.5-7B-It learned:n:lr:D calls,0.82,0.8190000000000001,0.0009999999999998899,True,False
+G6,Qwen2.5-7B-It learned:n:lr:D diff_vs_always,0.001,0.0013333333333333333,0.00033333333333333327,True,False
+G6,Qwen2.5-7B-It learned:n:lr:D diff_vs_always_lo,-0.006,-0.005999999999999999,8.673617379884035e-19,True,True
+G6,Qwen2.5-7B-It learned:n:lr:D diff_vs_always_hi,0.008,0.008333333333333333,0.00033333333333333305,True,True
+G6,Qwen2.5-7B-It learned:n:lr:D random_matched,0.373,0.3730873333333333,8.733333333332816e-05,True,False
+G6,Qwen2.5-7B-It learned:n:lr:D diff_vs_random,0.033,0.03257933333333334,0.00042066666666665947,True,False
+G6,Qwen2.5-7B-It learned:n:lr:D diff_vs_random_lo,0.026,0.026024433333333336,2.4433333333337415e-05,True,True
+G6,Qwen2.5-7B-It learned:n:lr:D diff_vs_random_hi,0.039,0.039155416666666665,0.00015541666666666482,True,True
+G6,Qwen2.5-7B-It learned:n:lr:D closed_book_acc,0.236,0.2356666666666667,0.0003333333333332966,True,False
+G6,Qwen2.5-7B-It learned:n:lr:D always_acc,0.404,0.4043333333333334,0.00033333333333335213,True,False
+G6,Llama-3.1-8B-It learned:g:hgb:D acc,0.385,0.3853333333333333,0.0003333333333332966,True,False
+G6,Llama-3.1-8B-It learned:g:hgb:D acc_lo,0.369,0.36933333333333335,0.00033333333333335213,True,True
+G6,Llama-3.1-8B-It learned:g:hgb:D acc_hi,0.401,0.4013333333333333,0.0003333333333332966,True,True
+G6,Llama-3.1-8B-It learned:g:hgb:D calls,0.44,0.442,0.0020000000000000018,True,False
+G6,Llama-3.1-8B-It learned:g:hgb:D diff_vs_always,-0.037,-0.037333333333333336,0.00033333333333333826,True,False
+G6,Llama-3.1-8B-It learned:g:hgb:D diff_vs_always_lo,-0.051,-0.05066666666666666,0.00033333333333333826,True,True
+G6,Llama-3.1-8B-It learned:g:hgb:D diff_vs_always_hi,-0.025,-0.024666666666666667,0.0003333333333333348,True,True
+G6,Llama-3.1-8B-It learned:g:hgb:D random_matched,0.362,0.3618273333333333,0.00017266666666670982,True,False
+G6,Llama-3.1-8B-It learned:g:hgb:D diff_vs_random,0.024,0.023506,0.0004940000000000014,True,False
+G6,Llama-3.1-8B-It learned:g:hgb:D diff_vs_random_lo,0.015,0.014807766666666665,0.00019223333333333488,True,True
+G6,Llama-3.1-8B-It learned:g:hgb:D diff_vs_random_hi,0.032,0.03204213333333332,4.2133333333319034e-05,True,True
+G6,Llama-3.1-8B-It learned:g:hgb:D closed_book_acc,0.297,0.29733333333333334,0.00033333333333335213,True,False
+G6,Llama-3.1-8B-It learned:g:hgb:D always_acc,0.423,0.4226666666666667,0.0003333333333332966,True,False
+G6,Llama-3.1-8B-It learned:g:lr:D acc,0.373,0.373,0.0,True,False
+G6,Llama-3.1-8B-It learned:g:lr:D acc_lo,0.357,0.3573333333333334,0.00033333333333340764,True,True
+G6,Llama-3.1-8B-It learned:g:lr:D acc_hi,0.389,0.3893333333333333,0.0003333333333332966,True,True
+G6,Llama-3.1-8B-It learned:g:lr:D calls,0.35,0.353,0.0030000000000000027,True,False
+G6,Llama-3.1-8B-It learned:g:lr:D diff_vs_always,-0.05,-0.04966666666666667,0.0003333333333333313,True,False
+G6,Llama-3.1-8B-It learned:g:lr:D diff_vs_always_lo,-0.064,-0.06366666666666666,0.00033333333333333826,True,True
+G6,Llama-3.1-8B-It learned:g:lr:D diff_vs_always_hi,-0.035,-0.035333333333333335,0.0003333333333333313,True,True
+G6,Llama-3.1-8B-It learned:g:lr:D random_matched,0.354,0.3536713333333334,0.0003286666666665883,True,False
+G6,Llama-3.1-8B-It learned:g:lr:D diff_vs_random,0.019,0.019328666666666668,0.0003286666666666681,True,False
+G6,Llama-3.1-8B-It learned:g:lr:D diff_vs_random_lo,0.011,0.011399033333333334,0.0003990333333333349,True,True
+G6,Llama-3.1-8B-It learned:g:lr:D diff_vs_random_hi,0.027,0.02712688333333333,0.00012688333333333093,True,True
+G6,Llama-3.1-8B-It learned:g:lr:D closed_book_acc,0.297,0.29733333333333334,0.00033333333333335213,True,False
+G6,Llama-3.1-8B-It learned:g:lr:D always_acc,0.423,0.4226666666666667,0.0003333333333332966,True,False
+G6,Llama-3.1-8B-It learned:n:hgb:D acc,0.41,0.41,0.0,True,False
+G6,Llama-3.1-8B-It learned:n:hgb:D acc_lo,0.393,0.3933333333333333,0.0003333333333332966,True,True
+G6,Llama-3.1-8B-It learned:n:hgb:D acc_hi,0.427,0.42666666666666664,0.00033333333333335213,True,True
+G6,Llama-3.1-8B-It learned:n:hgb:D calls,0.67,0.6723333333333333,0.0023333333333332984,True,False
+G6,Llama-3.1-8B-It learned:n:hgb:D diff_vs_always,-0.013,-0.012666666666666666,0.00033333333333333305,True,False
+G6,Llama-3.1-8B-It learned:n:hgb:D diff_vs_always_lo,-0.023,-0.022999999999999996,3.469446951953614e-18,True,True
+G6,Llama-3.1-8B-It learned:n:hgb:D diff_vs_always_hi,-0.002,-0.0023333333333333344,0.00033333333333333435,True,True
+G6,Llama-3.1-8B-It learned:n:hgb:D random_matched,0.379,0.3788646666666667,0.00013533333333332065,True,False
+G6,Llama-3.1-8B-It learned:n:hgb:D diff_vs_random,0.031,0.031135333333333338,0.000135333333333338,True,False
+G6,Llama-3.1-8B-It learned:n:hgb:D diff_vs_random_lo,0.023,0.02286453333333334,0.00013546666666666013,True,True
+G6,Llama-3.1-8B-It learned:n:hgb:D diff_vs_random_hi,0.04,0.03953201666666667,0.00046798333333333136,True,True
+G6,Llama-3.1-8B-It learned:n:hgb:D closed_book_acc,0.297,0.29733333333333334,0.00033333333333335213,True,False
+G6,Llama-3.1-8B-It learned:n:hgb:D always_acc,0.423,0.4226666666666667,0.0003333333333332966,True,False
+G6,Llama-3.1-8B-It learned:n:lr:D acc,0.406,0.40599999999999997,5.551115123125783e-17,True,False
+G6,Llama-3.1-8B-It learned:n:lr:D acc_lo,0.39,0.38966666666666666,0.00033333333333335213,True,True
+G6,Llama-3.1-8B-It learned:n:lr:D acc_hi,0.423,0.4226666666666667,0.0003333333333332966,True,True
+G6,Llama-3.1-8B-It learned:n:lr:D calls,0.63,0.6306666666666666,0.0006666666666665932,True,False
+G6,Llama-3.1-8B-It learned:n:lr:D diff_vs_always,-0.017,-0.016666666666666666,0.0003333333333333348,True,False
+G6,Llama-3.1-8B-It learned:n:lr:D diff_vs_always_lo,-0.028,-0.027666666666666666,0.0003333333333333348,True,True
+G6,Llama-3.1-8B-It learned:n:lr:D diff_vs_always_hi,-0.006,-0.005666666666666666,0.0003333333333333339,True,True
+G6,Llama-3.1-8B-It learned:n:lr:D random_matched,0.374,0.3741206666666666,0.00012066666666660231,True,False
+G6,Llama-3.1-8B-It learned:n:lr:D diff_vs_random,0.032,0.03187933333333332,0.00012066666666667863,True,False
+G6,Llama-3.1-8B-It learned:n:lr:D diff_vs_random_lo,0.023,0.0231624,0.00016240000000000004,True,True
+G6,Llama-3.1-8B-It learned:n:lr:D diff_vs_random_hi,0.041,0.0406937,0.0003063000000000024,True,True
+G6,Llama-3.1-8B-It learned:n:lr:D closed_book_acc,0.297,0.29733333333333334,0.00033333333333335213,True,False
+G6,Llama-3.1-8B-It learned:n:lr:D always_acc,0.423,0.4226666666666667,0.0003333333333332966,True,False
+G4,R1-Searcher call_rate,0.17,0.168,0.0020000000000000018,True,False
+G4,R1-Searcher over_call,0.18,0.17573872472783825,0.004261275272161746,True,False
+G4,R1-Searcher under_call,0.85,0.84593837535014,0.0040616246498599295,True,False
+G4,R1-Searcher decision_acc,0.58,0.585,0.0050000000000000044,True,False
+G4,R1-Searcher balanced_acc,0.49,0.48916144996101085,0.0008385500389891387,True,False
+G4,R1-Searcher balanced_acc_lo,0.47,0.4650587161559292,0.004941283844070776,True,True
+G4,R1-Searcher balanced_acc_hi,0.51,0.5129066257267684,0.0029066257267683637,True,True
+G4,R1-Searcher macro_f1,0.46,0.46408393866020986,0.00408393866020984,True,False
+G4,R1-Searcher call_f1,0.21,0.20952380952380953,0.0004761904761904634,True,False
+G4,R1-Searcher bfcl_over_call,0.23,0.225,0.0050000000000000044,True,False
+G4,R1-Searcher auroc_pneed,0.71,0.7140156218008199,0.004015621800819935,True,False
+G4,R1-Searcher auroc_pneed_lo,0.68,0.6814122996583483,0.001412299658348215,True,True
+G4,R1-Searcher auroc_pneed_hi,0.75,0.7448524551634632,0.005147544836536788,False,True
+G4,R1-Searcher auroc_verbal,0.49,0.4939947985415006,0.003994798541500588,True,False
+G4,R1-Searcher e2_osr,0.989,0.9888888888888889,0.00011111111111106187,True,False
+G4,ASearcher call_rate,0.28,0.277,0.0030000000000000027,True,False
+G4,ASearcher over_call,0.26,0.25972006220839816,0.0002799377916018475,True,False
+G4,ASearcher under_call,0.69,0.6918767507002801,0.0018767507002801498,True,False
+G4,ASearcher decision_acc,0.59,0.586,0.0040000000000000036,True,False
+G4,ASearcher balanced_acc,0.52,0.5242015935456609,0.004201593545660853,True,False
+G4,ASearcher balanced_acc_lo,0.5,0.495100830417033,0.004899169582966989,True,True
+G4,ASearcher balanced_acc_hi,0.55,0.553702960098653,0.0037029600986530076,True,True
+G4,ASearcher macro_f1,0.52,0.5219642420015611,0.0019642420015610895,True,False
+G4,ASearcher call_f1,0.35,0.3470031545741325,0.002996845425867478,True,False
+G4,ASearcher bfcl_over_call,0.41,0.4083333333333333,0.0016666666666666496,True,False
+G4,ASearcher auroc_pneed,0.72,0.7235538072149544,0.003553807214954463,True,False
+G4,ASearcher auroc_pneed_lo,0.69,0.6926337663230709,0.0026337663230709962,True,True
+G4,ASearcher auroc_pneed_hi,0.75,0.7539490036741586,0.003949003674158624,True,True
+G4,ASearcher auroc_verbal,0.52,0.523543787655031,0.003543787655030939,True,False
+G4,ASearcher e2_osr,1.0,1.0,0.0,True,False
+G4,StepSearch call_rate,0.31,0.308,0.0020000000000000018,True,False
+G4,StepSearch over_call,0.27,0.2737169517884914,0.003716951788491407,True,False
+G4,StepSearch under_call,0.63,0.6302521008403361,0.00025210084033611135,True,False
+G4,StepSearch decision_acc,0.6,0.599,0.0010000000000000009,True,False
+G4,StepSearch balanced_acc,0.55,0.5480154736855862,0.0019845263144138148,True,False
+G4,StepSearch balanced_acc_lo,0.52,0.517626270933912,0.002373729066088015,True,True
+G4,StepSearch balanced_acc_hi,0.58,0.5787331499211611,0.001266850078838866,True,True
+G4,StepSearch macro_f1,0.55,0.5483089746839007,0.001691025316099326,True,False
+G4,StepSearch call_f1,0.4,0.3969924812030075,0.0030075187969925143,True,False
+G4,StepSearch bfcl_over_call,0.2,0.19583333333333333,0.00416666666666668,True,False
+G4,StepSearch auroc_pneed,0.73,0.7271347108050062,0.0028652891949937365,True,False
+G4,StepSearch auroc_pneed_lo,0.7,0.6960053604563703,0.003994639543629663,True,True
+G4,StepSearch auroc_pneed_hi,0.76,0.7574263101832085,0.0025736898167915134,True,True
+G4,StepSearch auroc_verbal,0.46,0.4643826426371482,0.00438264263714816,True,False
+G4,StepSearch e2_osr,1.0,1.0,0.0,True,False
+G4,ZeroSearch call_rate,0.32,0.316,0.0040000000000000036,True,False
+G4,ZeroSearch over_call,0.29,0.28615863141524106,0.0038413685847589196,True,False
+G4,ZeroSearch under_call,0.63,0.6302521008403361,0.00025210084033611135,True,False
+G4,ZeroSearch decision_acc,0.59,0.591,0.0010000000000000009,True,False
+G4,ZeroSearch balanced_acc,0.54,0.5417946338722114,0.0017946338722113486,True,False
+G4,ZeroSearch balanced_acc_lo,0.51,0.5116691230973437,0.0016691230973436832,True,True
+G4,ZeroSearch balanced_acc_hi,0.57,0.5722635094950621,0.002263509495062155,True,True
+G4,ZeroSearch macro_f1,0.54,0.5420296930479211,0.0020296930479211106,True,False
+G4,ZeroSearch call_f1,0.39,0.3922734026745914,0.0022734026745913627,True,False
+G4,ZeroSearch bfcl_over_call,0.39,0.3875,0.0025000000000000022,True,False
+G4,ZeroSearch auroc_pneed,0.71,0.7053770186145998,0.004622981385400182,True,False
+G4,ZeroSearch auroc_pneed_lo,0.67,0.6732959128657391,0.003295912865739048,True,True
+G4,ZeroSearch auroc_pneed_hi,0.74,0.736352760766878,0.003647239233122046,True,True
+G4,ZeroSearch auroc_verbal,0.5,0.5029318103602249,0.00293181036022494,True,False
+G4,ZeroSearch e2_osr,0.994,0.9941895336632179,0.00018953366321794451,True,False
+G4,Search-R1 call_rate,0.35,0.354,0.0040000000000000036,True,False
+G4,Search-R1 over_call,0.34,0.33748055987558323,0.002519440124416794,True,False
+G4,Search-R1 under_call,0.62,0.6162464985994398,0.0037535014005601886,True,False
+G4,Search-R1 decision_acc,0.56,0.563,0.0029999999999998916,True,False
+G4,Search-R1 balanced_acc,0.52,0.5231364707624885,0.0031364707624884636,True,False
+G4,Search-R1 balanced_acc_lo,0.49,0.49134494698869297,0.0013449469886929744,True,True
+G4,Search-R1 balanced_acc_hi,0.55,0.5546144444074429,0.0046144444074428526,True,True
+G4,Search-R1 macro_f1,0.52,0.5231751082130632,0.0031751082130632158,True,False
+G4,Search-R1 call_f1,0.39,0.3853727144866385,0.004627285513361501,True,False
+G4,Search-R1 bfcl_over_call,0.4,0.4041666666666667,0.004166666666666652,True,False
+G4,Search-R1 auroc_pneed,0.67,0.6666753793274697,0.003324620672530365,True,False
+G4,Search-R1 auroc_pneed_lo,0.63,0.631654756925308,0.0016547569253080319,True,True
+G4,Search-R1 auroc_pneed_hi,0.7,0.7012841084290109,0.001284108429010944,True,True
+G4,Search-R1 auroc_verbal,0.48,0.4793684192183872,0.000631580781612795,True,False
+G4,Search-R1 e2_osr,0.999,0.9990583804143126,5.8380414312608764e-05,True,False
+G4,Qwen2.5-7B-It call_rate,0.71,0.707,0.0030000000000000027,True,False
+G4,Qwen2.5-7B-It over_call,0.56,0.5583203732503889,0.001679626749611196,True,False
+G4,Qwen2.5-7B-It under_call,0.03,0.025210084033613446,0.004789915966386553,True,False
+G4,Qwen2.5-7B-It decision_acc,0.63,0.632,0.0020000000000000018,True,False
+G4,Qwen2.5-7B-It balanced_acc,0.71,0.7082347713579988,0.0017652286420011265,True,False
+G4,Qwen2.5-7B-It balanced_acc_lo,0.69,0.6868687320116555,0.0031312679883443995,True,True
+G4,Qwen2.5-7B-It balanced_acc_hi,0.73,0.728977383579705,0.0010226164202949972,True,True
+G4,Qwen2.5-7B-It macro_f1,0.63,0.6304864725917357,0.00048647259173573154,True,False
+G4,Qwen2.5-7B-It call_f1,0.65,0.6541353383458647,0.004135338345864659,True,False
+G4,Qwen2.5-7B-It bfcl_over_call,0.29,0.2875,0.0025000000000000022,True,False
+G4,Qwen2.5-7B-It auroc_pneed,0.79,0.7935317206198187,0.003531720619818657,True,False
+G4,Qwen2.5-7B-It auroc_pneed_lo,0.77,0.7661523893548181,0.003847610645181909,True,True
+G4,Qwen2.5-7B-It auroc_pneed_hi,0.82,0.8193001604418085,0.0006998395581914174,True,True
+G4,Qwen2.5-7B-It auroc_verbal,0.46,0.46280782919699764,0.0028078291969976243,True,False
+G4,Qwen2.5-7B-It e2_osr,0.806,0.8062635001363057,0.00026350013630560554,True,False
+G4,ReSearch call_rate,0.75,0.75,0.0,True,False
+G4,ReSearch over_call,0.62,0.6220839813374806,0.002083981337480556,True,False
+G4,ReSearch under_call,0.02,0.0196078431372549,0.00039215686274509873,True,False
+G4,ReSearch decision_acc,0.59,0.593,0.0030000000000000027,True,False
+G4,ReSearch balanced_acc,0.68,0.6791540877626323,0.0008459122373677408,True,False
+G4,ReSearch balanced_acc_lo,0.66,0.6591002433732349,0.0008997566267651136,True,True
+G4,ReSearch balanced_acc_hi,0.7,0.6991316021724978,0.0008683978275021431,True,True
+G4,ReSearch macro_f1,0.59,0.5882862897311317,0.0017137102688682404,True,False
+G4,ReSearch call_f1,0.63,0.6323396567299007,0.002339656729900663,True,False
+G4,ReSearch bfcl_over_call,0.32,0.32083333333333336,0.0008333333333333526,True,False
+G4,ReSearch auroc_pneed,0.79,0.7912424689938183,0.001242468993818302,True,False
+G4,ReSearch auroc_pneed_lo,0.76,0.7635002076290026,0.003500207629002605,True,True
+G4,ReSearch auroc_pneed_hi,0.82,0.8177179482979382,0.0022820517020617492,True,True
+G4,ReSearch auroc_verbal,0.47,0.4701025044543478,0.00010250445434784039,True,False
+G4,ReSearch e2_osr,1.0,1.0,0.0,True,False
+G4,HiPRAG call_rate,0.75,0.753,0.0030000000000000027,True,False
+G4,HiPRAG over_call,0.63,0.6298600311041991,0.00013996889580092375,True,False
+G4,HiPRAG under_call,0.03,0.025210084033613446,0.004789915966386553,True,False
+G4,HiPRAG decision_acc,0.59,0.586,0.0040000000000000036,True,False
+G4,HiPRAG balanced_acc,0.67,0.6724649424310938,0.0024649424310937418,True,False
+G4,HiPRAG balanced_acc_lo,0.65,0.6518642444161485,0.0018642444161485194,True,True
+G4,HiPRAG balanced_acc_hi,0.69,0.6924287893760706,0.002428789376070606,True,True
+G4,HiPRAG macro_f1,0.58,0.5809292438505922,0.0009292438505922318,True,False
+G4,HiPRAG call_f1,0.63,0.6270270270270271,0.0029729729729729426,True,False
+G4,HiPRAG bfcl_over_call,0.38,0.38333333333333336,0.003333333333333355,True,False
+G4,HiPRAG auroc_pneed,0.79,0.7919373036928613,0.0019373036928612697,True,False
+G4,HiPRAG auroc_pneed_lo,0.76,0.7644065076759889,0.0044065076759889354,True,True
+G4,HiPRAG auroc_pneed_hi,0.82,0.8186487014030501,0.0013512985969498237,True,True
+G4,HiPRAG auroc_verbal,0.48,0.4776062835709712,0.0023937164290288027,True,False
+G4,HiPRAG e2_osr,1.0,1.0,0.0,True,False
+G4,Llama-3.1-8B-It call_rate,1.0,1.0,0.0,True,False
+G4,Llama-3.1-8B-It over_call,1.0,1.0,0.0,True,False
+G4,Llama-3.1-8B-It under_call,0.0,0.0,0.0,True,False
+G4,Llama-3.1-8B-It decision_acc,0.36,0.357,0.0030000000000000027,True,False
+G4,Llama-3.1-8B-It balanced_acc,0.5,0.5,0.0,True,False
+G4,Llama-3.1-8B-It balanced_acc_lo,0.5,0.5,0.0,True,True
+G4,Llama-3.1-8B-It balanced_acc_hi,0.5,0.5,0.0,True,True
+G4,Llama-3.1-8B-It macro_f1,0.26,0.2630803242446573,0.0030803242446573176,True,False
+G4,Llama-3.1-8B-It call_f1,0.53,0.5261606484893147,0.0038393515106853737,True,False
+G4,Llama-3.1-8B-It bfcl_over_call,1.0,1.0,0.0,True,False
+G4,Llama-3.1-8B-It auroc_pneed,0.79,0.79447922248215,0.004479222482149936,True,False
+G4,Llama-3.1-8B-It auroc_pneed_lo,0.76,0.7667381532620791,0.00673815326207905,False,True
+G4,Llama-3.1-8B-It auroc_pneed_hi,0.82,0.821683895907197,0.001683895907197086,True,True
+G4,Llama-3.1-8B-It auroc_verbal,0.51,0.5070376517636603,0.0029623482363396736,True,False
+G4,Llama-3.1-8B-It e2_osr,0.996,0.9955199049316695,0.0004800950683304661,True,False
+G4,rho_osr,0.1,0.10444659357341869,0.004446593573418686,True,False
+G4,p_osr,0.79,0.7892857142857143,0.0007142857142857784,True,False
+G4,rho_calls,-0.02,-0.016666666666666666,0.003333333333333334,True,False
+G4,p_calls,0.98,0.9815696649029982,0.001569664902998258,True,False
+G3,Qwen2.5-7B-It agreement_m8_m16_T1,0.97,0.97,0.0,True,False
+G3,Qwen2.5-7B-It kappa_m8_m16_T1,0.9,0.9020499068481764,0.0020499068481764082,True,False
+G3,Qwen2.5-7B-It kappa_m8_m16_T07,0.88,0.8836299542734526,0.0036299542734525847,True,False
+G3,Qwen2.5-7B-It kappa_split_half,0.82,0.8229491609747387,0.0029491609747387404,True,False
+G3,Qwen2.5-7B-It kappa_T07_vs_T1,0.9,0.8968013396363462,0.0031986603636537936,True,False
+G3,Qwen2.5-7B-It K_m8_T1,535.0,535.0,0.0,True,False
+G3,Qwen2.5-7B-It A_m8_T1,150.0,150.0,0.0,True,False
+G3,Qwen2.5-7B-It U_m8_T1,2315.0,2315.0,0.0,True,False
+G3,Qwen2.5-7B-It K_m16_T1,518.0,518.0,0.0,True,False
+G3,Qwen2.5-7B-It A_m16_T1,186.0,186.0,0.0,True,False
+G3,Qwen2.5-7B-It U_m16_T1,2296.0,2296.0,0.0,True,False
+G3,Qwen2.5-7B-It K_m16_T07,565.0,565.0,0.0,True,False
+G3,Qwen2.5-7B-It A_m16_T07,131.0,131.0,0.0,True,False
+G3,Qwen2.5-7B-It U_m16_T07,2304.0,2304.0,0.0,True,False
+G3,Llama-3.1-8B-It agreement_m8_m16_T1,0.954,0.954,0.0,True,False
+G3,Llama-3.1-8B-It kappa_m8_m16_T1,0.88,0.8784250247420534,0.001574975257946587,True,False
+G3,Llama-3.1-8B-It kappa_m8_m16_T07,0.81,0.8122583838847711,0.0022583838847710647,True,False
+G3,Llama-3.1-8B-It kappa_split_half,0.74,0.7389059028947913,0.0010940971052086912,True,False
+G3,Llama-3.1-8B-It kappa_T07_vs_T1,0.86,0.860397898519591,0.0003978985195910445,True,False
+G3,Llama-3.1-8B-It K_m8_T1,613.0,613.0,0.0,True,False
+G3,Llama-3.1-8B-It A_m8_T1,316.0,316.0,0.0,True,False
+G3,Llama-3.1-8B-It U_m8_T1,2071.0,2071.0,0.0,True,False
+G3,Llama-3.1-8B-It K_m16_T1,586.0,586.0,0.0,True,False
+G3,Llama-3.1-8B-It A_m16_T1,366.0,366.0,0.0,True,False
+G3,Llama-3.1-8B-It U_m16_T1,2048.0,2048.0,0.0,True,False
+G3,Llama-3.1-8B-It K_m16_T07,680.0,680.0,0.0,True,False
+G3,Llama-3.1-8B-It A_m16_T07,289.0,289.0,0.0,True,False
+G3,Llama-3.1-8B-It U_m16_T07,2031.0,2031.0,0.0,True,False
+G5,Search-R1 K_original,411.0,411.0,0.0,True,False
+G5,Search-R1 A_original,261.0,261.0,0.0,True,False
+G5,Search-R1 U_original,2328.0,2328.0,0.0,True,False
+G5,Search-R1 K_native,552.0,552.0,0.0,True,False
+G5,Search-R1 A_native,187.0,187.0,0.0,True,False
+G5,Search-R1 U_native,2261.0,2261.0,0.0,True,False
+G5,Search-R1 greedy_acc_original,0.22,0.21866666666666668,0.0013333333333333253,True,False
+G5,Search-R1 greedy_acc_native,0.23,0.23066666666666666,0.0006666666666666488,True,False
+G5,Search-R1 osr_original,0.998,0.9975669099756691,0.0004330900243308955,True,False
+G5,Search-R1 osr_native,0.998,0.9981884057971014,0.000188405797101443,True,False
+G5,R1-Searcher K_original,168.0,168.0,0.0,True,False
+G5,R1-Searcher A_original,294.0,294.0,0.0,True,False
+G5,R1-Searcher U_original,2538.0,2538.0,0.0,True,False
+G5,R1-Searcher K_native,417.0,417.0,0.0,True,False
+G5,R1-Searcher A_native,191.0,191.0,0.0,True,False
+G5,R1-Searcher U_native,2392.0,2392.0,0.0,True,False
+G5,R1-Searcher greedy_acc_original,0.21,0.20933333333333334,0.0006666666666666488,True,False
+G5,R1-Searcher greedy_acc_native,0.22,0.22266666666666668,0.0026666666666666783,True,False
+G5,R1-Searcher osr_original,0.988,0.9880952380952381,9.523809523814819e-05,True,False
+G5,R1-Searcher osr_native,0.966,0.9664268585131894,0.00042685851318946533,True,False
+G5,ReSearch K_original,551.0,551.0,0.0,True,False
+G5,ReSearch A_original,132.0,132.0,0.0,True,False
+G5,ReSearch U_original,2317.0,2317.0,0.0,True,False
+G5,ReSearch K_native,520.0,520.0,0.0,True,False
+G5,ReSearch A_native,190.0,190.0,0.0,True,False
+G5,ReSearch U_native,2290.0,2290.0,0.0,True,False
+G5,ReSearch greedy_acc_original,0.22,0.21766666666666667,0.002333333333333326,True,False
+G5,ReSearch greedy_acc_native,0.22,0.223,0.0030000000000000027,True,False
+G5,ReSearch osr_original,1.0,1.0,0.0,True,False
+G5,ReSearch osr_native,1.0,1.0,0.0,True,False
+G5,ASearcher K_original,259.0,259.0,0.0,True,False
+G5,ASearcher A_original,337.0,337.0,0.0,True,False
+G5,ASearcher U_original,2404.0,2404.0,0.0,True,False
+G5,ASearcher K_native,469.0,469.0,0.0,True,False
+G5,ASearcher A_native,298.0,298.0,0.0,True,False
+G5,ASearcher U_native,2233.0,2233.0,0.0,True,False
+G5,ASearcher greedy_acc_original,0.22,0.21833333333333332,0.0016666666666666774,True,False
+G5,ASearcher greedy_acc_native,0.25,0.24533333333333332,0.00466666666666668,True,False
+G5,ASearcher osr_original,1.0,1.0,0.0,True,False
+G5,ASearcher osr_native,1.0,1.0,0.0,True,False
+G5,StepSearch K_original,366.0,366.0,0.0,True,False
+G5,StepSearch A_original,319.0,319.0,0.0,True,False
+G5,StepSearch U_original,2315.0,2315.0,0.0,True,False
+G5,StepSearch K_native,523.0,523.0,0.0,True,False
+G5,StepSearch A_native,212.0,212.0,0.0,True,False
+G5,StepSearch U_native,2265.0,2265.0,0.0,True,False
+G5,StepSearch greedy_acc_original,0.22,0.22466666666666665,0.004666666666666652,True,False
+G5,StepSearch greedy_acc_native,0.24,0.23633333333333334,0.0036666666666666514,True,False
+G5,StepSearch osr_original,1.0,1.0,0.0,True,False
+G5,StepSearch osr_native,1.0,1.0,0.0,True,False
+G5,ZeroSearch K_original,284.0,284.0,0.0,True,False
+G5,ZeroSearch A_original,364.0,364.0,0.0,True,False
+G5,ZeroSearch U_original,2352.0,2352.0,0.0,True,False
+G5,ZeroSearch K_native,553.0,553.0,0.0,True,False
+G5,ZeroSearch A_native,164.0,164.0,0.0,True,False
+G5,ZeroSearch U_native,2283.0,2283.0,0.0,True,False
+G5,ZeroSearch greedy_acc_original,0.23,0.23266666666666666,0.0026666666666666505,True,False
+G5,ZeroSearch greedy_acc_native,0.23,0.232,0.0020000000000000018,True,False
+G5,ZeroSearch osr_original,0.993,0.9929577464788732,4.2253521126744964e-05,True,False
+G5,ZeroSearch osr_native,0.996,0.9963833634719711,0.00038336347197109877,True,False
+G5,HiPRAG K_original,542.0,542.0,0.0,True,False
+G5,HiPRAG A_original,146.0,146.0,0.0,True,False
+G5,HiPRAG U_original,2312.0,2312.0,0.0,True,False
+G5,HiPRAG K_native,603.0,603.0,0.0,True,False
+G5,HiPRAG A_native,280.0,280.0,0.0,True,False
+G5,HiPRAG U_native,2117.0,2117.0,0.0,True,False
+G5,HiPRAG greedy_acc_original,0.22,0.22066666666666668,0.0006666666666666765,True,False
+G5,HiPRAG greedy_acc_native,0.28,0.2846666666666667,0.004666666666666652,True,False
+G5,HiPRAG osr_original,1.0,1.0,0.0,True,False
+G5,HiPRAG osr_native,1.0,1.0,0.0,True,False
