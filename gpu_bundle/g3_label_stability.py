@@ -23,13 +23,22 @@ if __name__ == "__main__":
     ap.add_argument("--out", required=True)
     ap.add_argument("--n-per-dataset", type=int, default=500)
     ap.add_argument("--m", type=int, default=16)
+    ap.add_argument("--only-model", default=None)
     a = ap.parse_args()
+    READERS = [("qwen2.5-7b-it", "Qwen/Qwen2.5-7B-Instruct"), ("llama3.1-8b-it", "meta-llama/Llama-3.1-8B-Instruct")]
+    if a.only_model is None:   # one process per model: vLLM does not free GPU memory reliably in-process
+        import subprocess, sys
+        for tag, _ in READERS:
+            subprocess.run([sys.executable, *sys.argv, "--only-model", tag])
+        raise SystemExit(0)
     data = load_data({"datasets": ["nq", "triviaqa", "popqa", "hotpotqa", "2wiki", "musique"], "n": a.n_per_dataset, "seed": 0})
-    for tag, hf in [("qwen2.5-7b-it", "Qwen/Qwen2.5-7B-Instruct"), ("llama3.1-8b-it", "meta-llama/Llama-3.1-8B-Instruct")]:
+    for tag, hf in [r for r in READERS if r[0] == a.only_model]:
         llm = build_llm({"tag": tag, "hf": hf})
         for T in (0.7, 1.0):
             for ds, exs in data.items():
                 p = os.path.join(a.out, "labels_m%d_T%.1f" % (a.m, T), tag, ds + ".jsonl")
+                if os.path.exists(p):
+                    continue
                 os.makedirs(os.path.dirname(p), exist_ok=True)
                 ps = [llm.chat([{"role": "system", "content": P.SYSTEM}, {"role": "user", "content": P.closed_book(e.question)}]) for e in exs]
                 outs = llm.generate(ps, max_tokens=32, temperature=T, top_p=1.0, n=a.m, stop=["\n"], seed=0)

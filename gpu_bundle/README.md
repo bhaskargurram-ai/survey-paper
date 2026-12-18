@@ -36,7 +36,7 @@ All times are estimates from the repository's timing table, not measurements.
 # G1  (the "without" arm also removes the instruction from the closed-book and single-call baselines)
 python g1_abstention_2x2.py --arm with    --index $IVF --corpus $WIKI --flat $FLAT --out $OUT
 python g1_abstention_2x2.py --arm without --index $IVF --corpus $WIKI --flat $FLAT --out $OUT
-python -c "from wts.analysis import analyze; print(analyze('$OUT', 'e5_abst2x2'))"
+python -c "from wts.analysis import analyze; print(analyze('$OUT', 'e5_abst2x2', '$OUT/results_g1')[0])"
 
 # G6  (fresh 500 questions per dataset, seed 1, disjoint from the E1 questions; the probe is trained on the
 #      E1 questions only).  Then the CPU scorer fits each gate on all 3,000 E1 questions, freezes it and
@@ -58,6 +58,8 @@ python g2_native_retriever.py --agent research   --native-index IDX --native-cor
 python g3_label_stability.py --out $OUT
 python g4_e6_rerun.py --out $OUT/e6 && python ../scripts/e6_summary.py $OUT/e6
 ```
+
+**On Colab:** open `SEARCHCAL_v5_all_GPU_tasks.ipynb` (in this folder), which does the setup, the index and every task in one notebook.
 
 Or `bash run_all.sh` after setting the variables above (runs G1, G6, G5, G3, G4; G2 needs a native index you build yourself).
 
