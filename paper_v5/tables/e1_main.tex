@@ -1,0 +1,59 @@
+\begin{table}[p]
+\centering\scriptsize
+\caption{E1/E2 on six QA datasets (500 questions each; E5-base-v2 over Wikipedia-2018; greedy decoding). Single/Multi: cover-match accuracy on NQ, TriviaQA, PopQA and on HotpotQA, 2Wiki, MuSiQue; Acc/EM: macro-average over the six datasets with 95\% stratified bootstrap intervals (10{,}000 resamples); Len: mean answer length in words; Calls: search calls per question; Tok/Corr: prompt plus generated tokens per correct answer, in thousands. OSR, USR and RH($\pi$) follow Definition~\ref{def:failures} with each row's own labels (ambiguous questions excluded from OSR and USR denominators). HR($\theta$) is a property of the reader and is printed in the reader header. The oracle gate uses the privileged greedy closed-book correctness and is an upper-bound reference, not an attainable method.}
+\label{tab:e1-main}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+Method & Backbone & Single & Multi & Acc [95\% CI] & EM [95\% CI] & Len & Calls & Tok/Corr & OSR & USR & RH($\pi$) \\
+\midrule
+\multicolumn{12}{l}{\emph{Reader: Qwen2.5-7B-It} \quad HR($\theta$) = 0.24 [0.18, 0.29]; $P[\Known]$ = 0.18, $P[\Fixable]$ = 0.20, $P[\Hopeless]$ = 0.57, ambiguous = 0.05} \\
+Closed book & Q2.5-7B-It & 0.28 & 0.16 & 0.220 [0.21, 0.23] & 0.188 [0.17, 0.20] & 2.1 & 0.00 & 0.5 & 0.00 & 1.00 & 0.00 \\
+Always retrieve (1 call) & Q2.5-7B-It & 0.54 & 0.21 & 0.371 [0.36, 0.39] & 0.305 [0.29, 0.32] & 3.1 & 1.00 & 3.8 & 1.00 & 0.00 & 0.24 \\
+IRCoT & Q2.5-7B-It & 0.50 & 0.22 & 0.362 [0.35, 0.38] & 0.296 [0.28, 0.31] & 3.5 & 3.79 & 15.4 & 1.00 & 0.00 & 0.31 \\
+FLARE & Q2.5-7B-It & 0.48 & 0.18 & 0.330 [0.31, 0.35] & 0.221 [0.21, 0.24] & 8.3 & 1.76 & 11.7 & 0.68 & 0.13 & 0.24 \\
+DRAGIN-lite & Q2.5-7B-It & 0.50 & 0.20 & 0.349 [0.33, 0.36] & 0.241 [0.23, 0.26] & 8.4 & 1.53 & 11.0 & 0.63 & 0.18 & 0.24 \\
+Prompted agent & Q2.5-7B-It & 0.49 & 0.26 & 0.379 [0.36, 0.40] & 0.278 [0.26, 0.29] & 6.1 & 1.47 & 7.0 & 0.81 & 0.07 & 0.22 \\
+Adaptive-RAG router & Q2.5-7B-It & 0.49 & 0.25 & 0.373 [0.36, 0.39] & 0.307 [0.29, 0.32] & 3.2 & 1.87 & 9.6 & 0.51 & 0.16 & 0.15 \\
+Random gate, 10 seeds (rate of Mean-logprob gate) & Q2.5-7B-It & 0.50 & 0.18 & 0.341 $\pm$ 0.003 (SD) & 0.284 $\pm$ 0.003 & -- & 0.52 & -- & -- & -- & -- \\
+Verbal-confidence gate & Q2.5-7B-It & 0.54 & 0.19 & 0.363 [0.35, 0.38] & 0.303 [0.29, 0.32] & 2.7 & 0.53 & 2.1 & 0.36 & 0.39 & 0.07 \\
+Mean-logprob gate & Q2.5-7B-It & 0.54 & 0.18 & 0.358 [0.34, 0.37] & 0.299 [0.28, 0.31] & 2.6 & 0.52 & 1.6 & 0.33 & 0.42 & 0.06 \\
+Self-consistency gate & Q2.5-7B-It & 0.54 & 0.19 & 0.364 [0.35, 0.38] & 0.304 [0.29, 0.32] & 2.6 & 0.56 & 2.2 & 0.35 & 0.38 & 0.07 \\
+Probe gate & Q2.5-7B-It & 0.52 & 0.20 & 0.362 [0.35, 0.38] & 0.304 [0.29, 0.32] & 2.7 & 0.62 & 1.7 & 0.44 & 0.32 & 0.10 \\
+Learned gate: gain, GBT, D$^{\ddagger}$ & Q2.5-7B-It & 0.52 & 0.19 & 0.356 [0.34, 0.37] & 0.298 [0.28, 0.31] & 2.7 & 0.60 & 3.2 & 0.35 & 0.33 & 0.10 \\
+Learned gate: necessity, LR, D & Q2.5-7B-It & 0.52 & 0.21 & 0.367 [0.35, 0.38] & 0.306 [0.29, 0.32] & 3.0 & 0.76 & 4.3 & 0.35 & 0.13 & 0.11 \\
+Oracle gate [privileged ceiling] & Q2.5-7B-It & 0.58 & 0.25 & 0.415 [0.40, 0.43] & 0.347 [0.33, 0.36] & 2.8 & 0.62 & 1.6 & 0.01 & 0.18 & 0.01 \\
+\midrule
+\multicolumn{12}{l}{\emph{Released RL search agents, Qwen2.5-7B family (same backbone family as the reader above; own checkpoint and labels)}} \\
+HiPRAG$^\dagger$ & Q2.5-7B-It & 0.61 & 0.47 & 0.538 [0.52, 0.55] & 0.001 [0.00, 0.00] & 44.5 & 1.96 & 7.4 & 1.00 & 0.00 & 0.11 \\
+ASearcher & 7B (not stated) & 0.53 & 0.37 & 0.451 [0.43, 0.47] & 0.380 [0.36, 0.40] & 3.0 & 3.04 & 21.2 & 1.00 & 0.00 & 0.16 \\
+ReSearch & Q2.5-7B-It & 0.54 & 0.35 & 0.445 [0.43, 0.46] & 0.395 [0.38, 0.41] & 2.2 & 2.89 & 18.1 & 1.00 & 0.00 & 0.16 \\
+R1-Searcher & Q2.5-7B base & 0.50 & 0.37 & 0.437 [0.42, 0.45] & 0.371 [0.35, 0.39] & 2.3 & 2.20 & 11.9 & 0.99 & 0.02 & 0.13 \\
+Search-R1 & Q2.5-7B base & 0.53 & 0.34 & 0.436 [0.42, 0.45] & 0.396 [0.38, 0.41] & 2.0 & 2.50 & 10.0 & 1.00 & 0.00 & 0.15 \\
+StepSearch & Q2.5-7B base & 0.48 & 0.33 & 0.408 [0.39, 0.43] & 0.339 [0.32, 0.36] & 3.2 & 2.08 & 8.4 & 1.00 & 0.00 & 0.19 \\
+ZeroSearch & Q2.5-7B & 0.49 & 0.26 & 0.373 [0.36, 0.39] & 0.322 [0.31, 0.34] & 2.4 & 1.11 & 5.6 & 0.99 & 0.00 & 0.22 \\
+\midrule
+\multicolumn{12}{l}{\emph{Reader: Llama-3.1-8B-It} \quad HR($\theta$) = 0.26 [0.20, 0.32]; $P[\Known]$ = 0.20, $P[\Fixable]$ = 0.16, $P[\Hopeless]$ = 0.53, ambiguous = 0.11} \\
+Closed book & L3.1-8B-It & 0.40 & 0.19 & 0.293 [0.28, 0.31] & 0.222 [0.21, 0.24] & 2.8 & 0.00 & 0.6 & 0.00 & 1.00 & 0.00 \\
+Always retrieve (1 call) & L3.1-8B-It & 0.56 & 0.22 & 0.388 [0.37, 0.40] & 0.293 [0.28, 0.31] & 4.1 & 1.00 & 3.7 & 1.00 & 0.00 & 0.26 \\
+IRCoT & L3.1-8B-It & 0.53 & 0.26 & 0.396 [0.38, 0.41] & 0.312 [0.30, 0.33] & 3.8 & 4.80 & 23.5 & 1.00 & 0.00 & 0.27 \\
+FLARE & L3.1-8B-It & 0.44 & 0.21 & 0.324 [0.31, 0.34] & 0.252 [0.24, 0.27] & 3.9 & 5.41 & 31.5 & 1.00 & 0.00 & 0.35 \\
+DRAGIN-lite & L3.1-8B-It & 0.51 & 0.22 & 0.362 [0.35, 0.38] & 0.282 [0.27, 0.30] & 3.8 & 5.03 & 28.8 & 1.00 & 0.00 & 0.33 \\
+Prompted agent & L3.1-8B-It & 0.53 & 0.24 & 0.387 [0.37, 0.40] & 0.286 [0.27, 0.30] & 6.5 & 2.59 & 18.2 & 1.00 & 0.00 & 0.23 \\
+Adaptive-RAG router & L3.1-8B-It & 0.52 & 0.30 & 0.409 [0.39, 0.43] & 0.315 [0.30, 0.33] & 3.7 & 2.07 & 13.5 & 0.40 & 0.23 & 0.09 \\
+Random gate, 10 seeds (rate of Mean-logprob gate) & L3.1-8B-It & 0.53 & 0.20 & 0.362 $\pm$ 0.003 (SD) & 0.274 $\pm$ 0.003 & -- & 0.46 & -- & -- & -- & -- \\
+Verbal-confidence gate & L3.1-8B-It & 0.56 & 0.19 & 0.376 [0.36, 0.39] & 0.287 [0.27, 0.30] & 3.4 & 0.42 & 1.9 & 0.33 & 0.52 & 0.06 \\
+Mean-logprob gate & L3.1-8B-It & 0.56 & 0.21 & 0.386 [0.37, 0.40] & 0.300 [0.29, 0.31] & 3.4 & 0.46 & 1.4 & 0.19 & 0.43 & 0.04 \\
+Self-consistency gate & L3.1-8B-It & 0.55 & 0.20 & 0.377 [0.36, 0.39] & 0.299 [0.28, 0.31] & 3.3 & 0.43 & 2.1 & 0.20 & 0.47 & 0.04 \\
+Probe gate & L3.1-8B-It & 0.54 & 0.20 & 0.369 [0.35, 0.38] & 0.279 [0.26, 0.29] & 3.4 & 0.43 & 1.4 & 0.21 & 0.47 & 0.05 \\
+Learned gate: gain, GBT, D$^{\ddagger}$ & L3.1-8B-It & 0.53 & 0.22 & 0.372 [0.36, 0.39] & 0.285 [0.27, 0.30] & 3.5 & 0.47 & 3.1 & 0.20 & 0.43 & 0.04 \\
+Learned gate: necessity, LR, D & L3.1-8B-It & 0.55 & 0.25 & 0.398 [0.38, 0.41] & 0.308 [0.29, 0.32] & 3.8 & 0.65 & 3.8 & 0.17 & 0.19 & 0.04 \\
+Oracle gate [privileged ceiling] & L3.1-8B-It & 0.62 & 0.29 & 0.452 [0.44, 0.47] & 0.338 [0.32, 0.35] & 3.6 & 0.55 & 1.4 & 0.02 & 0.20 & 0.01 \\
+\midrule
+\multicolumn{12}{l}{\emph{Different backbone (not comparable to either reader block)}} \\
+Self-RAG$^\dagger$ & Llama-2-7B & 0.48 & 0.24 & 0.363 [0.35, 0.38] & 0.124 [0.11, 0.13] & 11.2 & 0.96 & 5.2 & 0.96 & 0.04 & 0.12 \\
+\bottomrule
+\end{tabular}
+}
+\par\vspace{2pt}\parbox{\linewidth}{\footnotesize $^\ddagger$Pre-specified realisable gate (decision-time draft features D, gain target $g$, gradient-boosted trees, nested 5$\times$5 cross-validation, \S\ref{sec:learned}). The 10-seed random gate retrieves on uniformly chosen questions at the mean-logprob gate's per-dataset call rate. Backbone: Q2.5 = Qwen2.5, L3.1 = Llama-3.1; agents keep their released initialisation. $^\dagger$HiPRAG and Self-RAG answer in long sentences (44.5 and 11.2 words), so their EM (0.00 and 0.12) understates them; in the LLM-judge audit (\S\ref{sec:audit}) 26 of 29 and 25 of 27 of their decided cover-match-only answers are correct.}
+\end{table}

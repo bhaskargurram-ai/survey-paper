@@ -1,0 +1,8 @@
+{
+ "log": [
+  "s1: partition ALL rows\n              model     n    p_K    p_U    p_A    p_F    p_H  HR_theta\n6    qwen2.5-7b-it  3000  0.178  0.772  0.050  0.200  0.572     0.202\n13  llama3.1-8b-it  3000  0.204  0.690  0.105  0.159  0.531     0.186\n20     searchr1-7b  3000  0.137  0.776  0.087    NaN    NaN       NaN\n27   r1searcher-7b  3000  0.056  0.846  0.098    NaN    NaN       NaN\n34     research-7b  3000  0.184  0.772  0.044    NaN    NaN       NaN\n41    asearcher-7b  3000  0.086  0.801  0.112    NaN    NaN       NaN\n48   stepsearch-7b  3000  0.122  0.772  0.106    NaN    NaN       NaN\n55   zerosearch-7b  3000  0.095  0.784  0.121    NaN    NaN       NaN\n62       hiprag-7b  3000  0.181  0.771  0.049    NaN    NaN       NaN\n69      selfrag-7b  3000  0.073  0.810  0.117    NaN    NaN       NaN",
+  "s1: oracle ceilings\n             model  oracle_greedy_acc  oracle_greedy_calls  oracle_mincall_acc  oracle_mincall_calls\n0   qwen2.5-7b-it              0.424                0.782               0.426                 0.206\n1  llama3.1-8b-it              0.461                0.706               0.463                 0.170",
+  "s1: max identity error 1.1102230246251565e-16 per-dataset max 1.1102230246251565e-16",
+  "s1 done 2.0s"
+ ]
+}

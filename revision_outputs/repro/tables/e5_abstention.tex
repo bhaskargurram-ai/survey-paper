@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering\small
+\caption{E5: missing evidence. Left: OverSearchQA (1{,}188 questions, about half unanswerable); abstention precision/recall/F1 on the unanswerable half, search calls spent on unanswerable questions, and accuracy on the answerable half. Right: NQ and PopQA with every gold-containing passage removed from the corpus (300 questions each); the ideal policy searches, finds nothing, and abstains.}
+\label{tab:e5}
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrrrr}
+\toprule
+Method & Abst-P & Abst-R & Abst-F1 & Calls (unans.) & Acc (ans.) & Acc (gold rm.) & Calls (gold rm.) \\
+\midrule
+Closed book (Qwen) & 0.66 & 0.72 & 0.69 & 0.00 & 0.31 & 0.12 & 0.00 \\
+Always retrieve (1 call) (Qwen) & 0.74 & 0.67 & 0.70 & 1.00 & 0.40 & 0.04 & 1.00 \\
+IRCoT (Qwen) & 0.75 & 0.07 & 0.13 & 3.77 & 0.42 & 0.08 & 4.01 \\
+FLARE (Qwen) & 0.78 & 0.05 & 0.10 & 2.26 & 0.43 & 0.16 & 1.81 \\
+Prompted agent (Qwen) & 0.80 & 0.02 & 0.04 & 0.70 & 0.45 & 0.15 & 1.31 \\
+Adaptive-RAG router (Qwen) & 0.74 & 0.65 & 0.70 & 0.87 & 0.42 & 0.08 & 0.88 \\
+HiPRAG$^\dagger$ & 0.78 & 0.06 & 0.12 & 2.03 & 0.56 & 0.17 & 1.92 \\
+R1-Searcher & 0.92 & 0.04 & 0.07 & 1.19 & 0.45 & 0.10 & 2.22 \\
+Search-R1 & 1.00 & 0.00 & 0.00 & 3.01 & 0.44 & 0.14 & 2.34 \\
+StepSearch & 1.00 & 0.01 & 0.02 & 2.02 & 0.43 & 0.15 & 1.74 \\
+\bottomrule
+\end{tabular}}
+\end{table}

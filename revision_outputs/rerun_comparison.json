@@ -1,0 +1,95 @@
+{
+ "e4_budget_with_ci.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "headline_numbers.json": "identical",
+ "s1_label_sensitivity.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s1_oracle_ceilings.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s1_partition_kfh.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s1_remark1_decomposition.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s2_learned_gates_fold_thresholds.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s2_learned_gates_lodo.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s2_learned_gates_summary.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s3_frontier_auc.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s3_learned_superiority_holm.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s3_main_metrics_with_ci.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s3_random_curve_10seeds.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s3_random_matched_10seeds.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s3_tost_accuracy_vs_matched_random.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s4_calibration_metrics.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s4_reliability_bins.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s5_lambda_mu_sweep.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s6_answer_length_match.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s6_per_dataset.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s6_subsample_stability.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s7_e3_stratified_kfh.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s8_e6_derived_metrics.csv": {
+  "max_abs_numeric_diff": 0.0,
+  "text_columns_identical": true
+ },
+ "s8_e6_exact_stats.json": "identical",
+ "audits/audit_e5_gold_removed_sample.csv": "identical",
+ "audits/audit_hr_flips_sample.csv": "identical",
+ "audits/audit_match_disagreements_sample.csv": "identical"
+}

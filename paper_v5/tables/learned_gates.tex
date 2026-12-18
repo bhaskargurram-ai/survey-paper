@@ -1,0 +1,40 @@
+\begin{table}[p]
+\centering\scriptsize
+\caption{All 24 realisable learned gates (nested 5$\times$5 cross-validation, stratified by dataset $\times$ label, $\lambda = 0.1$; thresholds chosen on inner out-of-fold predictions only). Features: Q = query text only; D = Q + greedy closed-book draft (mean log-prob, min token prob, entropy, length), verbal confidence, ``need search?'' $P$(yes) and the out-of-fold hidden-state probe; DSC = D + self-consistency of 8 samples. $\Delta$: accuracy minus the expected accuracy of a random gate with the same per-dataset call rate (points); $p$: two-sided paired $t$; Holm across the 24 configurations. LODO: train on five datasets, test on the sixth. SD$_\text{fold}$: SD of the outer-test call rate across the five folds.}
+\label{tab:learned}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllrrrrrrr}
+\toprule
+Target & Model & Features & Acc [95\% CI] & Calls & $\Delta$ vs matched random & $p$ & $p_\text{Holm,24}$ & LODO Acc (calls) & SD$_\text{fold}$ \\
+\midrule
+\multicolumn{10}{l}{\emph{Qwen2.5-7B-It}} \\
+gain $g$ & LR & Q & 0.335 [0.32, 0.35] & 0.56 & +0.4 & 0.747 & 1.000 & 0.310 (0.57) & 0.179 \\
+gain $g$ & LR & D & 0.352 [0.34, 0.37] & 0.62 & +2.1 & 0.084 & 0.841 & 0.321 (0.58) & 0.051 \\
+gain $g$ & LR & DSC & 0.360 [0.34, 0.38] & 0.63 & +2.6 & 0.032 & 0.446 & 0.323 (0.59) & 0.038 \\
+gain $g$ & GBT & Q & 0.341 [0.33, 0.36] & 0.66 & +0.2 & 0.840 & 1.000 & 0.281 (0.53) & 0.164 \\
+gain $g$ & GBT & D$^\ddagger$ & 0.356 [0.34, 0.37] & 0.60 & +3.3 & 0.007 & 0.107 & 0.324 (0.54) & 0.054 \\
+gain $g$ & GBT & DSC & 0.354 [0.34, 0.37] & 0.52 & +3.9 & 0.001 & 0.023 & 0.313 (0.49) & 0.083 \\
+necessity $n$ & LR & Q & 0.363 [0.35, 0.38] & 0.82 & +1.2 & 0.331 & 1.000 & 0.354 (0.88) & 0.036 \\
+necessity $n$ & LR & D & 0.367 [0.35, 0.38] & 0.76 & +3.3 & 0.007 & 0.107 & 0.361 (0.76) & 0.059 \\
+necessity $n$ & LR & DSC & 0.369 [0.35, 0.39] & 0.77 & +3.5 & 0.004 & 0.075 & 0.358 (0.74) & 0.091 \\
+necessity $n$ & GBT & Q & 0.361 [0.35, 0.38] & 0.80 & +1.6 & 0.182 & 1.000 & 0.343 (0.81) & 0.059 \\
+necessity $n$ & GBT & D & 0.369 [0.35, 0.39] & 0.76 & +3.7 & 0.002 & 0.046 & 0.366 (0.76) & 0.050 \\
+necessity $n$ & GBT & DSC & 0.368 [0.35, 0.38] & 0.75 & +3.6 & 0.004 & 0.063 & 0.364 (0.80) & 0.039 \\
+\multicolumn{10}{l}{\emph{Llama-3.1-8B-It}} \\
+gain $g$ & LR & Q & 0.358 [0.34, 0.37] & 0.36 & +0.9 & 0.459 & 1.000 & 0.329 (0.28) & 0.039 \\
+gain $g$ & LR & D & 0.376 [0.36, 0.39] & 0.44 & +2.5 & 0.045 & 0.535 & 0.361 (0.46) & 0.074 \\
+gain $g$ & LR & DSC & 0.380 [0.36, 0.40] & 0.47 & +2.7 & 0.032 & 0.446 & 0.353 (0.44) & 0.078 \\
+gain $g$ & GBT & Q & 0.362 [0.35, 0.38] & 0.41 & +1.3 & 0.296 & 1.000 & 0.312 (0.31) & 0.070 \\
+gain $g$ & GBT & D$^\ddagger$ & 0.372 [0.36, 0.39] & 0.47 & +2.3 & 0.059 & 0.649 & 0.349 (0.47) & 0.129 \\
+gain $g$ & GBT & DSC & 0.368 [0.35, 0.38] & 0.45 & +2.1 & 0.094 & 0.849 & 0.359 (0.49) & 0.142 \\
+necessity $n$ & LR & Q & 0.378 [0.36, 0.39] & 0.71 & +1.5 & 0.222 & 1.000 & 0.333 (0.52) & 0.039 \\
+necessity $n$ & LR & D & 0.398 [0.38, 0.41] & 0.65 & +4.4 & $<$0.001 & 0.009 & 0.396 (0.66) & 0.031 \\
+necessity $n$ & LR & DSC & 0.398 [0.38, 0.41] & 0.67 & +4.3 & $<$0.001 & 0.015 & 0.395 (0.66) & 0.020 \\
+necessity $n$ & GBT & Q & 0.376 [0.36, 0.39] & 0.72 & +1.4 & 0.277 & 1.000 & 0.317 (0.44) & 0.067 \\
+necessity $n$ & GBT & D & 0.393 [0.38, 0.41] & 0.64 & +4.1 & $<$0.001 & 0.019 & 0.388 (0.66) & 0.062 \\
+necessity $n$ & GBT & DSC & 0.394 [0.38, 0.41] & 0.65 & +4.3 & $<$0.001 & 0.014 & 0.388 (0.65) & 0.057 \\
+\bottomrule
+\end{tabular}
+}
+\par\vspace{2pt}\parbox{\linewidth}{\footnotesize $^\ddagger$Pre-specified headline configuration.}
+\end{table}

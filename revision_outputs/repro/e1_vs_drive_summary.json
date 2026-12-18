@@ -1,0 +1,30 @@
+{
+ "acc": {
+  "max_abs_diff": 0.0,
+  "n_rows_diff_gt_1e-9": 0
+ },
+ "em": {
+  "max_abs_diff": 0.0,
+  "n_rows_diff_gt_1e-9": 0
+ },
+ "calls_per_q": {
+  "max_abs_diff": 0.0,
+  "n_rows_diff_gt_1e-9": 0
+ },
+ "over_search": {
+  "max_abs_diff": 1.1102230246251565e-16,
+  "n_rows_diff_gt_1e-9": 0
+ },
+ "under_search": {
+  "max_abs_diff": 1.1102230246251565e-16,
+  "n_rows_diff_gt_1e-9": 0
+ },
+ "harm_rate": {
+  "max_abs_diff": 9.71445146547012e-17,
+  "n_rows_diff_gt_1e-9": 0
+ },
+ "tokens_per_correct": {
+  "max_abs_diff": 3.637978807091713e-12,
+  "n_rows_diff_gt_1e-9": 0
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "spearman": {
+  "osr_exact": {
+   "rho": 0.10488452670408735,
+   "p_exact_perm_two_sided": 0.7847883597883598,
+   "rho_scipy": 0.10488452670408736,
+   "p_t_approx": 0.7882800814412912,
+   "n": 9
+  },
+  "calls_exact": {
+   "rho": 0.02510482226267169,
+   "p_exact_perm_two_sided": 0.957528659611993,
+   "rho_scipy": 0.025104822262671692,
+   "p_t_approx": 0.9488837293174807,
+   "n": 9
+  },
+  "osr_table": {
+   "rho": 0.29005801740580206,
+   "p_exact_perm_two_sided": 0.4444444444444444,
+   "rho_scipy": 0.29005801740580206,
+   "p_t_approx": 0.44897490319855426,
+   "n": 9
+  }
+ },
+ "note": "Over-call/under-call/decision accuracy are the rounded values printed in v3 Table e6; E6 per-request outputs are not in the release, so balanced accuracy, precision/recall/F1 and macro-F1 are derived from rounded rates with base rate 0.36 and are approximate. OSR and calls/q are recomputed exactly from E1 per-question runs. Exact two-sided permutation p-values enumerate all 9! = 362,880 permutations with average ranks for ties."
+}

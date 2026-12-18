@@ -1,0 +1,36 @@
+[
+ [
+  "PROTOCOL.md",
+  "Review team",
+  "added \"As executed\" note fixing screener numbering (S1=Qwen2.5-32B, S2=author/human, S3=automated tool LLM)"
+ ],
+ [
+  "PROTOCOL.md",
+  "A1 row",
+  "marked superseded by A9"
+ ],
+ [
+  "survey/README.md",
+  "tools list",
+  "screen_llm.py described as Screener 1 (LLM), not \"second screener\""
+ ],
+ [
+  "README.md",
+  "Status",
+  "replaced stale \"No GPU experiments have been run yet\" with actual run status"
+ ],
+ [
+  "README.md",
+  "necessity labels",
+  "added ambiguous (3-5/8) rule and T=1.0"
+ ],
+ [
+  "README.md",
+  "metrics table",
+  "clarified harm_rate definition"
+ ],
+ {
+  "file": "DATA_LICENSE.md",
+  "change": "Added source licences for When2Call (CC BY 4.0), BFCL (Apache-2.0 repo) and OverSearchQA (CC BY-NC-ND 4.0) and a carve-out from the CC BY 4.0 grant for OverSearchQA-derived records; author decision flagged."
+ }
+]

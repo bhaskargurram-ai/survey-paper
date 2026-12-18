@@ -1,0 +1,95 @@
+\section{Taxonomy}
+\label{sec:taxonomy}
+
+We classify each method paper on four axes (Table~\ref{tab:taxonomy}); a paper can carry several codes on one axis. Table~\ref{tab:axc} gives the coverage of granularity (Axis A) against learning paradigm (Axis C) for the 119 method papers, and Figure~\ref{fig:growth} shows how the corpus grew. Sparse cells are discussed as open problems in \S\ref{sec:open}.
+
+\paragraph{Positioning against concurrent evaluations.} Table~\ref{tab:concurrent} compares \Bench{} with the closest evaluation studies from 2025--2026 on the properties that determine whether search decisions can be compared across method families. The Src column says how each row was checked: F, against the full text, with the sections that support the cells; A, from the abstract only, in which case a dash means ``not stated in the abstract'' and the paper may do more. Three studies are closest. \citet{qian2026when} define a retrieval decision's utility as the change in correctness over a no-retrieval answer (their Eq.~1, the quantity $p_1-p_0$ of Proposition~\ref{prop:value}), report retrieval harm, train utility routers with thresholds set on a calibration split and evaluate realised usage against budget targets, all for a single query-level decision with BM25 over multi-hop QA and 1.5--2B models. \citet{kim2026when} build the same counterfactual oracle (no-search against forced-search outcomes, with abstention among the no-search actions) and train routing policies on it. \citet{chhikara2026evaluating} replay matched trajectories with fixed evidence, budgets and costs to compare confidence-to-action mappings over retrieval depths, report correct-to-wrong transitions, and note that confidence does not estimate the benefit of another retrieval. The gain-based decision criterion is therefore not new; what \Bench{} adds is its evaluation across method families (query-level gates, step-level triggers and released RL agents) under one retriever, corpus and cost accounting, the separation of configuration-level from policy-level harm, realisable learned gates reported against a rate-matched random gate and a privileged ceiling, and the measurement that decision signals rank necessity well but gain poorly. Other close single studies are \citet{moskvoretskii2025adaptive} for query-level methods, \citet{xie2026over} for over-searching with a token cost, \citet{mccleary2026quantifying} for budgets in agentic search and \citet{zhao2026when} for a cost-aware routing policy learned from pre-decision features.
+
+\begin{table}[t]
+\centering\scriptsize
+\caption{\Bench{} against concurrent evaluation studies (\checkmark{} stated; $\circ$ partial or one method family; -- not stated). Src: F, checked against the full text (sections in brackets); A, abstract only, so a dash means ``not stated in the abstract''. Columns: matched retriever and corpus across the compared methods; cost accounting; a decision criterion based on the gain $p_1-p_0$ (the change in correctness over not retrieving); harm reported, and whether configuration and policy harm are separated; a realisable learned gate evaluated out of sample; granularities A1--A4; abstention as an action; budgets (hard caps or targets); released harness or prompts.}
+\label{tab:concurrent}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lcccccccccl@{}}
+\toprule
+Study & Matched & Cost & $p_1{-}p_0$ & Harm & Learned gate & A1--A4 & Abstain & Budget & Open & Src \\
+\midrule
+\citet{moskvoretskii2025adaptive} & $\circ$ & \checkmark & -- & -- & -- & A1 & -- & -- & -- & A \\
+\citet{searchwisely_2025} & -- & -- & -- & -- & -- & A3 & -- & -- & -- & A \\
+\citet{xie2026over} & -- & \checkmark & -- & -- & -- & A3 & \checkmark & -- & \checkmark & A \\
+\citet{ferrazzi2026is} & -- & \checkmark & -- & -- & -- & A1, A3 & -- & -- & -- & A \\
+\citet{mccleary2026quantifying} & $\circ$ & \checkmark & -- & -- & -- & A3 & -- & \checkmark & \checkmark & A \\
+\citet{feng2026rethinking} & -- & \checkmark & -- & -- & -- & A1 & -- & -- & -- & A \\
+\citet{zhao2026when} & -- & \checkmark & \checkmark & -- & \checkmark & A1 & -- & -- & \checkmark & A \\
+\citet{chandradevan2026search} & $\circ$ & -- & -- & -- & -- & A3 & \checkmark & -- & -- & A \\
+\citet{qian2026when} & $\circ$ & \checkmark & \checkmark & $\circ$ & \checkmark & A1 & -- & $\circ$ & -- & F [\S3--5, Tab.~1--4] \\
+\citet{kim2026when} & -- & -- & \checkmark & -- & \checkmark & A1 & \checkmark & -- & -- & A \\
+\citet{chhikara2026evaluating} & \checkmark & $\circ$ & -- & $\circ$ & $\circ$ & A3 & \checkmark & \checkmark & -- & F [\S3--5, Tab.~3] \\
+\midrule
+\Bench{} (this paper) & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & A1--A3 (A4 suppl.) & suppl. & \checkmark & \checkmark & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Four-axis taxonomy. Codes are used throughout the paper, in the extracted corpus (\texttt{survey/corpus/extraction\_schema.yaml}) and in the companion paper list.}
+\label{tab:taxonomy}
+\begin{tabular}{@{}llp{8.2cm}@{}}
+\toprule
+Axis & Code & Description \\
+\midrule
+\multirow{4}{*}{A: granularity} & A1 & \emph{Whether}: one query-level gate before generation. \\
+ & A2 & \emph{When}: step-level triggers during generation or reasoning. \\
+ & A3 & \emph{How much / when to stop}: episode budgets and termination. \\
+ & A4 & \emph{Which-or-none}: tool-call necessity, including the option to call nothing. \\
+\midrule
+\multirow{6}{*}{B: signal} & B1 & External query classifier (e.g.\ complexity router). \\
+ & B2 & Internal uncertainty: token log-probabilities, entropy, sampling consistency. \\
+ & B3 & Verbalised self-knowledge (``do I know this?''). \\
+ & B4 & Hidden-state probes. \\
+ & B5 & Evidence-sufficiency feedback on retrieved context. \\
+ & B6 & Learned RL policy (decision emitted by the policy itself). \\
+\midrule
+\multirow{4}{*}{C: learning} & C1 & Training-free (prompting, thresholds). \\
+ & C2 & SFT on necessity labels or reflection tokens. \\
+ & C3 & Preference optimisation (DPO and variants). \\
+ & C4 & RL, with or without an efficiency-aware reward term. \\
+\midrule
+\multirow{4}{*}{D: objective} & D1 & Accuracy only. \\
+ & D2 & Accuracy + cost (calls, tokens, latency). \\
+ & D3 & Accuracy + abstention / selective answering. \\
+ & D4 & Budget-conditioned (budget given at inference). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\caption{Method papers by decision granularity (rows) and learning paradigm (columns). Codes were assigned by hand from titles and abstracts (\texttt{corpus/axis\_C\_manual.txt}); a paper can have several C codes, so rows can sum to more than the number of papers.}
+\label{tab:axc}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & Papers & C1 training-free & C2 supervised & C3 preference & C4 RL \\
+\midrule
+A1 whether & 30 & 15 & 14 & 2 & 1 \\
+A2 when & 24 & 14 & 8 & 1 & 1 \\
+A3 how much & 36 & 2 & 4 & 3 & 31 \\
+A4 which or none & 29 & 9 & 12 & 2 & 9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/corpus_growth.pdf}
+  \caption{Papers in the corpus by half-year of first arXiv version and by group. Numbers above the bars are totals. The last bar covers July to November 2026 only.}
+  \label{fig:growth}
+\end{figure*}
+
+\paragraph{Failure modes.} Orthogonal to the axes, we record which failure modes from Definition~\ref{def:failures} a paper defines, measures or mitigates: over-search, under-search, harmful search, search loops, premature stop and over-calling.
+
+\paragraph{Relation between axes.} The learning paradigm depends strongly on granularity (Table~\ref{tab:axc}). Query-level and step-level methods are mostly training-free (C1) or trained with supervision (C2): thresholds on uncertainty, probes and small classifiers. Only one A1 paper (MBA-RAG, a bandit) and one A2 paper (Stop-RAG, value-based RL) use reinforcement learning. Conversely, 31 of the 36 A3 papers use RL, and only two A3 methods require no training. Tool-necessity work (A4) is the most balanced, with training-free steering and probing methods next to RL methods. Preference optimisation (C3) is rare at every granularity, with two or three papers per row. The sparse cells therefore follow the history of the field rather than any technical constraint: RL arrived with search agents in 2025, after most query-level and step-level methods had been published.
+
+\paragraph{Corpus overview.} The corpus contains 179 papers first posted on arXiv between October 2022 and November 2026 (Figure~\ref{fig:growth}). Of these, 119 propose methods (A1--A4), 20 study knowledge boundaries and abstention, 27 are benchmarks or analyses, and 13 are surveys. Output grew from 13 papers in 2022--2023 to 27 in 2024, 63 in 2025 and 76 in the first eleven months of 2026. Growth is driven by RL search agents (A3) in 2025 and by tool-necessity papers and benchmarks in 2026. According to our metadata, 27 papers (15\%) had appeared at a peer-reviewed venue when the corpus was frozen; the remaining 152 were available only as preprints.

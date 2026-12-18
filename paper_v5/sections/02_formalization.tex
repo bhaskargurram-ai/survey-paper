@@ -1,0 +1,144 @@
+\section{Problem Formalization}
+\label{sec:formal}
+
+We formalise retrieval and tool-call decisions as a sequential decision problem with an explicit cost model. The formalization gives every method in this paper a common reading as an approximation of one optimal policy, fixes the definitions of failure modes that papers name inconsistently, and specifies the quantities that \Bench{} measures. Table~\ref{tab:notation} collects the notation.
+
+\begin{table}[t]
+\centering\small
+\caption{Notation.}
+\label{tab:notation}
+\begin{tabular}{@{}lp{11.2cm}@{}}
+\toprule
+Symbol & Meaning \\
+\midrule
+$x$, $Y^\star(x)$ & question and its set of gold answers \\
+$\theta = (M, R, \mathcal{C}, k, \text{prompt})$ & configuration: model, retriever, corpus, passages per call, prompt \\
+$\cA(s_t)$, $\pi$, $\xi$ & action set at state $s_t$; policy; trajectory $(a_0,\dots,a_T)$ \\
+$I_t$ & information available to the policy when it chooses $a_t$ (observability; Table~\ref{tab:obs}) \\
+$p_0(x)$, $p_1(x)$ & probability of a correct answer closed-book, and after one retrieval call \\
+$a_0(x)$, $a_1(x)$ & hard correctness labels used in \Bench{} (Definition~\ref{def:labels}) \\
+$\Known, \Fixable, \Hopeless$; $A$ & known, fixable, hopeless cells; ambiguous questions \\
+$\Known^{-}$ & known questions that one retrieval call answers wrongly ($a_1 = 0$) \\
+$n(x)$, $g(x)$ & necessity $\1[x \notin \Known]$; gain $a_1(x) - a_0(x) \in \{-1, 0, 1\}$; $g^{+}(x) = \1[g(x) = 1]$ \\
+$S_\pi(x)$, $N_\pi(x)$ & whether $\pi$ made at least one call on $x$; number of calls \\
+HR($\theta$), RH($\pi$) & configuration-level harm rate; policy-level realised harm (Definition~\ref{def:failures}) \\
+OSR, USR, XS & over-search, under-search, excess search \\
+RNG & retrieval-normalised gain \\
+$\lambda$, $\mu$ & price per unit cost; penalty for a confident error (Eq.~\ref{eq:utility}) \\
+$B$, $c_{\max}$ & hard budget on calls; upper limit of the frontier area \\
+$\epsilon$ & remainder of the accuracy decomposition (Remark~\ref{rem:decomp}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Decision model}
+
+Let $x \in \mathcal{X}$ be a question with gold answer set $Y^\star(x)$ and $M$ a language model with access to external operations $\cT$: in retrieval settings $\cT = \{\act{search}\}$ with a retriever $R$ over a corpus $\mathcal{C}$ returning $k$ passages per query; in tool settings $\cT$ contains tools $\tau$ with arguments. An episode is a sequence of states $s_t = (x, h_t)$, where the history $h_t$ holds the model's intermediate reasoning, issued queries and returned observations.
+
+\begin{definition}[Action space and policy]
+At each state $s_t$ a policy $\pi$ chooses one action from
+\[
+  \cA(s_t) \;=\; \big\{\act{answer}(y)\big\} \;\cup\; \big\{\act{search}(q)\big\} \;\cup\; \big\{\act{call}(\tau, \text{args}) : \tau \in \cT\big\} \;\cup\; \big\{\act{abstain}\big\}
+\]
+on the basis of the information $I_t$ available to it. \act{answer} and \act{abstain} are terminal; \act{search} and \act{call} append an observation. A budget $B \in \mathbb{N} \cup \{\infty\}$ bounds the number of non-terminal actions. A trajectory $\xi = (a_0, \dots, a_T)$ ends in a terminal action.
+\end{definition}
+
+\paragraph{Observability.} The policy families of the taxonomy differ in $I_t$, and this is what separates a realisable method from a privileged reference (Table~\ref{tab:obs}). A query-level gate (A1) acts once, at $t=0$, from the question alone or from the question plus a closed-book draft and its token statistics; a step-level trigger (A2) sees the partial generation and its token probabilities; an agent (A3) sees its whole history $h_t$ of queries and observations; a tool-necessity policy (A4) sees the request and the tool schemas. The oracle gates in this paper additionally see the correctness labels $(a_0, a_1)$, which no deployed system has, and are therefore upper bounds rather than methods.
+
+\begin{table}[t]
+\centering\small
+\caption{Information structure of each policy family. A policy is realisable if $I_t$ contains only quantities computable without the gold answer.}
+\label{tab:obs}
+\begin{tabular}{@{}llp{7.6cm}@{}}
+\toprule
+Family & Decision time & $I_t$ \\
+\midrule
+A1 gate, query-only & $t=0$ & $x$ \\
+A1 gate, draft-based & $t=0$ & $x$, greedy closed-book draft, its token log-probabilities and entropy, verbal confidence, hidden states \\
+A2 trigger & each generation step & $x$, partial output and its token probabilities, passages retrieved so far \\
+A3 agent & each turn & $x$ and full history $h_t$ (reasoning, queries, observations) \\
+A4 tool policy & each turn & request, tool schemas, history \\
+Oracle (reference) & $t=0$ & $x$ and the privileged labels $a_0(x)$, $a_1(x)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Cost.} Each non-terminal action has cost $c(a) \ge 0$, which may combine call count, added context tokens, latency and money; $C(\xi) = \sum_{t<T} c(a_t)$. \Bench{} uses $c(\act{search}) = 1$ and reports tokens as a secondary cost.
+
+\begin{definition}[Utility]
+For a trajectory $\xi$ with terminal action $a_T$, price $\lambda \ge 0$ and confident-error penalty $\mu \ge 0$,
+\begin{equation}
+  U_{\lambda,\mu}(\xi; x) \;=\; \1\!\left[a_T = \act{answer}(y),\; y \in Y^\star(x)\right]
+  \;-\; \lambda\, C(\xi)
+  \;-\; \mu\, \1\!\left[a_T = \act{answer}(y),\; y \notin Y^\star(x)\right] .
+  \label{eq:utility}
+\end{equation}
+Abstaining earns neither credit nor penalty. The optimal policy maximises $J(\pi) = \E_{x \sim \cD}\,\E_{\xi \sim \pi(\cdot \mid x)}\big[U_{\lambda,\mu}(\xi; x)\big]$.
+\end{definition}
+
+$\lambda = \mu = 0$ recovers accuracy-only evaluation (objective D1 of the taxonomy), $\lambda > 0$ accuracy--cost trade-offs (D2), and $\mu > 0$ makes abstention worthwhile (D3).
+
+\begin{proposition}[Single-decision value of retrieval]
+\label{prop:value}
+Consider one query-level decision among (i) answering closed-book, correct with probability $p_0(x)$, (ii) retrieving once at cost $c$ and then answering, correct with probability $p_1(x)$, and (iii) abstaining. Under \eqref{eq:utility} the expected utilities are $(1+\mu)p_0 - \mu$, $(1+\mu)p_1 - \mu - \lambda c$ and $0$. Retrieval is preferred to answering closed-book if and only if
+\[
+  (1+\mu)\,\big(p_1(x) - p_0(x)\big) \;>\; \lambda c,
+\]
+and answering after retrieval is preferred to abstaining if and only if $p_1(x) > \frac{\mu + \lambda c}{1+\mu}$.
+\end{proposition}
+
+The proof is immediate from linearity of expectation; Proposition~\ref{prop:value} and Remark~\ref{rem:decomp} below are identities, which we check numerically on our data. The four consequences that follow are of two kinds: the first two follow directly from the proposition, while the third and fourth are interpretations that connect it to standard frameworks and are not tested by any experiment here. First, the right signal for a retrieval gate is the \emph{expected gain} $p_1 - p_0$, not closed-book confidence $p_0$ alone; a gate that thresholds a proxy for $p_0$ implicitly assumes $p_1 \approx 1$, which fails when the retriever cannot find the answer or when retrieval harms ($p_1 < p_0$). \S\ref{sec:learned} measures this directly: signals that predict $p_0$ well predict the gain poorly. Second, the soft price $\lambda$ is the Lagrange multiplier of a hard budget: maximising $\E[\text{correct}] - \lambda\,\E[C]$ over $\pi$ is the Lagrangian relaxation of maximising accuracy subject to $\E[C(\xi)] \le B$, so sweeping $\lambda$ traces the budget-constrained frontier and a per-question budget (D4) is its pointwise counterpart. Third, in multi-step settings the same comparison becomes a stopping rule: with $V_t(h_t)$ the value of continuing optimally from history $h_t$, the agent should search once more iff $\E[V_{t+1} \mid h_t, \act{search}] - \lambda c > \max\{(1+\mu)\hat p(h_t) - \mu, 0\}$, a value-of-information condition that value-based stopping controllers approximate~\citep{park2025stop}; we do not estimate continuation values, so the observation that the agents evaluated here search on nearly every known question (\S\ref{sec:e2}) is consistent with, but does not show, a failure to apply it. Fourth, the abstention condition is a selective-prediction rule~\citep{geifman2017selective}: answering only when $p_1$ exceeds a threshold trades coverage against risk, and $\mu$ sets the slope of that trade-off. Both conditions require an estimate of whether the evidence will be sufficient; sufficiency is hard to judge from context alone~\citep{joren2024sufficient}, which is why verification-based stopping rules~\citep{roh2026halt, zhang2026knowing} attach an explicit check to the decision. Raising $\mu$ also makes the retrieval decision \emph{more} sensitive to gains, so methods tuned for accuracy-only evaluation should not be expected to be well calibrated when confident errors are penalised.
+
+\subsection{Oracle necessity labels}
+
+Necessity is not a property of the question alone: a question is known to a 70B model and unknown to a 1B model, and retrieval helps only if the retriever surfaces the answer. Labels are therefore defined relative to a fixed configuration $\theta$. The definition below is the protocol that was executed for every result in \S\ref{sec:study} (code \texttt{src/wts/labels.py}, configuration \texttt{configs/e1\_main.yaml}).
+
+\begin{definition}[Correctness and necessity labels]
+\label{def:labels}
+Draw $m = 8$ closed-book samples from $M$ at temperature $T=1$ (top-$p$ 1, at most 32 tokens) and let $c(x) \in \{0,\dots,8\}$ be the number judged correct by cover match against $Y^\star(x)$. A question is \emph{known} ($x \in \Known$) if $c(x) \ge 6$, \emph{unknown} ($x \in U$) if $c(x) \le 2$, and \emph{ambiguous} ($x \in A$) if $3 \le c(x) \le 5$. The greedy closed-book answer gives $a_0(x) \in \{0,1\}$ and the greedy answer after one retrieval call with the top-$k$ passages of $R$ gives $a_1(x) \in \{0,1\}$ (a single decode, not a sample average).
+\end{definition}
+
+\begin{definition}[Necessity partition]
+Relative to $\theta$, every question lies in exactly one of
+\[
+  \Known, \qquad A, \qquad
+  \Fixable = \{x \in U : a_1(x) = 1\}, \qquad
+  \Hopeless = \{x \in U : a_1(x) = 0\}.
+\]
+The necessity label is $n(x) = \1[x \notin \Known]$; ambiguous questions count as not known for $n(x)$ and are excluded from the denominators of OSR and USR. The gain label is $g(x) = a_1(x) - a_0(x)$. Inside $\Known$ the \emph{harmed} subset is $\Known^{-} = \{x \in \Known : a_1(x) = 0\}$. For trained agents, which have no single-call run on their own checkpoint, only $\Known$, $A$ and $U$ are defined.
+\end{definition}
+
+Appendix Table~\ref{tab:kfh-sens} shows how the partition and every derived rate move when the threshold for \Known{} ranges from 3 to 8 correct samples and when ambiguous questions are excluded, treated as unknown or treated as known. For multi-step questions one call may not suffice; the \emph{oracle search count} $N^\star(x;\theta)$ is the smallest budget at which a reference agent answers correctly ($N^\star = 0$ for most \Known{} questions). Because $N^\star$ depends on the reference agent, it is a diagnostic and never a training target.
+
+\subsection{Failure modes}
+
+Let $S_\pi(x)$ indicate that $\pi$ made at least one external call on $x$, $N_\pi(x)$ the number of calls, and $\mathrm{ans}_\pi(x)$ a terminal \act{answer} rather than \act{abstain}.
+
+\begin{definition}[Over-search, under-search, harm]
+\label{def:failures}
+\begin{align}
+  \text{Over-search rate}\quad & \mathrm{OSR}(\pi) = \Prob\big[S_\pi(x) = 1 \,\big|\, x \in \Known\big], \\
+  \text{Under-search rate}\quad & \mathrm{USR}(\pi) = \Prob\big[S_\pi(x) = 0,\ \mathrm{ans}_\pi(x) = 1 \,\big|\, x \in U\big], \\
+  \text{Harm rate (configuration)}\quad & \mathrm{HR}(\theta) = \Prob\big[a_1(x) = 0 \,\big|\, x \in \Known\big] = |\Known^{-}| / |\Known|, \\
+  \text{Realised harm (policy)}\quad & \mathrm{RH}(\pi) = \Prob\big[S_\pi(x) = 1,\ \text{final answer wrong} \,\big|\, x \in \Known\big].
+\end{align}
+For multi-step policies, the \emph{excess search} is $\mathrm{XS}(\pi) = \E\big[(N_\pi(x) - N^\star(x))_+ \mid N^\star(x) < \infty\big]$. In tool settings over-search becomes over-calling, with $\Known$ the requests solved correctly without tools.
+\end{definition}
+
+HR($\theta$) and RH($\pi$) answer different questions. HR($\theta$) is a property of the reader, retriever and corpus: how often one retrieval call would overwrite a known answer. It is the same for every policy on that configuration and bounds what a gate can gain on \Known{} over always-retrieve. RH($\pi$) is a property of the policy: how often it actually searched on a known question and ended wrong. Always-retrieve has $\mathrm{RH} \approx \mathrm{HR}(\theta)$ up to the difference between the sampled \Known{} label and greedy decoding; a perfect gate has $\mathrm{RH} = 0$. OSR and USR are the false-positive and false-negative rates of the policy's implicit retrieval classifier against $n(x)$, so any policy that outputs a score before thresholding can also be assessed without a threshold, by necessity AUROC, Brier score and calibration error (\S\ref{sec:learned}).
+
+\begin{remark}[Exact accuracy decomposition]
+\label{rem:decomp}
+For any policy, accuracy decomposes over the partition as
+\begin{align*}
+\mathrm{Acc}(\pi) \;=\;& \Prob[\Known]\,\big(1 - \mathrm{RH}(\pi)\big) \;+\; \Prob[\Fixable]\,\Prob[S_\pi = 1 \mid \Fixable]\;\bar p_1^{\Fixable} \;+\; \epsilon, \\
+\epsilon \;=\;& -\Prob[\Known,\, S_\pi = 0,\, \text{wrong}] \;+\; \Prob[\Fixable,\, S_\pi = 0,\, \text{correct}] \;+\; \Prob[\Hopeless,\, \text{correct}] \;+\; \Prob[A,\, \text{correct}],
+\end{align*}
+where $\bar p_1^{\Fixable} = \Prob[\text{correct} \mid S_\pi = 1, \Fixable]$ is the policy's success on fixable questions it searched. The identity is exact (it is the law of total probability over the cells and over $S_\pi$); abstentions count as not correct. $\epsilon$ collects unsearched errors on \Known{}, lucky closed-book answers on \Fixable{}, residual successes on \Hopeless{} (for example after several calls) and the ambiguous cell. For agents, $\Fixable$ and $\Hopeless$ merge into $U$. Table~\ref{tab:decomposition} reports every term; the sum matches accuracy to floating-point precision on every dataset, and $\epsilon$ lies between 0.03 and 0.12 for every reader policy (largest for the Llama prompted agent, where 0.06 comes from the ambiguous cell and the rest from multi-call successes on \Hopeless{}) and is at most 0.09 for the agents (with \Hopeless{} merged into $U$, $\epsilon$ for agents covers only the unsearched \Known{} errors and the ambiguous cell).
+\end{remark}
+
+\paragraph{Aggregate efficiency metrics.} With $\pi_{\text{never}}$ and $\pi_{\text{always}}$ the closed-book and always-retrieve baselines under the same $\theta$, the \emph{retrieval-normalised gain} is
+\[
+  \mathrm{RNG}(\pi) = \frac{\mathrm{Acc}(\pi) - \mathrm{Acc}(\pi_{\text{never}})}{\mathrm{Acc}(\pi_{\text{always}}) - \mathrm{Acc}(\pi_{\text{never}})} \quad\text{at retrieval rate}\quad \rho(\pi) = \E[S_\pi(x)].
+\]
+The accuracy--cost frontier of a method is the set of non-dominated (calls, accuracy) points over its thresholds; its area on $[0, c_{\max}]$ calls, divided by $c_{\max}$, is the mean accuracy reachable when the budget is uniform on $[0, c_{\max}]$. For single-call gates most of the area with $c_{\max}=3$ lies where the frontier is flat, so we also report $c_{\max}=1$; for a binary-score policy such as the oracle the frontier has two points and its area is not informative. For unanswerable questions (E5) ``I don't know'' is the positive class for abstention precision, recall and F1.

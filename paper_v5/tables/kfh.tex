@@ -1,0 +1,37 @@
+\begin{table}[tbp]
+\centering\small
+\caption{Necessity partition under the executed protocol (8 closed-book samples at $T{=}1$; \Known{} if $\geq$6/8 correct, unknown if $\leq$2/8, ambiguous if 3--5/8; $a_1$ = greedy single-call RAG correctness). Agents have no single-call run on their own checkpoint, so only \Known, ambiguous and unknown (U) are defined for them. The last row of each reader pools the six datasets (HR($\theta$) pooled); Table~\ref{tab:e1-main} reports the macro average over datasets.}
+\label{tab:kfh}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrr}
+\toprule
+Reader & Dataset & $P[\Known]$ & ambiguous & $P[\Fixable]$ & $P[\Hopeless]$ & $|\Known^-|/|\Known|$ & HR($\theta$) \\
+\midrule
+Qwen2.5-7B-It & nq & 0.162 & 0.052 & 0.354 & 0.432 & 15 / 81 & 0.19 \\
+ & triviaqa & 0.416 & 0.076 & 0.254 & 0.254 & 20 / 208 & 0.10 \\
+ & popqa & 0.122 & 0.038 & 0.280 & 0.560 & 10 / 61 & 0.16 \\
+ & hotpotqa & 0.156 & 0.046 & 0.160 & 0.638 & 17 / 78 & 0.22 \\
+ & 2wiki & 0.188 & 0.072 & 0.096 & 0.644 & 42 / 94 & 0.45 \\
+ & musique & 0.026 & 0.016 & 0.054 & 0.904 & 4 / 13 & 0.31 \\
+ & all six & 0.178 & 0.050 & 0.200 & 0.572 & 108 / 535 & 0.20 \\
+\midrule
+Llama-3.1-8B-It & nq & 0.204 & 0.108 & 0.286 & 0.402 & 18 / 102 & 0.18 \\
+ & triviaqa & 0.550 & 0.110 & 0.126 & 0.214 & 28 / 275 & 0.10 \\
+ & popqa & 0.162 & 0.074 & 0.236 & 0.528 & 9 / 81 & 0.11 \\
+ & hotpotqa & 0.170 & 0.094 & 0.138 & 0.598 & 21 / 85 & 0.25 \\
+ & 2wiki & 0.122 & 0.208 & 0.120 & 0.550 & 35 / 61 & 0.57 \\
+ & musique & 0.018 & 0.038 & 0.050 & 0.894 & 3 / 9 & 0.33 \\
+ & all six & 0.204 & 0.105 & 0.159 & 0.531 & 114 / 613 & 0.19 \\
+\midrule
+Search-R1 & all six & 0.137 & 0.087 & \multicolumn{2}{c}{U = 0.776} & -- & -- \\
+R1-Searcher & all six & 0.056 & 0.098 & \multicolumn{2}{c}{U = 0.846} & -- & -- \\
+ReSearch & all six & 0.184 & 0.044 & \multicolumn{2}{c}{U = 0.772} & -- & -- \\
+ASearcher & all six & 0.086 & 0.112 & \multicolumn{2}{c}{U = 0.801} & -- & -- \\
+StepSearch & all six & 0.122 & 0.106 & \multicolumn{2}{c}{U = 0.772} & -- & -- \\
+ZeroSearch & all six & 0.095 & 0.121 & \multicolumn{2}{c}{U = 0.784} & -- & -- \\
+HiPRAG$^\dagger$ & all six & 0.181 & 0.049 & \multicolumn{2}{c}{U = 0.771} & -- & -- \\
+Self-RAG$^\dagger$ & all six & 0.073 & 0.117 & \multicolumn{2}{c}{U = 0.810} & -- & -- \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,60 @@
+{
+ "judge": "LLM-judge: Claude Opus 5.5 (single judge; 0 human annotators)",
+ "n_rows": {
+  "hr_flips": 180,
+  "match": 200,
+  "gold_removed": 60
+ },
+ "hr_class_counts": {
+  "T": 132,
+  "S": 19,
+  "U": 14,
+  "G": 9,
+  "C": 6
+ },
+ "hr_search_failure": {
+  "W": 114,
+  "A": 10,
+  "F": 8
+ },
+ "match_failure_modes": {
+  "substring_fp": 20,
+  "hedged_list": 2,
+  "alias": 2,
+  "gold_error": 1,
+  "numeric_format": 1
+ },
+ "spearman_cover_vs_adjusted_all_methods": 0.9921739130434782,
+ "n_methods": 24,
+ "searchr1_minus_qwen_always_single": {
+  "cover": -0.007333333333333303,
+  "adjusted": 0.006320024198427032
+ },
+ "searchr1_minus_qwen_always_multi": {
+  "cover": 0.13599999999999998,
+  "adjusted": 0.11943103448275866
+ },
+ "rl_agents_minus_qwen_always_multi_adj": [
+  0.10459346642468237,
+  0.14335027223230495
+ ],
+ "rl_agents_minus_qwen_always_single_adj": [
+  -0.039898971566848185,
+  0.012807924984875929
+ ],
+ "hiprag": {
+  "cover": 0.5376666666666666,
+  "adjusted": 0.5299425287356322,
+  "rank_cover": 1.0,
+  "rank_adj": 1.0
+ },
+ "max_abs_rank_change": 2.0,
+ "K_greedy_cb_cover1_em0_share": {
+  "llama3.1-8b-it": 0.2039151712887439,
+  "qwen2.5-7b-it": 0.1252336448598131
+ },
+ "K_greedy_cb_cover1_em0_share_x_FP_rate": {
+  "llama3.1-8b-it": 0.040246415385936284,
+  "qwen2.5-7b-it": 0.024717166748647313
+ }
+}

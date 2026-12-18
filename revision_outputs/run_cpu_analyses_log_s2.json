@@ -1,0 +1,29 @@
+{
+ "log": [
+  "s2 qwen2.5-7b-it learned:n:lr:Q: acc=0.3627 calls=0.821 | LODO acc=0.3543 calls=0.876",
+  "s2 qwen2.5-7b-it learned:n:lr:D: acc=0.3667 calls=0.764 | LODO acc=0.3613 calls=0.756",
+  "s2 qwen2.5-7b-it learned:n:lr:DSC: acc=0.3693 calls=0.766 | LODO acc=0.3583 calls=0.745",
+  "s2 qwen2.5-7b-it learned:n:hgb:Q: acc=0.3610 calls=0.803 | LODO acc=0.3430 calls=0.809",
+  "s2 qwen2.5-7b-it learned:n:hgb:D: acc=0.3693 calls=0.762 | LODO acc=0.3657 calls=0.765",
+  "s2 qwen2.5-7b-it learned:n:hgb:DSC: acc=0.3677 calls=0.754 | LODO acc=0.3637 calls=0.801",
+  "s2 qwen2.5-7b-it learned:g:lr:Q: acc=0.3347 calls=0.565 | LODO acc=0.3097 calls=0.573",
+  "s2 qwen2.5-7b-it learned:g:lr:D: acc=0.3523 calls=0.616 | LODO acc=0.3213 calls=0.579",
+  "s2 qwen2.5-7b-it learned:g:lr:DSC: acc=0.3600 calls=0.629 | LODO acc=0.3227 calls=0.591",
+  "s2 qwen2.5-7b-it learned:g:hgb:Q: acc=0.3407 calls=0.656 | LODO acc=0.2807 calls=0.528",
+  "s2 qwen2.5-7b-it learned:g:hgb:D: acc=0.3563 calls=0.596 | LODO acc=0.3240 calls=0.539",
+  "s2 qwen2.5-7b-it learned:g:hgb:DSC: acc=0.3540 calls=0.523 | LODO acc=0.3127 calls=0.490",
+  "s2 llama3.1-8b-it learned:n:lr:Q: acc=0.3780 calls=0.709 | LODO acc=0.3327 calls=0.521",
+  "s2 llama3.1-8b-it learned:n:lr:D: acc=0.3980 calls=0.651 | LODO acc=0.3957 calls=0.661",
+  "s2 llama3.1-8b-it learned:n:lr:DSC: acc=0.3977 calls=0.668 | LODO acc=0.3947 calls=0.663",
+  "s2 llama3.1-8b-it learned:n:hgb:Q: acc=0.3757 calls=0.723 | LODO acc=0.3167 calls=0.444",
+  "s2 llama3.1-8b-it learned:n:hgb:D: acc=0.3927 calls=0.645 | LODO acc=0.3883 calls=0.659",
+  "s2 llama3.1-8b-it learned:n:hgb:DSC: acc=0.3937 calls=0.648 | LODO acc=0.3880 calls=0.647",
+  "s2 llama3.1-8b-it learned:g:lr:Q: acc=0.3577 calls=0.359 | LODO acc=0.3293 calls=0.278",
+  "s2 llama3.1-8b-it learned:g:lr:D: acc=0.3757 calls=0.442 | LODO acc=0.3610 calls=0.463",
+  "s2 llama3.1-8b-it learned:g:lr:DSC: acc=0.3797 calls=0.474 | LODO acc=0.3533 calls=0.443",
+  "s2 llama3.1-8b-it learned:g:hgb:Q: acc=0.3620 calls=0.409 | LODO acc=0.3117 calls=0.312",
+  "s2 llama3.1-8b-it learned:g:hgb:D: acc=0.3723 calls=0.473 | LODO acc=0.3490 calls=0.473",
+  "s2 llama3.1-8b-it learned:g:hgb:DSC: acc=0.3677 calls=0.447 | LODO acc=0.3593 calls=0.492",
+  "s2 done 255.0s"
+ ]
+}

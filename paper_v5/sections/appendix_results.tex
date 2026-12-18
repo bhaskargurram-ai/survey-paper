@@ -1,0 +1,18 @@
+\section{Additional Results}
+\label{app:results}
+
+This appendix collects the tables that support \S\ref{sec:study} but are too detailed for the main text. All are produced by the scripts in Table~\ref{tab:repro} from the released per-question files.
+
+\input{tables/kfh_sensitivity}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{figures/label_partition_kfh.pdf}
+  \caption{Necessity partition and its sensitivity to the labelling threshold (E1 questions; 500 per dataset; E5-base-v2 over Wikipedia-2018; greedy $a_0, a_1$; 8 closed-book samples at $T{=}1$ for the labels). (a) Share of known (\Known, $\geq$6/8 correct), ambiguous (3--5/8), fixable (\Fixable) and not-fixed-by-one-call (\Hopeless) questions per reader and dataset; the agents have no single-call run on their own checkpoint, so only their unknown share is shown (hatched). (b) $P[\Known]$ (dashed) and HR($\theta$) (solid) as the \Known{} threshold moves from $\geq$3 to 8 correct samples of 8; $*$ marks the protocol rule. Values are those of Tables~\ref{tab:kfh} and~\ref{tab:kfh-sens}.}
+  \label{fig:kfh}
+\end{figure}
+\input{tables/learned_gates}
+\input{tables/learned_vs_random_full}
+\input{tables/e1_frontier_auc}
+\input{tables/e1_leaderboard}
+\input{tables/per_dataset}

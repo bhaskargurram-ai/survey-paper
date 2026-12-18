@@ -1,0 +1,396 @@
+{
+ "n_claims": 65,
+ "n_failed": 0,
+ "results": [
+  {
+   "claim": "Qwen oracle gain over always (pts)",
+   "file": "sections/09_unified_study.tex",
+   "expected": "4.4 points with Qwen",
+   "status": "ok"
+  },
+  {
+   "claim": "Qwen oracle acc vs always",
+   "file": "sections/09_unified_study.tex",
+   "expected": "(0.415 vs 0.371)",
+   "status": "ok"
+  },
+  {
+   "claim": "Llama oracle gain over always (pts)",
+   "file": "sections/09_unified_study.tex",
+   "expected": "6.4 points with Llama",
+   "status": "ok"
+  },
+  {
+   "claim": "Llama oracle acc vs always",
+   "file": "sections/09_unified_study.tex",
+   "expected": "(0.452 vs 0.388)",
+   "status": "ok"
+  },
+  {
+   "claim": "oracle call savings",
+   "file": "sections/09_unified_study.tex",
+   "expected": "38\\% and 45\\% fewer calls",
+   "status": "ok"
+  },
+  {
+   "claim": "min-call ceilings",
+   "file": "sections/09_unified_study.tex",
+   "expected": "reaches 0.426 and 0.463 with 0.21 and 0.17 calls",
+   "status": "ok"
+  },
+  {
+   "claim": "best Qwen-family agent (excl. HiPRAG)",
+   "file": "sections/09_unified_study.tex",
+   "expected": "0.451",
+   "status": "ok"
+  },
+  {
+   "claim": "Qwen unc gates vs matched random (pts)",
+   "file": "sections/09_unified_study.tex",
+   "expected": "0.8--2.5 points (Qwen)",
+   "status": "ok"
+  },
+  {
+   "claim": "Llama unc gates vs matched random (pts)",
+   "file": "sections/09_unified_study.tex",
+   "expected": "0.9--2.6 points (Llama)",
+   "status": "ok"
+  },
+  {
+   "claim": "TOST p range",
+   "file": "sections/09_unified_study.tex",
+   "expected": "$p_\\text{TOST}$ 0.17--0.69",
+   "status": "ok"
+  },
+  {
+   "claim": "smallest Holm p",
+   "file": "sections/09_unified_study.tex",
+   "expected": "adjusted $p$ = 0.52",
+   "status": "ok"
+  },
+  {
+   "claim": "Qwen unc gate calls",
+   "file": "sections/09_unified_study.tex",
+   "expected": "0.49--0.62 with Qwen",
+   "status": "ok"
+  },
+  {
+   "claim": "Llama unc gate calls",
+   "file": "sections/09_unified_study.tex",
+   "expected": "0.40--0.46 with Llama",
+   "status": "ok"
+  },
+  {
+   "claim": "13 of 24 equivalent to always",
+   "file": "sections/09_unified_study.tex",
+   "expected": "Thirteen of the 24 configurations are equivalent to always-retrieve",
+   "status": "ok"
+  },
+  {
+   "claim": "D/DSC call savings among equivalent",
+   "file": "sections/09_unified_study.tex",
+   "expected": "make 23--53\\% fewer calls",
+   "status": "ok"
+  },
+  {
+   "claim": "best Llama necessity gate vs always",
+   "file": "sections/09_unified_study.tex",
+   "expected": "is 1.0 point above always-retrieve [0.0, 2.0] at 0.65 calls",
+   "status": "ok"
+  },
+  {
+   "claim": "best Qwen necessity gate vs always",
+   "file": "sections/09_unified_study.tex",
+   "expected": "0.2 points below it at 0.76 calls",
+   "status": "ok"
+  },
+  {
+   "claim": "pre-specified below always",
+   "file": "sections/09_unified_study.tex",
+   "expected": "is 1.5 (Qwen) and 1.6 (Llama) points \\emph{below}",
+   "status": "ok"
+  },
+  {
+   "claim": "pre-specified call savings",
+   "file": "sections/09_unified_study.tex",
+   "expected": "saving 40\\% and 53\\% of calls",
+   "status": "ok"
+  },
+  {
+   "claim": "D gates vs random range",
+   "file": "sections/09_unified_study.tex",
+   "expected": "D-feature gates are 2.1--4.4 points more accurate",
+   "status": "ok"
+  },
+  {
+   "claim": "pre-specified vs random (Qwen)",
+   "file": "sections/09_unified_study.tex",
+   "expected": "by 3.3 points with Qwen (95\\% CI 1.2--5.3; $p_\\text{Holm,24}=0.11$)",
+   "status": "ok"
+  },
+  {
+   "claim": "pre-specified vs random (Llama)",
+   "file": "sections/09_unified_study.tex",
+   "expected": "2.3 with Llama (0.3--4.5; 0.65)",
+   "status": "ok"
+  },
+  {
+   "claim": "necessity D gates vs random",
+   "file": "sections/09_unified_study.tex",
+   "expected": "necessity gates by 3.3--4.4 points (Holm-adjusted $p$ 0.009--0.11)",
+   "status": "ok"
+  },
+  {
+   "claim": "gap closure",
+   "file": "sections/09_unified_study.tex",
+   "expected": "36\\% and 23\\% for the pre-specified gate and at most 45\\%",
+   "status": "ok"
+  },
+  {
+   "claim": "PopQA gains",
+   "file": "sections/09_unified_study.tex",
+   "expected": "including PopQA ($+2.8$ to $+4.9$ points)",
+   "status": "ok"
+  },
+  {
+   "claim": "TOST power SE",
+   "file": "sections/09_unified_study.tex",
+   "expected": "is 1.2--1.3 points",
+   "status": "ok"
+  },
+  {
+   "claim": "TOST power at 3",
+   "file": "sections/09_unified_study.tex",
+   "expected": "has power 0.48--0.56",
+   "status": "ok"
+  },
+  {
+   "claim": "MDE",
+   "file": "sections/09_unified_study.tex",
+   "expected": "is 3.5--3.7 points",
+   "status": "ok"
+  },
+  {
+   "claim": "audit true harm",
+   "file": "sections/09_unified_study.tex",
+   "expected": "In 132 of 180 flips (0.73 [0.66, 0.79])",
+   "status": "ok"
+  },
+  {
+   "claim": "audit S and C counts",
+   "file": "sections/09_unified_study.tex",
+   "expected": "in 19 the searched answer is also correct (an alias, date or format the string match missed), in 6 the closed-book answer",
+   "status": "ok"
+  },
+  {
+   "claim": "audit HR adjusted",
+   "file": "sections/09_unified_study.tex",
+   "expected": "HR($\\theta$) 0.18 [0.15, 0.20]--0.20 for Qwen and 0.19 [0.16, 0.22]--0.22 for Llama",
+   "status": "ok"
+  },
+  {
+   "claim": "audit RH adjusted",
+   "file": "sections/09_unified_study.tex",
+   "expected": "RH($\\pi$) 0.08--0.16 (strict) to 0.09--0.19 (lenient)",
+   "status": "ok"
+  },
+  {
+   "claim": "audit match precision",
+   "file": "sections/09_unified_study.tex",
+   "expected": "85\\% [78, 90] of decided cover-match-only answers are correct",
+   "status": "ok"
+  },
+  {
+   "claim": "audit false negatives",
+   "file": "sections/09_unified_study.tex",
+   "expected": "10\\% [4, 26] of answers that fail both metrics are correct",
+   "status": "ok"
+  },
+  {
+   "claim": "audit Spearman",
+   "file": "sections/09_unified_study.tex",
+   "expected": "Spearman 0.99; no method moves more than two places",
+   "status": "ok"
+  },
+  {
+   "claim": "audit agents multi gain",
+   "file": "sections/09_unified_study.tex",
+   "expected": "to 10--14 points",
+   "status": "ok"
+  },
+  {
+   "claim": "audit Search-R1 single",
+   "file": "sections/09_unified_study.tex",
+   "expected": "to $+0.6$ points",
+   "status": "ok"
+  },
+  {
+   "claim": "audit K exposure",
+   "file": "sections/09_unified_study.tex",
+   "expected": "13\\% (Qwen) and 20\\% (Llama)",
+   "status": "ok"
+  },
+  {
+   "claim": "abstract: learned gates savings",
+   "file": "main.tex",
+   "expected": "23--53\\% fewer calls",
+   "status": "ok"
+  },
+  {
+   "claim": "necessity AUROC of learned gates",
+   "file": "sections/09_unified_study.tex",
+   "expected": "0.91--0.93 for the learned necessity gates",
+   "status": "ok"
+  },
+  {
+   "claim": "gain AUROC of uncertainty signals",
+   "file": "sections/09_unified_study.tex",
+   "expected": "AUROC 0.49--0.61",
+   "status": "ok"
+  },
+  {
+   "claim": "gain AUROC of g-gates",
+   "file": "sections/09_unified_study.tex",
+   "expected": "(0.59--0.70)",
+   "status": "ok"
+  },
+  {
+   "claim": "isotonic ECE bound",
+   "file": "sections/09_unified_study.tex",
+   "expected": "ECE $\\le$ 0.021",
+   "status": "ok"
+  },
+  {
+   "claim": "raw ECE max",
+   "file": "sections/09_unified_study.tex",
+   "expected": "raw ECE up to 0.61",
+   "status": "ok"
+  },
+  {
+   "claim": "fixable share",
+   "file": "sections/09_unified_study.tex",
+   "expected": "only 20\\% (Qwen) and 16\\% (Llama)",
+   "status": "ok"
+  },
+  {
+   "claim": "hopeless share",
+   "file": "sections/09_unified_study.tex",
+   "expected": "against 57\\% and 53\\%",
+   "status": "ok"
+  },
+  {
+   "claim": "Search-R1 single-hop diff",
+   "file": "sections/09_unified_study.tex",
+   "expected": "$-0.7$ points on the three single-hop",
+   "status": "ok"
+  },
+  {
+   "claim": "Search-R1 multi-hop diff",
+   "file": "sections/09_unified_study.tex",
+   "expected": "$+13.6$ points on the three multi-hop",
+   "status": "ok"
+  },
+  {
+   "claim": "Search-R1 multi-hop CI",
+   "file": "sections/09_unified_study.tex",
+   "expected": "($+11.3$ to $+15.9$)",
+   "status": "ok"
+  },
+  {
+   "claim": "Search-R1 NQ",
+   "file": "sections/09_unified_study.tex",
+   "expected": "$-2.2$",
+   "status": "ok"
+  },
+  {
+   "claim": "Search-R1 HotpotQA",
+   "file": "sections/09_unified_study.tex",
+   "expected": "$+11.8$",
+   "status": "ok"
+  },
+  {
+   "claim": "multi-hop agents range",
+   "file": "sections/09_unified_study.tex",
+   "expected": "(0.33--0.37 against 0.21",
+   "status": "ok"
+  },
+  {
+   "claim": "agent call range",
+   "file": "sections/09_unified_study.tex",
+   "expected": "1.1--3.0 calls per question",
+   "status": "ok"
+  },
+  {
+   "claim": "HiPRAG answer length",
+   "file": "sections/09_unified_study.tex",
+   "expected": "44.5 words",
+   "status": "ok"
+  },
+  {
+   "claim": "HiPRAG cover1/EM0 share",
+   "file": "sections/09_unified_study.tex",
+   "expected": "54\\% of its answers",
+   "status": "ok"
+  },
+  {
+   "claim": "Self-RAG length and EM",
+   "file": "sections/09_unified_study.tex",
+   "expected": "Self-RAG (11.2 words) has EM 0.12",
+   "status": "ok"
+  },
+  {
+   "claim": "E4 Acc@2/Acc@4 range",
+   "file": "sections/09_unified_study.tex",
+   "expected": "94--101\\%",
+   "status": "ok"
+  },
+  {
+   "claim": "E6 Spearman rho (OSR), table caption",
+   "file": "tables/e6_tools.tex",
+   "expected": "0.10 (exact permutation $p$ = 0.78",
+   "status": "ok"
+  },
+  {
+   "claim": "E6 exact permutation p (OSR), Sec. 7",
+   "file": "sections/07_a4_which_or_none.tex",
+   "expected": "exact permutation $p=0.78$",
+   "status": "ok"
+  },
+  {
+   "claim": "E6 calls rho and p, table caption",
+   "file": "tables/e6_tools.tex",
+   "expected": "0.03 ($p_\\text{exact}$ = 0.96)",
+   "status": "ok"
+  },
+  {
+   "claim": "Qwen E6 balanced accuracy",
+   "file": "tables/e6_tools.tex",
+   "expected": "0.70",
+   "status": "ok"
+  },
+  {
+   "claim": "HR(theta) macro Qwen/Llama in Sec. 10",
+   "file": "sections/10_open_problems.tex",
+   "expected": "HR($\\theta$) 0.24 and 0.26",
+   "status": "ok"
+  },
+  {
+   "claim": "abstract: AUROC up to",
+   "file": "main.tex",
+   "expected": "AUROC up to 0.90",
+   "status": "ok"
+  },
+  {
+   "claim": "abstract: oracle headroom",
+   "file": "main.tex",
+   "expected": "4--6 points",
+   "status": "ok"
+  },
+  {
+   "claim": "abstract: multi-hop gain",
+   "file": "main.tex",
+   "expected": "12--16 points",
+   "status": "ok"
+  }
+ ]
+}

@@ -10,19 +10,21 @@ retrievers, prompts and metrics. This repository holds both halves of the paper:
 * `src/wts/` + `notebooks/`: an inference-only benchmark that runs about 20 methods under one retriever,
   one corpus and one set of cost-aware metrics, on Google Colab.
 
-> Status: the code is complete and its test suite passes with a scripted mock model. **No GPU
-> experiments have been run yet**; the notebooks are ready to run on Colab.
+> Status: E1-E5 were run (December 2026; per-question outputs under `runs/`, released separately because
+> `runs/` is git-ignored). E6 summary statistics are reported in the paper, but its per-request outputs are not in
+> the release. Revision analyses (CPU-only) are in `revision_scripts/` and `revision_outputs/`.
 
 ## The core idea: necessity labels
 
 For every reader model and question we sample 8 closed-book answers. A question is *known* if at
-least 6 are correct and *unknown* if at most 2 are. That turns search behaviour into measurable errors:
+least 6 are correct and *unknown* if at most 2 are. Questions with 3-5 correct samples are *ambiguous* (label `uncertain`) and are left out of the
+over-search and under-search denominators. Samples use temperature 1.0 and cover match. That turns search behaviour into measurable errors:
 
 | metric | definition |
 |---|---|
 | over-search | share of *known* questions on which the method searched |
 | under-search | share of *unknown* questions answered without searching |
-| harm rate | share of questions answered correctly closed-book that became wrong after searching |
+| harm rate (`harm_rate`) | among questions whose *greedy* closed-book answer is correct **and** on which the method searched, the share answered wrongly (v3 table column "HR"; renamed in the v4 paper, which reports HR(theta) and RH(pi) separately) |
 | calls/q, tokens per correct | cost |
 | frontier AUC | area under the accuracy-vs-calls Pareto frontier (gates contribute whole curves) |
 | abstention P/R/F1 | on OverSearchQA questions that should be abstained on |

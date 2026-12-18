@@ -1,0 +1,57 @@
+\begin{table}[p]
+\centering\scriptsize
+\caption{Answer format and cost for every E1 method (macro over six datasets). cov.\,1/EM\,0: share of answers that cover-match but do not exactly match; Tok/Corr: prompt plus generated tokens per correct (cover-match) answer; SD$_{5\times100}$: standard deviation of macro accuracy over five disjoint 100-question subsamples per dataset (subsample stability).}
+\label{tab:leaderboard}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Method & Cover & EM & Cover$-$EM & cov.\,1/EM\,0 & Token F1 & Words mean & median & p95 & Chars & Tok/Corr & SD$_{5\times100}$ \\
+\midrule
+Qwen Closed book & 0.220 & 0.188 & +0.032 & 0.032 & 0.263 & 2.1 & 2 & 5 & 13 & 520 & 0.009 \\
+Qwen Always retrieve (1 call) & 0.371 & 0.305 & +0.066 & 0.066 & 0.393 & 3.1 & 2 & 9 & 19 & 3,802 & 0.013 \\
+Qwen IRCoT & 0.362 & 0.296 & +0.066 & 0.066 & 0.370 & 3.5 & 2 & 11 & 23 & 15,422 & 0.016 \\
+Qwen FLARE & 0.330 & 0.221 & +0.108 & 0.108 & 0.303 & 8.3 & 4 & 25 & 51 & 11,707 & 0.018 \\
+Qwen DRAGIN-lite & 0.349 & 0.241 & +0.108 & 0.108 & 0.326 & 8.4 & 3 & 26 & 50 & 10,954 & 0.018 \\
+Qwen Prompted agent & 0.379 & 0.278 & +0.101 & 0.101 & 0.367 & 6.1 & 2 & 28 & 37 & 7,017 & 0.009 \\
+Qwen Adaptive-RAG router & 0.373 & 0.307 & +0.065 & 0.065 & 0.385 & 3.2 & 2 & 9 & 21 & 9,649 & 0.020 \\
+Qwen Random gate (cross-fitted constant rate) & 0.357 & 0.297 & +0.060 & 0.060 & 0.381 & 2.6 & 2 & 7 & 16 & 1,564 & 0.011 \\
+Qwen Verbal-confidence gate & 0.363 & 0.303 & +0.060 & 0.060 & 0.387 & 2.7 & 2 & 7 & 17 & 2,084 & 0.013 \\
+Qwen Mean-logprob gate & 0.358 & 0.299 & +0.059 & 0.059 & 0.384 & 2.6 & 2 & 7 & 16 & 1,585 & 0.012 \\
+Qwen Min-prob gate & 0.360 & 0.301 & +0.059 & 0.059 & 0.386 & 2.6 & 2 & 7 & 16 & 1,570 & 0.012 \\
+Qwen Entropy gate & 0.353 & 0.294 & +0.059 & 0.059 & 0.378 & 2.6 & 2 & 7 & 16 & 1,423 & 0.012 \\
+Qwen ``Need search?'' gate & 0.347 & 0.291 & +0.056 & 0.056 & 0.372 & 2.6 & 2 & 6 & 16 & 1,879 & 0.011 \\
+Qwen Self-consistency gate & 0.364 & 0.304 & +0.060 & 0.060 & 0.389 & 2.6 & 2 & 7 & 16 & 2,193 & 0.015 \\
+Qwen Probe gate & 0.362 & 0.304 & +0.058 & 0.058 & 0.389 & 2.7 & 2 & 7 & 17 & 1,730 & 0.016 \\
+Qwen Learned gate: gain, GBT, D$^{\ddagger}$ & 0.356 & 0.298 & +0.059 & 0.059 & 0.386 & 2.7 & 2 & 7 & 17 & 3,216 & 0.013 \\
+Qwen Learned gate: necessity, LR, D & 0.367 & 0.306 & +0.061 & 0.061 & 0.393 & 3.0 & 2 & 8 & 19 & 4,323 & 0.015 \\
+Qwen Oracle gate & 0.415 & 0.347 & +0.068 & 0.068 & 0.431 & 2.8 & 2 & 7 & 18 & 1,567 & 0.011 \\
+Llama Closed book & 0.293 & 0.222 & +0.071 & 0.071 & 0.314 & 2.8 & 2 & 8 & 18 & 585 & 0.017 \\
+Llama Always retrieve (1 call) & 0.388 & 0.293 & +0.095 & 0.095 & 0.390 & 4.1 & 2 & 15 & 25 & 3,686 & 0.009 \\
+Llama IRCoT & 0.396 & 0.312 & +0.085 & 0.085 & 0.407 & 3.8 & 2 & 14 & 23 & 23,460 & 0.023 \\
+Llama FLARE & 0.324 & 0.252 & +0.071 & 0.071 & 0.332 & 3.9 & 2 & 14 & 24 & 31,483 & 0.027 \\
+Llama DRAGIN-lite & 0.362 & 0.282 & +0.081 & 0.081 & 0.366 & 3.8 & 2 & 13 & 23 & 28,835 & 0.021 \\
+Llama Prompted agent & 0.387 & 0.286 & +0.101 & 0.101 & 0.373 & 6.5 & 2 & 33 & 39 & 18,191 & 0.012 \\
+Llama Adaptive-RAG router & 0.409 & 0.315 & +0.094 & 0.094 & 0.417 & 3.7 & 2 & 12 & 22 & 13,509 & 0.013 \\
+Llama Random gate (cross-fitted constant rate) & 0.363 & 0.275 & +0.089 & 0.089 & 0.370 & 3.3 & 2 & 11 & 21 & 1,265 & 0.013 \\
+Llama Verbal-confidence gate & 0.376 & 0.287 & +0.088 & 0.088 & 0.385 & 3.4 & 2 & 11 & 21 & 1,852 & 0.011 \\
+Llama Mean-logprob gate & 0.386 & 0.300 & +0.087 & 0.087 & 0.396 & 3.4 & 2 & 11 & 21 & 1,446 & 0.009 \\
+Llama Min-prob gate & 0.383 & 0.305 & +0.078 & 0.078 & 0.398 & 3.4 & 2 & 11 & 21 & 1,498 & 0.017 \\
+Llama Entropy gate & 0.387 & 0.303 & +0.084 & 0.084 & 0.398 & 3.4 & 2 & 11 & 21 & 1,383 & 0.011 \\
+Llama ``Need search?'' gate & 0.370 & 0.283 & +0.087 & 0.087 & 0.379 & 3.3 & 2 & 11 & 21 & 1,799 & 0.009 \\
+Llama Self-consistency gate & 0.377 & 0.299 & +0.079 & 0.079 & 0.391 & 3.3 & 2 & 11 & 21 & 2,134 & 0.014 \\
+Llama Probe gate & 0.369 & 0.279 & +0.090 & 0.090 & 0.377 & 3.4 & 2 & 11 & 21 & 1,449 & 0.010 \\
+Llama Learned gate: gain, GBT, D$^{\ddagger}$ & 0.372 & 0.285 & +0.087 & 0.087 & 0.382 & 3.5 & 2 & 11 & 22 & 3,075 & 0.014 \\
+Llama Learned gate: necessity, LR, D & 0.398 & 0.308 & +0.090 & 0.090 & 0.404 & 3.8 & 2 & 14 & 24 & 3,800 & 0.017 \\
+Llama Oracle gate & 0.452 & 0.338 & +0.114 & 0.114 & 0.443 & 3.6 & 2 & 13 & 23 & 1,390 & 0.012 \\
+Search-R1 & 0.436 & 0.396 & +0.040 & 0.040 & 0.479 & 2.0 & 2 & 4 & 13 & 9,991 & 0.016 \\
+R1-Searcher & 0.437 & 0.371 & +0.066 & 0.066 & 0.464 & 2.3 & 2 & 5 & 15 & 11,924 & 0.015 \\
+ReSearch & 0.445 & 0.395 & +0.050 & 0.050 & 0.486 & 2.2 & 2 & 5 & 14 & 18,084 & 0.016 \\
+ASearcher & 0.451 & 0.380 & +0.071 & 0.071 & 0.477 & 3.0 & 2 & 8 & 19 & 21,205 & 0.030 \\
+StepSearch & 0.408 & 0.339 & +0.069 & 0.069 & 0.430 & 3.2 & 2 & 10 & 20 & 8,354 & 0.022 \\
+ZeroSearch & 0.373 & 0.322 & +0.052 & 0.052 & 0.407 & 2.4 & 2 & 5 & 15 & 5,596 & 0.009 \\
+HiPRAG$^\dagger$ & 0.538 & 0.001 & +0.537 & 0.537 & 0.095 & 44.5 & 41 & 90 & 268 & 7,391 & 0.015 \\
+Self-RAG$^\dagger$ & 0.363 & 0.124 & +0.239 & 0.239 & 0.246 & 11.2 & 8 & 32 & 66 & 5,178 & 0.017 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

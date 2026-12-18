@@ -1,0 +1,107 @@
+{
+ "label_protocol": {
+  "source": "src/wts/labels.py necessity_labels(n=8, temperature=1.0, hi=6, lo=2, metric=cover) + configs/e1_main.yaml labels:{n:8,temperature:1.0}",
+  "n_label_records": 30000,
+  "n_values": {
+   "8": 30000
+  },
+  "label_counts": {
+   "unknown": 23383,
+   "known": 3948,
+   "uncertain": 2669
+  },
+  "mismatches_vs_rule": 0,
+  "K_rule": "n_correct>=6 of 8",
+  "unknown_rule": "n_correct<=2 of 8",
+  "ambiguous_rule": "3..5 of 8 -> label uncertain; excluded from OSR and USR denominators",
+  "a1_definition": "greedy single-call RAG (single_rag, E5 top-5) cover-match correctness; one decode, not sampled",
+  "oracle_gate": "skip retrieval iff greedy closed-book answer is correct (cb_greedy_correct) -- uses privileged a0",
+  "v3_def3_text": "m=5, T=0.7, +1 greedy, >=1/2 -- NOT what was executed",
+  "v3_HR_column": "harm_rate = P[final wrong | cb_greedy_correct AND searched] (src/wts/metrics.py) -- neither HR(theta) nor RH(pi) as defined in v3"
+ },
+ "prisma": {
+  "identified_first_stage_sources": {
+   "arxiv": 1558,
+   "semantic_scholar": 2647,
+   "acl_anthology": 335,
+   "openalex": 251,
+   "curated_corpus": 179,
+   "snowball": 3
+  },
+  "identified_first_stage_total": 4973,
+  "update_search_records_claimed": 1087,
+  "identified_total_claimed": 6060,
+  "identified_total_arithmetic": 6060,
+  "dups_first_stage_verified": 1837,
+  "dups_update_claimed_unverifiable": 304,
+  "dups_total_arithmetic": 2141,
+  "out_of_window_first_stage_verified": 38,
+  "out_of_window_update_claimed": 8,
+  "screened_first_stage_verified": 3136,
+  "screened_total_arithmetic": 3873,
+  "majority_tier_noncorpus_from_release_files": 418,
+  "single_tier_from_release_files": 305,
+  "corpus_retained_by_union_verified": 157,
+  "corpus_excluded_by_both_verified": 22,
+  "pending": 341,
+  "pending_by_tier": {
+   "single_screener": 172,
+   "majority": 169
+  },
+  "newly_included": 306,
+  "fulltext_excluded": 76,
+  "fulltext_excluded_codes": {
+   "E5": 51,
+   "E1": 15,
+   "E2": 7,
+   "E3": 2,
+   "E4": 1
+  },
+  "assessed_arithmetic": 382,
+  "kappa_blind_sample_n_verified": 607,
+  "kappa_binary_verified": 0.4267,
+  "kappa_binary_ci_verified": [
+   0.3294,
+   0.5179
+  ],
+  "not_verifiable_from_repo": [
+   "3,900 screener-3 rows and 3,866/7 split (screener-3 output not in repo)",
+   "605-record three-way sample and pairwise kappas 0.272/0.219 (screener-3 labels not in repo)",
+   "update-search duplicates 285+19 and 8 out-of-window",
+   "266 not sought vs 75 (72 unique) not retrieved split"
+  ],
+  "retained_total_arithmetic": 880,
+  "excluded_arithmetic": 2993,
+  "checks": {
+   "6060": true,
+   "2141": true,
+   "3873": true,
+   "418": true,
+   "305": true,
+   "880": true,
+   "2993": true,
+   "382": true,
+   "341": true,
+   "463": true,
+   "485": true,
+   "607": true
+  }
+ },
+ "licences": {
+  "When2Call": {
+   "licence": "CC BY 4.0",
+   "source": "huggingface.co/datasets/nvidia/When2Call dataset card (license field cc-by-4.0)",
+   "checked": "2026-12-18 via web fetch"
+  },
+  "BFCL (v4 irrelevance)": {
+   "licence": "Apache-2.0 (repository licence; no separate data licence found on repository front page)",
+   "source": "github.com/ShishirPatil/gorilla",
+   "checked": "2026-12-18 via web fetch"
+  },
+  "OverSearchQA": {
+   "licence": "CC BY-NC-ND 4.0",
+   "source": "github.com/apple/ml-over-searching/blob/main/LICENSE.md (fetched 17 Dec 2026 after two rate-limited attempts)",
+   "note": "NonCommercial and NoDerivatives: released E5 records derived from OverSearchQA should not be placed under the repository's CC BY 4.0 data licence; the paper flags this for the author (H7)."
+  }
+ }
+}

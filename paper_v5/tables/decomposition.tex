@@ -1,0 +1,35 @@
+\begin{table}[tbp]
+\centering\scriptsize
+\caption{Exact accuracy decomposition of Remark~\ref{rem:decomp} (macro over six datasets). The terms sum to Acc on every dataset; `max err.' is the largest absolute difference between the sum and Acc over the six datasets (floating-point). $\epsilon$ is the sum of the four remainder columns.}
+\label{tab:decomposition}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Policy & Acc & $P[\Known](1{-}\mathrm{RH})$ & $P[\Fixable]P[S|\Fixable]\bar p_1^{\Fixable}$ & $-P[\Known,S{=}0,\text{wrong}]$ & $P[\Fixable,S{=}0,\text{corr.}]$ & $P[\Hopeless,\text{corr.}]$ & $P[A,\text{corr.}]$ & $\epsilon$ & max err. \\
+\midrule
+\multicolumn{10}{l}{\emph{Qwen2.5-7B-It}} \\
+Closed book & 0.2200 & 0.1783 & 0.0000 & -0.0013 & 0.0043 & 0.0047 & 0.0340 & +0.0417 & 3e-17 \\
+Always retrieve (1 call) & 0.3713 & 0.1423 & 0.1997 & +0.0000 & 0.0000 & 0.0000 & 0.0293 & +0.0293 & 1e-16 \\
+IRCoT & 0.3617 & 0.1323 & 0.1603 & +0.0000 & 0.0000 & 0.0407 & 0.0283 & +0.0690 & 1e-16 \\
+Prompted agent & 0.3793 & 0.1470 & 0.1303 & -0.0033 & 0.0053 & 0.0690 & 0.0310 & +0.1020 & 1e-16 \\
+Random gate (cross-fitted constant rate) & 0.3570 & 0.1600 & 0.1637 & -0.0013 & 0.0007 & 0.0017 & 0.0323 & +0.0333 & 1e-16 \\
+Mean-logprob gate & 0.3583 & 0.1670 & 0.1577 & -0.0013 & 0.0010 & 0.0017 & 0.0323 & +0.0337 & 6e-17 \\
+Oracle gate [privileged ceiling] & 0.4153 & 0.1773 & 0.1870 & -0.0003 & 0.0037 & 0.0043 & 0.0433 & +0.0510 & 1e-16 \\
+\multicolumn{10}{l}{\emph{Llama-3.1-8B-It}} \\
+Closed book & 0.2927 & 0.2043 & 0.0000 & -0.0023 & 0.0120 & 0.0100 & 0.0687 & +0.0883 & 3e-17 \\
+Always retrieve (1 call) & 0.3880 & 0.1663 & 0.1593 & +0.0000 & 0.0000 & 0.0000 & 0.0623 & +0.0623 & 1e-16 \\
+IRCoT & 0.3963 & 0.1653 & 0.1200 & +0.0000 & 0.0000 & 0.0533 & 0.0577 & +0.1110 & 1e-16 \\
+Prompted agent & 0.3867 & 0.1687 & 0.1000 & -0.0007 & 0.0000 & 0.0587 & 0.0600 & +0.1180 & 1e-16 \\
+Random gate (cross-fitted constant rate) & 0.3633 & 0.1907 & 0.0967 & -0.0020 & 0.0047 & 0.0060 & 0.0673 & +0.0760 & 3e-17 \\
+Mean-logprob gate & 0.3863 & 0.1963 & 0.1130 & -0.0017 & 0.0047 & 0.0043 & 0.0697 & +0.0770 & 6e-17 \\
+Oracle gate [privileged ceiling] & 0.4517 & 0.2033 & 0.1390 & +0.0000 & 0.0117 & 0.0100 & 0.0877 & +0.1093 & 1e-16 \\
+\midrule
+\multicolumn{10}{l}{\emph{Agents (own checkpoint; no single-call run, so $\Fixable$ and $\Hopeless$ merge into U; column $T_\Fixable$ shows $T_U$)}} \\
+Search-R1 & 0.4357 & 0.1227 & 0.2560 & -0.0003 & -- & -- & 0.0573 & +0.0570 & 3e-17 \\
+ReSearch & 0.4453 & 0.1580 & 0.2593 & +0.0000 & -- & -- & 0.0280 & +0.0280 & 6e-17 \\
+StepSearch & 0.4080 & 0.1033 & 0.2367 & +0.0000 & -- & -- & 0.0680 & +0.0680 & 6e-17 \\
+HiPRAG$^\dagger$ & 0.5377 & 0.1693 & 0.3290 & +0.0000 & -- & -- & 0.0393 & +0.0393 & 0e+00 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

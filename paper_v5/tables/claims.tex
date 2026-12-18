@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Claims and the evidence behind them (English short-answer QA, Wikipedia-2018, E5-base-v2, 7--8B readers and released agent checkpoints, greedy decoding). Point differences are in accuracy points. The missing-evidence (E5) and tool-calling (E6) studies support no claim and are reported only in the supplement (Appendix~\ref{app:supplement}).}
+\label{tab:claims}
+\begin{tabular}{p{3.6cm}p{2.0cm}p{5.6cm}p{3.6cm}}
+\toprule
+Claim & Evidence & Estimate [95\% CI] & Caveat \\
+\midrule
+RL agents improve multi-hop but not single-hop accuracy (same backbone family) & Tab.~\ref{tab:e1-main}, \ref{tab:per-dataset} & Search-R1 $-$ always: multi-hop $+13.6$ [$+11.3$, $+15.9$]; single-hop $-0.7$ [$-2.6$, $+1.1$] pts; LLM-judge adjusted +11.9 and +0.6 & Released checkpoints under this harness; only Search-R1 uses its native retriever \\
+Trained agents search on almost every question they already know & Tab.~\ref{tab:e1-main}, Fig.~\ref{fig:overunder} & OSR 0.99--1.00 for the seven RL agents & Agent labels are policy-specific (each checkpoint's own closed-book prompt) \\
+One retrieval call turns some known answers into errors & Tab.~\ref{tab:e1-main}, \ref{tab:audit-hr} & HR($\theta$) 0.24 [0.18, 0.29] (Qwen), 0.26 [0.20, 0.32] (Llama); LLM-judge adjusted 0.18--0.20 and 0.19--0.22 & Rests on about 90--100 known questions per dataset; one LLM judge \\
+Uncertainty gates versus a random gate at the same call rate: inconclusive & Tab.~\ref{tab:calibration} & +0.8 to +2.6 pts; 0/14 equivalent ($\pm$2), 0/14 superior after Holm & SE 1.2--1.3 pts: TOST power at $\pm$2 is 0.00; detectable effect 3.5--3.7 pts \\
+Signals predict necessity, not the gain from retrieval & Tab.~\ref{tab:calibration}, Fig.~\ref{fig:calibration} & AUROC for $n(x)$ 0.85--0.90 (learned 0.91--0.93); for $g^{+}$ 0.49--0.61 (learned 0.59--0.70) & Two 7--8B readers; recalibration fitted out of fold \\
+Realisable learned gates keep always-retrieve accuracy with fewer calls & Tab.~\ref{tab:learned-random}, \ref{tab:learned-random-full} & 13/24 configurations equivalent to always ($\pm$2, unadjusted); D/DSC ones save 23--53\% of calls; best +1.0 [-0.0, +2.0] pts & Selected among 24; pre-specified gate is -1.5 and -1.6 pts below always \\
+Better gating has bounded headroom & Tab.~\ref{tab:e1-main} & Oracle $+4.4$ (Qwen), $+6.4$ (Llama) pts over always with 38--45\% fewer calls & Privileged upper bound, scored on the same greedy outputs that define it \\
+Two calls keep most of four-call accuracy & Tab.~\ref{tab:e4}, Fig.~\ref{fig:budget} & Acc@2/Acc@4 94--101\% & HotpotQA and MuSiQue; one run per cap \\
+Policies do not adapt their number of calls to retriever quality & Tab.~\ref{tab:e3}, \ref{tab:e3-strat} & $\le$0.2 extra calls under BM25 or distractors while losing 3--7 pts & One synthetic degradation; no adversarial corpus \\
+String-match leaderboard is robust in rank & Tab.~\ref{tab:audit-match} & Spearman 0.99 between cover-match and LLM-judge-adjusted accuracy over 24 methods; largest rank change 2 & One LLM judge; audit rates applied per stratum \\
+\bottomrule
+\end{tabular}
+\end{table*}

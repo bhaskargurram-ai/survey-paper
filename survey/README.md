@@ -22,7 +22,7 @@ survey/
     search_arxiv.py      # arXiv API search with protocol blocks, 3 s politeness, date filter
     search_s2.py         # Semantic Scholar bulk search + citation/reference snowballing
     merge_dedupe.py      # merge sources; dedupe by arXiv id / DOI / normalized title; in_seed flag
-    screen_llm.py        # LLM second screener via any OpenAI-compatible endpoint; JSONL cache
+    screen_llm.py        # LLM screener via any OpenAI-compatible endpoint; JSONL cache (run as Screener 1, Qwen2.5-32B-Instruct-AWQ)
     kappa.py             # blind 20% sample for human labels; Cohen's kappa + bootstrap CI
     prisma_counts.py     # PRISMA 2020 counts (JSON) + flow diagram (PDF/PNG)
     corpus_stats.py      # papers/year x category; taxonomy coverage heatmaps (gaps hatched)

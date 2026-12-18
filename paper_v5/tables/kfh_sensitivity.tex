@@ -1,0 +1,20 @@
+\begin{table}[tbp]
+\centering\scriptsize
+\caption{Label-threshold sensitivity (macro over six datasets). Variants change the number of correct samples (of 8) required for \Known{} and how ambiguous questions are treated. RH$_\text{always}$: realised harm of always-retrieve; OSR/USR$_\text{gate}$: the mean-logprob gate; Oracle: accuracy of the privileged gate that skips retrieval exactly on \Known{}.}
+\label{tab:kfh-sens}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+& \multicolumn{6}{c}{Qwen2.5-7B-It} & \multicolumn{6}{c}{Llama-3.1-8B-It} \\ \cmidrule(lr){2-7}\cmidrule(lr){8-13} Labelling variant & $P[\Known]$ & HR($\theta$) & RH$_\text{always}$ & OSR$_\text{gate}$ & USR$_\text{gate}$ & Oracle & $P[\Known]$ & HR($\theta$) & RH$_\text{always}$ & OSR$_\text{gate}$ & USR$_\text{gate}$ & Oracle \\
+\midrule
+K$\geq$3, A as known & 0.228 & 0.28 & 0.28 & 0.39 & 0.42 & 0.411 & 0.310 & 0.32 & 0.32 & 0.27 & 0.43 & 0.430 \\
+K$\geq$4 (majority), rest unknown & 0.210 & 0.25 & 0.25 & 0.38 & 0.42 & 0.411 & 0.277 & 0.31 & 0.31 & 0.25 & 0.44 & 0.435 \\
+K$\geq$5, rest unknown & 0.195 & 0.26 & 0.26 & 0.35 & 0.42 & 0.412 & 0.238 & 0.27 & 0.27 & 0.23 & 0.44 & 0.431 \\
+K$\geq$6, A excluded (protocol) & 0.178 & 0.24 & 0.24 & 0.33 & 0.42 & 0.406 & 0.204 & 0.26 & 0.26 & 0.19 & 0.43 & 0.424 \\
+K$\geq$6, A as unknown & 0.178 & 0.24 & 0.24 & 0.33 & 0.42 & 0.406 & 0.204 & 0.26 & 0.26 & 0.19 & 0.45 & 0.424 \\
+K$\geq$7, rest unknown & 0.162 & 0.21 & 0.21 & 0.31 & 0.42 & 0.400 & 0.176 & 0.28 & 0.28 & 0.18 & 0.46 & 0.416 \\
+K$\geq$8 (unanimous), rest unknown & 0.142 & 0.19 & 0.19 & 0.29 & 0.42 & 0.394 & 0.130 & 0.25 & 0.25 & 0.15 & 0.48 & 0.405 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,19 @@
+build_frames 14s
+s1 rc=0 3s
+s2 rc=0 232s
+s3 rc=0 129s
+s4 rc=0 3s
+s5 rc=0 10s
+s6 rc=0 11s
+s7 rc=0 23s
+s8 rc=0 19s
+s9 rc=0 5s
+summarize rc=0 10s
+ALLDONE
+reproduce_v3_tables rc=0 39s
+phase1_audit rc=0 <1s
+make_tables_v4 rc=0 5s
+make_figures_v4 rc=0 8s
+verify_claims rc=0 <1s
+verify_arxiv_live rc=0 62s (network, arXiv API)
+# machine: 2 CPU cores, 15 GB RAM, no GPU; 17 Dec 2026. Fresh rerun outputs identical to shipped (rerun_comparison.json).

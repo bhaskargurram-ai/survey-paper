@@ -1,0 +1,44 @@
+[
+ {
+  "arxiv_id": "2606.07074",
+  "bibkey": "xie2026slimsearcher",
+  "arxiv_title": "SlimSearcher: Training Efficiency-Aware Web Agents via Adaptive Reward Gating",
+  "bib_title": "SlimSearcher: Training Efficiency-Aware Web Agents via Adaptive Reward Gating",
+  "title_match": true,
+  "published": "2026-06-05T09:10:50Z",
+  "first_authors": [
+   "Zequn Xie",
+   "Junjie Wang",
+   "Dan Yang"
+  ],
+  "checked": "arXiv API, 2026-12-18"
+ },
+ {
+  "arxiv_id": "2608.01358",
+  "bibkey": "xie2026hoprefusalbench",
+  "arxiv_title": "HopRefusalBench: Diagnosing Refusal Failures in Search-Augmented Agents for Multi-Hop Reasoning",
+  "bib_title": "HopRefusalBench: Diagnosing Refusal Failures in Search-Augmented Agents for Multi-Hop Reasoning",
+  "title_match": true,
+  "published": "2026-08-02T16:20:55Z",
+  "first_authors": [
+   "Jianan Xie",
+   "Xin Sun",
+   "Zhongqi Chen"
+  ],
+  "checked": "arXiv API, 2026-12-18"
+ },
+ {
+  "arxiv_id": "2605.00737",
+  "bibkey": "wu2026call",
+  "arxiv_title": "To Call or Not to Call: A Framework to Assess and Optimize LLM Tool Calling",
+  "bib_title": "To Call or Not to Call: A Framework to Assess and Optimize LLM Tool Calling",
+  "title_match": true,
+  "published": "2026-05-01T15:38:13Z",
+  "first_authors": [
+   "Qinyuan Wu",
+   "Soumi Das",
+   "Mahsa Amani"
+  ],
+  "checked": "arXiv API, 2026-12-18"
+ }
+]
