@@ -43,7 +43,7 @@ python -c "from wts.analysis import analyze; print(analyze('$OUT', 'e5_abst2x2',
 #      applies it ONCE to the fresh questions. The pre-specified gate (gain, GBT, D) is the primary result.
 python g6_heldout_questions.py --config ../configs/e1_main.yaml --orig-runs $RUNS_E1 --out $OUT/heldout
 python g6_score_heldout.py --frames ../revision_outputs/frames --heldout $OUT/heldout \
-       --lib ../revision_scripts --out $OUT/g6_results.json
+       --lib ../revision_scripts --out $OUT/g6_results.json      # --lib defaults to ../revision_scripts
 
 # G5
 python g5_agent_relabel_native_format.py --config ../configs/e1_main.yaml --out $OUT
@@ -65,7 +65,7 @@ Or `bash run_all.sh` after setting the variables above (runs G1, G6, G5, G3, G4;
 
 ## Notes and limits
 
-* **Fresh questions (G6).** Edit the `configs/e1_main.yaml` paths (`out_dir`, `retriever.index`, `retriever.corpus`, `retriever.flat_index`) to your machine before running. The CPU scorer needs `revision_outputs/frames/e1_reader_features.pkl`; it is not shipped (regenerable), so build it first with `python ../revision_scripts/build_frames.py $RUNS_E1 ../src ../revision_outputs/frames` (about 15 s on CPU).
+* **Fresh questions (G6).** Edit the `configs/e1_main.yaml` paths (`out_dir`, `retriever.index`, `retriever.corpus`, `retriever.flat_index`) to your machine before running. The CPU scorer needs `revision_scripts/` (it imports `an_learned.py`) and the E1 feature frame `revision_outputs/frames/e1_reader_features.csv.gz`. Both are in the repository (branch `v5-revision`) and in `gpu_bundle_v5.zip`, next to `gpu_bundle/`. The frame is shipped as CSV because pandas pickles do not load across major versions; to rebuild it from the runs instead: `python ../revision_scripts/build_frames.py $RUNS_E1 ../src ../revision_outputs/frames` (about 15 s on CPU).
 * **G5 prompt.** The agent is given its own trained prompt followed by a one-line thought and the opening `<answer>` tag, so it answers in its trained format without searching. This is an approximation of "the agent's own closed-book behaviour"; state it as such when reporting.
 * **Efficiency- or abstention-aware agents** (the review mentions AdaSearch, Search-P1, GRACE, AWA-RL). Check whether a checkpoint is released, then add it as described in the paper's Appendix B.7 ("Adding a new method"): register an `AgentSpec` with its prompt and tags in `src/wts/methods/agents.py`, add it to `configs/e1_main.yaml` with `methods: [closed_book, <name>]`, and run `wts-run --config configs/e1_main.yaml --only-model <tag>` and `--labels --only-model <tag>`.
 * **Bringing results back.** Copy `$OUT` (and `$OUT/g6_results.json`, `$OUT/g5_summary.csv`) next to the released runs; the CPU analysis scripts in `revision_scripts/` then produce the tables. Report every number from these files only.

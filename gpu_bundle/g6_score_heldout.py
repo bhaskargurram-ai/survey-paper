@@ -12,12 +12,15 @@ import argparse, json, os, sys
 import numpy as np, pandas as pd
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--frames", required=True)
+ap.add_argument("--frames", required=True, help="folder with e1_reader_features.csv.gz (or .pkl)")
 ap.add_argument("--heldout", required=True)
-ap.add_argument("--lib", required=True, help="path to revision_scripts (for an_learned.py)")
+ap.add_argument("--lib", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "revision_scripts"),
+                help="path to revision_scripts (for an_learned.py); default: ../revision_scripts next to gpu_bundle")
 ap.add_argument("--out", default="g6_results.json")
 ap.add_argument("--B", type=int, default=10000)
 a = ap.parse_args()
+if not os.path.exists(os.path.join(a.lib, "an_learned.py")):
+    sys.exit(f"an_learned.py not found in {a.lib}: pass --lib pointing to the revision_scripts folder (repo branch v5-revision or gpu_bundle zip)")
 sys.path.insert(0, a.lib)
 from an_learned import build_X, fit_predict, pick_tau  # noqa: E402
 from sklearn.model_selection import StratifiedKFold  # noqa: E402
@@ -59,7 +62,19 @@ def boot_macro(vals, ds):
     return float(np.quantile(reps, .025)), float(np.quantile(reps, .975))
 
 
-F = pd.read_pickle(os.path.join(a.frames, "e1_reader_features.pkl"))
+def load_features(d):
+    """Portable CSV first (pickles do not load across pandas major versions), pickle as fallback."""
+    csv = os.path.join(d, "e1_reader_features.csv.gz")
+    if os.path.exists(csv):
+        f = pd.read_csv(csv, keep_default_na=False, na_values=[""])
+        for c in f.columns:
+            if f[c].dtype == object:
+                f[c] = f[c].fillna("")
+        return f
+    return pd.read_pickle(os.path.join(d, "e1_reader_features.pkl"))
+
+
+F = load_features(a.frames)
 res = {"note": "one-time test on fresh questions; gates fitted on all 3,000 E1 questions and frozen", "readers": {}}
 for model in ["qwen2.5-7b-it", "llama3.1-8b-it"]:
     tr = F[F.model == model].reset_index(drop=True)

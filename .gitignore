@@ -5,3 +5,5 @@ results/
 runs/
 *.sqlite
 .ipynb_checkpoints/
+# analysis pickles are regenerable and not portable across pandas versions (CSV copies are tracked)
+revision_outputs/**/*.pkl
