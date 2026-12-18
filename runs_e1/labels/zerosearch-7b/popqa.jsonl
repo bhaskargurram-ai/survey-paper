@@ -1,0 +1,500 @@
+{"id": "popqa:test:test_8186", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Franz Kafka", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_4923", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Beginning was produced by David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4276", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11853", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_7726", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "China", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_8936", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Srinivas Krishna", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7744", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Teramo is the capital of the Abruzzo region in Italy", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_8026", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Charlie Chaplin", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_7144", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7284", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zhang Yimou", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5768", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Huston", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8939", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jean-Claude Carrière", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4510", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "I Like? was produced by The Beatles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6396", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John G. Avildsen", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7888", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Boulsa is the capital of the Boulsa Province in Algeria", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2523", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Czech", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7795", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Japan", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_2154", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Madman at War is a science fiction and fantasy genre", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5215", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Bodyguard was produced by Arista Records", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4184", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Davis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12441", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Step 1: Identify the question - \"Who is the author of The Stand?\"", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "popqa:test:test_5858", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "King Vidor", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8962", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Milius", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9560", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Goldman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9486", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Milius", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10005", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David S. Ward", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_190", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ivan Mládek is a Czech actor", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_518", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Actress", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_257", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Professor", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2656", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sitcom", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_5844", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tim Burton", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4632", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Shanks", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6875", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Haneke", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_166", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Writer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11430", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Roberto Nani plays football", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_5907", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Alfred Hitchcock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1491", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Comedy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10060", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Williams", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4228", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13772", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Bern", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_882", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gary Freear was born in London", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7703", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Kaberamaido is the capital of the Kaberamaido District in Uganda", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_11658", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_1571", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Salvage is a science fiction novel", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_267", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nenad Popović is a professional footballer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5519", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Kretchmer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6107", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kenji Mizoguchi", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6179", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13629", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Logan", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_4371", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8201", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Eve", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6506", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Patrick Shanley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12893", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Maurice Leblanc", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_5527", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Quincy Jones", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8769", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Milius", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4946", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Fred Guiol", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12281", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Louisa May Alcott", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8981", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Milius", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_198", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Professor", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8070", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John M. Stahl", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_11180", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_5161", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Killer was produced by John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_55", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Shozaburo Nakamura's occupation is a samurai", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10688", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Richard Strauss", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_560", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Andrian Mardiansyah was born in Jakarta", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_2601", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fashion", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_9230", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dan Brown", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "popqa:test:test_1188", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Action", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9587", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Charlie Kaufman", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_11239", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Orthodox Christianity", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_3383", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Tsutsui Station is in Japan", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_12953", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Grisham", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_821", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ingvild Bryn was born in Oslo, Norway", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_7604", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Waters", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9540", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Milius", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1455", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rock", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_849", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Oleg Govorun was born in Moscow", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3523", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "The Roman Catholic Diocese of Kasana–Luweero is in Uganda", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_9945", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Fury", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11827", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Chaker Zouagi plays football", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_4957", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2?", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10882", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Williams", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1133", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Musical", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_3133", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edward Lloyd-Mostyn, 2nd Baron Mostyn's father is Edward Lloyd-Mostyn, 1st Baron Mostyn", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12373", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert E. Howard", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13626", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Nanjing", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_6114", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jean-Pierre Jeunet", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_10035", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Richard Rodgers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9386", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Diablo Cody", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11533", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Soccer", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_4603", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Adams", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3465", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United Kingdom", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7592", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yoon Jeong-ho", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9167", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Patrick Shanley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13721", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Madrid", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "popqa:test:test_11653", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Gerardo Galindo plays football", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_13001", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Grisham", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9779", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Fury", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6242", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John F. Kennedy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1230", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Returned is a drama series", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_11102", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wim Eijk is a Roman Catholic", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_3567", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "France", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9439", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Huston", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8641", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John M. Stahl", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3774", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Canada", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_8793", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Neil LaBute", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11407", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_11746", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marc Santo-Roman plays basketball", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9674", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Sayles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6223", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1810", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Reality TV", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_10296", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "J. S. Bach", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9750", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paulo Lins", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9239", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Woody Allen", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9689", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "S. S. Rajamouli", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7089", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Huston", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13271", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "J.K. Rowling", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9607", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Fowles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11689", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Miljan Goljović plays football", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3376", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_9904", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Gatins", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4564", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Rzeznik", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9976", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Amen", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9789", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jean-Pierre Melville", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9036", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David S. Goyer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1885", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Visual Novel", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_129", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Painter", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_658", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5417", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Stranger was produced by John Briley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1785", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Guru is a comedy", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_11933", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jodi Picoult", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5601", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Cosby", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10125", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cole Porter", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9724", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5311", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Kosh", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5991", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12572", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Ringo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7434", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Cassavetes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9948", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Sayles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6623", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vittorio De Sica", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_10507", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The composer of The Hope is not specified in the given information", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12813", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Augustus", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3528", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Bosnia and Herzegovina", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_10399", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Giacomo Puccini", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Archibald Thomas Pechey's occupation is a barrister", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7979", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cambridge is the capital of the United Kingdom", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3374", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Belavia is in Belarus", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_7426", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John W. Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11448", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "David Homoláč plays tennis", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_10269", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Johann Sebastian Bach", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_6638", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "P?", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13107", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Steinbeck", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1787", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Carrie is a horror film", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_3141", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Konstantinos Diogenes' father is Konstantinos Diogenes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5512", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Douglas Sirk", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13290", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Harlan Ellison", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_13518", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Aphrodite", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_1276", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Action", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_5852", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jan de Bont", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8163", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hodge", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4280", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jerry Goldsmith", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10270", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Jackson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10622", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "M. S. Subbulakshmi", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12197", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John D. MacDonald", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2605", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1967", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_13837", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Yellowknife", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_4579", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Barson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6886", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8264", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Milius", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12989", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Steinbeck", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_11457", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_1857", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Creepmime is a horror-comedy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10287", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Eric Whitacre", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4759", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jeff Pinkner", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_456", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yuki Kaida's occupation is a voice actress", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6258", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Maybury", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11015", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Red", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_4497", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Goo was produced by The Neptunes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8333", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Rabe", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3947", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_10635", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Burns", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_13564", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Joséphine de Beauharnais", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_5688", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Lynch", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1816", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fashion", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_9453", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2348", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Drama", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8395", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Logan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9049", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12433", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Steinbeck", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11866", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nevio de Zordo plays football", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_384", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Carson's occupation is a writer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5988", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7275", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13510", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Eleanor of Provence", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6639", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sidney Salkow", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5682", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Satyajit Ray", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3593", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Greece", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_11320", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christianity", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11170", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christian", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_7522", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zhang Yimou", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13386", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Christopher Isherwood", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_9182", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Simon Pegg", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5220", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Suresh Bhatia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1021", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6330", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marco Bellocchio", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4473", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bob Dylan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11261", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Methodism", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_590", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marnus Labuschagne was born in Adelaide, Australia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11444", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Ice hockey", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "popqa:test:test_1798", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Horror", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12383", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jane Austen", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "popqa:test:test_7325", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Houseguest: John Cassavetes, My Mother: John Cassavetes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10855", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Johann Strauss II", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9675", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3640", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_13499", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Constance of Aragon", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6911", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Guillermo del Toro", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_6183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1024", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Tehran", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_1690", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Action", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_5778", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Adam Green", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_623", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Caracas", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4179", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Basil Dearden", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1976", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Medical drama", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12103", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A: Pat Barker", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_11656", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Baseball", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_12658", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sarojini Naidu", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4130", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_13371", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ray Bradbury", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7357", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Blake Edwards", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1163", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Galaxy is a science fiction magazine", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_10023", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Mamet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7309", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "W.S. Van Dyke", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13333", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Buchan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7978", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tennessee", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "popqa:test:test_3904", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Macedonia", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_12072", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Grisham", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12228", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "J.K. Rowling", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7826", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Jayapura is the capital of Papua", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_7401", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Madden", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1664", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fuel is a rock band", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13789", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Moroni", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_11623", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_1256", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Indie rock", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_2466", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "comedies", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_11447", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Radek Opršal plays tennis", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_9241", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Seth Rogen", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_8441", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Fury", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_14129", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thrace", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13294", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Henry James", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1081", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Blenheim Palace", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_12533", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Joyce", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13701", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Taylor, Texas", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4323", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael D. Ratner", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1526", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Romance", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_8658", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John D. Hancock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7279", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mario Bava", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2280", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Music", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10780", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Irving Berlin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_122", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Journalist", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4915", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Ford", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10449", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pandit Ravi Shankar", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6584", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Sayles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7148", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Woo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11401", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Swedish Open is a tennis tournament", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_2982", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Hayward", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4966", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mike Fleiss", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5711", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Waters", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_174", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Tina Sloan's occupation is a teacher", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1221", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Crime drama", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_6556", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frank Capra", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1192", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2944", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Bruce Wayne", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_4602", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vandana Shiva", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2614", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_11440", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_5210", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fred Silverman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7993", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Italy", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_2963", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "St. John the Evangelist", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_7351", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Arthur Conan Doyle", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_13356", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Tony Horwitz", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_11086", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Buddhism", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_13556", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marie Antoinette", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_11184", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Catholicism", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5467", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_14036", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "La Paz", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_6030", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Boorman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_585", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hans-Jörg Voigt was born in Hamburg", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_8205", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Benaam was written by Rajinder Singh Bedi", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_96", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nathan Purdee's occupation is a writer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13061", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Charles Dickens", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13156", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Murray Rothbard", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11412", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Ice hockey", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_14196", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Buea", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_5592", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13434", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jacques Joseph Antoine de Gébelin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10503", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cole Porter", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1662", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thriller", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4436", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13822", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Belmopan", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_14221", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Pierre", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_5645", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12780", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "H. Rider Haggard", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_13896", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Orotina", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_9589", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jack Nicholson", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_570", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Fernand Cornez was born in Paris", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_11943", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Richard B. Haldeman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12784", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Stephenie Meyer", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_10371", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Samuel Barber", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_3467", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Flat is in the United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_14166", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paris", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3694", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Talui is in India", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_1729", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_1604", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Drama", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7409", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_495", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Lawyer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12056", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Erika L. Sánchez", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6466", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Waters", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8425", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Patrick Shanley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12290", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Harris", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4724", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9479", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Mamet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2278", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mystery", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6327", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Alice was Tim Burton", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7568", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11140", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Protestant", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_8701", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Liam Neeson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7531", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Peter Weir", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_5706", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Altman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3146", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Haas' father is Bill Haas Sr", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2415", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rock", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_12152", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Don DeLillo", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_3867", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Romania", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_9658", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Aleksei German Jr", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5389", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "18", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2744", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "James Hampton", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13737", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anniston", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_14234", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Praia", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_14246", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "King Edward Point", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_6159", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7638", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ridley Scott", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_12829", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Norman Solomon", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2007", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Action", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_4327", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Matt Lauer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3379", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "France", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_6787", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Danny Boyle", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_8910", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Francis Daley and Jonathan Goldstein", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_10775", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Jackson", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_10333", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Shadow was composed by John Williams", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3485", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mongolia", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_1760", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Simón Bolívar is a historical figure", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_3377", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Buford High School is in the United States", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_9496", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Akira Kurosawa", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_1457", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Painter", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_3224", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stephen I of Hungary", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1535", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_3983", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Denmark", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_5229", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David S. Goyer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8961", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Sayles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_531", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Director", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8077", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Clare Boothe Luce", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_12012", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Grisham", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5490", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Smith", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_13435", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lady Mary Knatchbull", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5604", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Kahne", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11915", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Bob Lanier plays basketball", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_12634", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Scalzi", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11568", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Thiago Quirino plays football", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_7836", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "San Salvador", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11798", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Soccer", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_6745", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tomonori Kondo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2540", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Node is a JavaScript runtime environment", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8796", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Billy Wilder", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6025", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Crowley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3221", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Elliott Nugent's father is John Nugent", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5818", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Bay", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_7722", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Minnesota", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "popqa:test:test_4419", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lee", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_70", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lisa McRee's occupation is a producer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12549", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Unknown", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10861", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Wolfgang Amadeus Mozart", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_10522", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Patty Hill and Mildred Hill", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_12011", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Johann Wolfgang von Goethe", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_834", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Doris Bell Collier was born in New York City", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12227", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Cormier", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6673", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Sayles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7012", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Waters", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5501", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John H. Patterson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11786", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Josef Martínez plays football", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_13809", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Jefferson City", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_3957", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_1825", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Drama", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_12172", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "J.D. Salinger", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_7316", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11832", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Basketball", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_10619", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "George M. Cohan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4295", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Jason Reitman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_625", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paul Humphries was born in London", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10676", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A.R. Rahman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8155", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Caspar Welles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8863", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Krzysztof Zanussi", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3504", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Holly is in the United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_10814", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Johann Strauss II", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8601", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Goldman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3553", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anse is in the United States", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10996", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marvin Gaye", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4826", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of The Wild Life was David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13039", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carl Sagan", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_9172", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kurt Wimmer", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_3343", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "India", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_2529", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tilt is a science fiction film", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12615", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Grisham", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_8383", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Logan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3644", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Canada", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2478", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Comedy", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_7265", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Woo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2115", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Crime drama", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12301", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert E. Howard", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2599", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_10425", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Richard Strauss", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10616", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paul Simon", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7305", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Arthur Hiller", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8628", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nancy Meyers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11384", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Soccer", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_783", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Boston", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13280", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Enid Blyton", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_8963", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9451", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Goldman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9949", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Shakespeare", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_446", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Printer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4247", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_445", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Psychologist", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1815", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_6214", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Peter Chan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4077", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The country is France", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1766", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_11064", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Judaism", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_1068", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Don Reid was born in Memphis, Tennessee", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10368", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beethoven", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "popqa:test:test_2440", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1521", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1748", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1652", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kay is a genre of music", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7850", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Italy", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_1742", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Silent film", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1304", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Industrial", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_3352", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Brazil", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_7301", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3709", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_6462", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Woo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13628", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Ungheni", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_12702", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Sebastian Seung", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_5989", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Luchino Visconti", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3572", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Canada", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_9033", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Alfred Hitchcock", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_12637", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Lewis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4019", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_7348", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1090", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "São Paulo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8861", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Donald Cammell", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_13616", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Katherine Jackson", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_6206", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Waters", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6181", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3641", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "France", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12113", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mark Twain", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4704", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Andrew Loog Oldham", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_195", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Athlete", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8565", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Betty Comden and Adolph Green", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_8947", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Charlie Kaufman", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_3698", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Germany", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_2152", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "City", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5124", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael G. Wilson and Barbara Broccoli", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8676", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Chris Columbus", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13027", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Baroness Orczy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10034", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "One was composed by Michael Jackson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4176", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jonathan Larson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12251", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David L. Wolper", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5531", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Johnny Marr", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13810", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Taipei", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_12376", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Shakespeare", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4347", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jay was produced by Jay-Z", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4623", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vachan was produced by S. S. Rajamouli", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5002", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3626", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Austria", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "popqa:test:test_5380", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "James Wan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_916", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Aki Hata was born in Tokyo, Japan", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_12938", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Stone", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Children's literature", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_6514", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Steven Spielberg", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_607", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brussels", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3154", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "George Robert Gray's father is John Gray", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_1643", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rock", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_1465", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Composer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9495", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Mamet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7289", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Anderson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12287", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Steinbeck", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8667", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Towne", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_14092", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Lannion", "cb_greedy_correct": true, "consistency": 0.625}

@@ -1,0 +1,500 @@
+{"id": "popqa:test:test_8186", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Trial was written by Franz Kafka", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4923", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Beginning was produced by David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4276", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pulse was produced by David Fincher", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11853", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_7726", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Chang'an is the capital of China", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_8936", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To find out who the screenwriter for Drushyam was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7744", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Teramo is the capital of the Abruzzo region in Italy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8026", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Circus was written by Preston Sturges", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7144", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Circuit was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7284", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Heaven over the Marshes was directed by Kenji Mizoguchi", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5768", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "In the Money was directed by John Cromwell", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8939", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4510", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of \"I Like It\" was Quincy Jones", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6396", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the director of \"Weekend War,\" I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7888", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Boulsa is the capital of Algeria", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2523", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Poet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7795", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wa is the capital of Shanxi Province in China", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2154", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Action-adventure", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5215", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Bodyguard was produced by Arista Records", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4184", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about who the producer of \"Demons\" was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12441", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Stephen King", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_5858", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"So Big\" was King Vidor", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8962", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the screenwriter for \"God Told Me To,\" I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9560", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Commissioner was John Milius", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9486", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Q?uestions?q?uestions?q?uestions?q?uestions?q?uestions?q?uestions?q?uestions?q?uestions", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10005", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the screenwriter for \"Hotel,\" I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_190", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ivan Mládek's occupation is a Czech politician", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_518", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ruth Harriet Louise's occupation is actress", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_257", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edward F. Cox's occupation is a businessman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2656", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Soap opera", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_5844", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Crazy was John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4632", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rain was produced by David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6875", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"The Lovers\" was Jean-Luc Godard", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_166", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11430", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Roberto Nani plays football", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_5907", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "San Francisco was founded by Juan Bautista de Anza", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1491", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Comedy", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_10060", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The composer of Dark Days was John Williams", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4228", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Faculty was produced by David Kirschner", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13772", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Bern", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_882", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gary Freear was born in London", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7703", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kaberamaido is the capital of the district of Kaberamaido in Uganda", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11658", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_1571", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Salvage is a science fiction novel", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_267", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nenad Popović's occupation is a footballer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5519", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Saints and Soldiers: Airborne Creed was produced by Michael Bay", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6107", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about who the director of Sagina was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6179", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Home was John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13629", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Logan", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_4371", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "On Tour was produced by David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8201", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the screenwriter for \"Eve,\" I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6506", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Who was the director of St. Patrick's Day?\", I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12893", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Maurice Leblanc", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5527", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "On Record was produced by David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8769", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the screenwriter for \"Alone,\" I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4946", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A Foreign Affair was produced by Joseph L. Mankiewicz", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12281", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of \"All in a Day\" is Louisa May Alcott", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8981", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To find out who the screenwriter for \"Like It Was\" was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_198", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Otto Frankel's occupation is a lawyer", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_8070", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Howard Hawks", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_11180", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christianity", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5161", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Producer of The Killer: John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_55", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Shozaburo Nakamura's occupation is a samurai", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10688", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Claude Debussy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_560", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Jakarta", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_2601", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Clothing retailer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9230", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Angels & Demons was written by David Koepp", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_1188", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9587", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for The Congress was Charlie Kaufman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11239", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Orthodox Christianity", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_3383", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Japan", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_12953", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Grisham", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_821", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ingvild Bryn was born in Oslo, Norway", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7604", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A Hole in the Head was directed by David Lynch", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9540", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for \"In Your Hands\" was David S. Ward", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1455", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Horror", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_849", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Oleg Govorun was born in Moscow", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_3523", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Uganda", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_9945", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Pilot was David Fury", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11827", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_4957", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10882", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The composer of Cold War is John Williams", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1133", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Musical", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3133", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edward Lloyd-Mostyn, 2nd Baron Mostyn's father is Edward Lloyd-Mostyn, 1st Baron Mostyn", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12373", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of \"By the Gods Beloved\" is John Jakes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13626", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Nanjing", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_6114", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jour de Fête was directed by Jacques Tati", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_10035", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The composer of Forever was Harold Arlen", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9386", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Us was Jordan Peele", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11533", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_4603", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about who the producer of George Washington was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3465", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United Kingdom", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7592", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Intern Academy was John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9167", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for The Gospel was David Mamet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13721", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Madrid", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_11653", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Gerardo Galindo plays football", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_13001", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Baldacci", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9779", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Pilot was David Fury", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6242", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Pittsburgh is Bill Belichick", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1230", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Drama", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11102", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Protestant", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3567", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Alpha is located in the United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_9439", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Wind was written by Dudley Nichols", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8641", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for The New Land was John M. Stahl", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3774", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Canada", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8793", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for The Guilt Trip was David Berenbaum", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11407", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_11746", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marc Santo-Roman plays football", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9674", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To find out who the screenwriter for \"Orpheus Descending\" was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6223", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"My Wife\" is John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1810", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Reality competition", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10296", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Philip Sousa", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9750", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Amor de Perdição was Paulo César de Melo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9239", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for \"One Night\" was David Mamet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9689", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for India: Matri Bhumi was Prakash Mehra", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7089", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"The Ragman's Daughter\" was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13271", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Miracle is a novel written by William Saroyan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9607", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the screenwriter for \"Island,\" I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11689", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Football", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3376", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "To answer the question \"In what country is Potter?\", I need to identify which entity \"Potter\" refers to and then determine its country of origin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9904", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the screenwriter for \"Brothers,\" I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4564", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rejected was produced by David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9976", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the screenwriter for \"Amen,\" I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9789", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Les Bonnes Femmes was written by Jean-Pierre Melville", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9036", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for \"3?\" was David Mamet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1885", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Visual Novel", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_129", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cecil Aldin's occupation is a painter", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_658", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5417", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Producer of The Stranger: Albert Zugsmith", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1785", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11933", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of \"Sisters\" is Barbara Kingsolver", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5601", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Cosby", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10125", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "I Bet was composed by Richard Rodgers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9724", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To find out who the screenwriter for \"Out of the Blue\" was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5311", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the producer of \"Public Toilet,\" I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5991", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Ride was Tony Richardson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12572", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Brunner", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7434", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Apartment was Gene Kelly", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9948", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the screenwriter for \"Eater,\" I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6623", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"Two Women\" was Vittorio De Sica", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_10507", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The composer of The Hope was Richard Wagner", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12813", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of \"August\" is William Shakespeare", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3528", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Bosnia and Herzegovina", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_10399", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Romeo Castellucci", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Archibald Thomas Pechey's occupation is a clergyman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7979", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cambridge is the capital of England", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3374", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Belarus", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_7426", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Gamesters of Triskelion was directed by Gerry Davis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11448", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "David Homoláč plays tennis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10269", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Johann Sebastian Bach", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_6638", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13107", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of \"Road\" is Jack Kerouac", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1787", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carrie is a horror film", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_3141", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Konstantinos Diogenes is the father of Konstantinos Diogenes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5512", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Clue was produced by Michael Deeley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13290", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Who is the author of A Boy and His Dog?\", I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13518", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Eryx's mother is Aphrodite", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_1276", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Action thriller", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5852", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Medium was directed by Andrzej Żuławski", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8163", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for The Detail was David Mamet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4280", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Producer of Dragonfire: Jerry Goldsmith", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10270", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10622", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nalla Thambi was composed by M. K. Arunachalam", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12197", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John D. MacDonald", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2605", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1967", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Pop rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13837", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Yellowknife", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_4579", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Love Story was produced by David L. Wolper", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6886", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"Coming of Age\" was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8264", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Conflict was Dalton Trumbo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12989", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Steinbeck", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11457", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_1857", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Creepmime is a horror-comedy film", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10287", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4759", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of Leverage was John Rogers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_456", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yuki Kaida's occupation is a voice actress", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6258", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Remains to Be Seen was directed by David Lynch", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11015", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "White", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4497", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Goo was produced by David Kahne", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8333", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Providence was David Mamet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3947", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_10635", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13564", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marie-Louise of Austria", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5688", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"Useless\" was David Lynch", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1816", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fashion magazine", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_9453", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Crazy was David Mamet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2348", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Action-adventure", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8395", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mata Hari", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9049", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Business was written by John Hughes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12433", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of Darkness is John Steinbeck", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11866", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nevio de Zordo plays football", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_384", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Carson's occupation is a businessman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5988", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Tomorrow was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7275", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"The Alternate\" was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13510", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mary of Waltham was the daughter of King John I of Portugal and his wife, Isabel of Aragon. Therefore, Isabel of Aragon is the mother", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6639", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Shadow was directed by Lewis Milestone", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5682", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"By Indian Post\" was Rajiv Rai", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3593", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about where Salos is located, I need to find out the country it belongs to", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11320", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christianity", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11170", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christianity", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_7522", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about who the director of \"Colorful\" was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13386", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Christopher Isherwood", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_9182", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for The Convention was David Koepp", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5220", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "mast producer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1021", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6330", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"La liceale al mare con l'amica di papà\" was Giuseppe Tornatore", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4473", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of The River was Albert R. Broccoli", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11261", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Methodist", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_590", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Marnus Labuschagne was born in Adelaide, South Australia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11444", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Paul Hoffman plays football", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_1798", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Horror-comedy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12383", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jane Austen", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_7325", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of The Houseguest and My Mother was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10855", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9675", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for \"Wherever You Are\" was David S. Ward", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3640", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_13499", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Margaret of Navarre", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6911", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about who the director of Fortuna was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1024", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1690", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Return is a drama film", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5778", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Boxtrolls was directed by Anthony Stacchi and Wes Anderson", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_623", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jorge Betancourt was born in Bogotá, Colombia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4179", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Victim was produced by Anthony Havelock-Allan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1976", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Surgery is a medical specialty", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12103", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A: Pat Barker", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11656", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_12658", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4130", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_13371", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of Ink is unknown", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7357", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Who was the director of Blake?\", I need to find out the name of the director for the movie \"Blake.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1163", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Galaxy is a science fiction magazine", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10023", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the screenwriter for \"Chicago,\" I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7309", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Free and Easy was William A. Seiter", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13333", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pursuit is a novel written by John Buchan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7978", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tennessee", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_3904", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Macedonia", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_12072", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rage is a novel written by John Steinbeck", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12228", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of The Spell is Robert Galbraith", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7826", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Jayapura is the capital of Papua Province in Indonesia", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_7401", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Who was the director of Katherine?\", I need to find out the name of the director for the movie \"Katherine.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1664", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fuel is a rock band", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13789", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Moroni", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_11623", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_1256", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "ARB is a genre of music known as Afrobeat", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2466", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Comedy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11447", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Radek Opršal plays tennis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9241", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Aaron Sorkin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8441", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Pilot was David Fury", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_14129", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sardis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13294", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of \"Henry\" is not specified in your question. Could you please provide more context or information about which \"Henry\" you are referring to?", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1081", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "London", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12533", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of \"Sticks\" is William Saroyan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13701", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4323", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Discovery was produced by Discovery Communications", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1526", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8658", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jack Arnold", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7279", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "O Sangue was directed by António Reis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2280", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jazz is a genre of music", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10780", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The composer of Saturday Night was Irving Berlin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_122", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Peter Murnoy's occupation is a journalist", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4915", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of The Law of the Land was Jack L. Warner", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10449", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "That Is Pandu was composed by Ravi Shankar", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6584", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Crossing was directed by John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7148", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Destiny was James Cameron", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11401", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Swedish Open play tennis", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_2982", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brooke Hayward's father is John Hayward", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4966", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of The Bachelor is Mark Burnett", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5711", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Mutants was directed by John Waters", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_174", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tina Sloan's occupation is a journalist", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1221", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Crime drama", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6556", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Time and Tide was David Lean", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1192", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Metalcore", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2944", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Batman", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_4602", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of The Economics of Happiness was Jeremy Earp", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2614", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11440", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_5210", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of Saturday Morning was Fred Silverman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7993", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Italy", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_2963", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The father of John the Apostle is Zebedee", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_7351", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"The Man with the Twisted Lip\" was Joseph L. Mankiewicz", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13356", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tim Flannery", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11086", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Islam", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_13556", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Louis XIV's mother was Anne of Austria", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11184", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Catholicism", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5467", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Just Around the Corner was produced by David Zucker, Jerry Zucker, and Jim Abrahams", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_14036", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Sucre", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_6030", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"The Myth\" was John Boorman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_585", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hamburg", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8205", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Benaam was written by Salim-Javed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_96", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nathan Purdee's occupation is a rapper", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13061", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of \"The House\" is Henry James", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13156", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The author of \"The Economics and Ethics of Private Property\" is Hans-Hermann Hoppe", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_11412", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Football", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_14196", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yaoundé", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5592", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of The Shooting was Robert Wise", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13434", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10503", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "I Bet was composed by Richard Rodgers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1662", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4436", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brothers was produced by David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13822", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Belmopan", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_14221", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Pierre", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_5645", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of \"Hired!\" was David Zucker", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12780", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13896", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Orotina Canton is located in Ecuador, South America. To find the capital of Orotina Canton, I will follow these steps:", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_9589", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_570", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Fernand Cornez was born in Paris", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_11943", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of Chicago is Carl Sandburg", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12784", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Stephen King", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10371", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Aaron Copland", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_3467", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Flat is located in the United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_14166", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Port Louis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3694", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Talui is in India", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_1729", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop rock", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_1604", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "I Am is a drama film", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7409", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_495", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Edwin N. Hubbell's occupation is a chemist", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12056", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Versed is authored by Mary Oliver", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6466", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Bubble was directed by John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8425", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for \"I Remember That\" was John Patrick Shanley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12290", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Romain Gary", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4724", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of The Company was David Merrick", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9479", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zorro", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2278", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Horror", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6327", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Alice was Tim Burton", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7568", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the director of \"Rebound,\" I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11140", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Protestant", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8701", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Taken was Brian Helgeland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7531", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Way Back was directed by Peter Weir", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_5706", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Iris and the Lieutenant was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3146", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Haas's father is Bill Haas Sr", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2415", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rockumentary", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12152", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Don DeLillo", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_3867", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Romania", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "popqa:test:test_9658", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To find out who the screenwriter for \"The Rite\" was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5389", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2744", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hampton's father is Hampton Sides", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13737", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Covington County is located in Alabama, USA. To find the capital of Covington County, I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_14234", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Praia", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_14246", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "King Edward Point", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_6159", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"The Child\" was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7638", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of RED was David Fincher", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12829", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Norman Solomon", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2007", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Crime drama", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_4327", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Today was produced by Fred Friendly and Don Hewitt", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3379", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "France", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_6787", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Sunshine was Danny Boyle", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_8910", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Get Hard was David Mandel", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10775", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The composer of \"So Fine\" is Marvin Gaye", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10333", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Shadow is a ballet composed by Sergei Prokofiev", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3485", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1760", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Simón Bolívar was a military leader and politician", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3377", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Buford High School is located in Georgia, United States", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_9496", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To find out who the screenwriter for \"The Ring\" was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1457", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Charles Hayter is a composer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3224", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stefan the First-Crowned was the son of King Stephen V of Hungary", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1535", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Confession is a drama film", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3983", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Landeh is located in Sweden", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5229", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Game was produced by David Rubinowitz", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8961", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for The Anderson Tapes was David Mamet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_531", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8077", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for The Women was Clare Boothe Luce", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_12012", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Baldacci", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5490", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Cure was produced by Alan Moulder", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13435", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5604", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Heart was produced by David Kahne", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11915", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Bob Lanier plays basketball", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_12634", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Strain is authored by David Brin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11568", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Thiago Quirino plays football", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_7836", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jesús is the capital of the municipality of Jesús María in the state of Jalisco, Mexico", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11798", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_6745", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2540", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Node.js is a JavaScript runtime environment built on Chrome's V8 JavaScript engine", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8796", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Billy Wilder", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6025", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"A Teacher\" was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3221", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Elliott Nugent's father is Elliott Nugent Sr", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5818", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Pilot was David Lynch", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7722", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Minnesota", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_4419", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about who the producer of Lee was, I need to find out the name of the producer associated with Lee", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_70", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lisa McRee's occupation is a filmmaker", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12549", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of \"Fat\" is David Shields", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10861", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Maria was composed by Leonard Bernstein", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10522", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Copyright infringement", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12011", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_834", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Doris Bell Collier was born in Dallas, Texas", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12227", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of Lucky is Robert Cormier", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6673", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Tracks was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7012", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Open House was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5501", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No Entry was produced by David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11786", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Josef Martínez plays soccer", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "popqa:test:test_13809", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Jefferson City", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_3957", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_1825", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Drama is a genre", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12172", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of \"After\" is John Green", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7316", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Mypods and Boomsticks was John Landis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11832", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Basketball", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_10619", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The composer of \"Take Me Along\" is Jerome Kern", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4295", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of Young Adult was Todd Lieberman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_625", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paul Humphries was born in London", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10676", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The composer of Jaani Dost was Mohammed Zahur Khan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8155", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To Be or Not to Be was written by Casimir Zeglen and Leo Robin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8863", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To find out who the screenwriter for \"Dreszcze\" was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3504", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"In what country is Holly?\", I need to find out where Holly is located", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10814", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Party is a song written by American rapper Eminem and American rapper Nate Dogg", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8601", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Wolf was David S. Ward", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3553", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anse is located in Mauritius", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10996", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "That's What Love Is Made Of was composed by Harold Arlen", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4826", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of The Wild Life was David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13039", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Jastrow", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9172", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Cronenberg", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3343", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "India", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "popqa:test:test_2529", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tilt is a thriller film", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12615", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Client was written by John Grisham", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_8383", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queen was written by John Logan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3644", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_2478", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Comedy", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_7265", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2115", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Horror", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12301", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2599", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10425", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Richard Wagner", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10616", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Williams", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7305", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Who was the director of Arthur?\", I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8628", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To find out who the screenwriter for \"The Hole\" was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11384", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Football", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_783", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13280", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Enid Blyton", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_8963", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Corky Romano was written by Larry Wilson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9451", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To find out who the screenwriter was for \"One of Them,\" I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9949", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Shakespeare", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_446", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Augustine Steward's occupation was a merchant", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_4247", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of The Pledge was David Zucker", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about who the director of College was, I need to find out the name of the director", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_445", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Max Fechner's occupation is a psychologist", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1815", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop rock", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_6214", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"The Garden\" is Rick Rowley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4077", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "olland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1766", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_11064", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Judaism", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_1068", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Don Reid was born in Memphis, Tennessee", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10368", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beethoven", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_2440", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "erotica", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_1521", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1748", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1652", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kay is a rapper", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7850", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Italy", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "popqa:test:test_1742", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Opera", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1304", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Industrial metal", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3352", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Brazil", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_7301", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of \"100\" was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3709", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Parkinson's disease is a neurological disorder that affects people worldwide, including in the United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_6462", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Fighter was John Woo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13628", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Ungheni County is not a recognized administrative division in Romania, so it does not have a capital city", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_12702", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "axonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxonaxon", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5989", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of Milan was Luigi Pirandello", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3572", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Canada", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_9033", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Sabotage was John Maxwell Hayes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12637", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of Serious Money is Michael Lewis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4019", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Deer is a genus of mammals found in various countries across the world, including North America, Europe, Asia, and Africa", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_7348", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question \"Who was the director of Nurse?\" succinctly:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1090", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wellington Santos da Silva was born in São Paulo, Brazil", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8861", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Performance was Brian De Palma", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13616", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Katherine Jackson", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_6206", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Blessed was directed by John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6181", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The director of October 1 was John Frankenheimer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3641", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Winner is located in the United States", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_12113", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of \"America\" is Walt Whitman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4704", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Wyman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_195", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Thanasis Pafilis's occupation is a Greek footballer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8565", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for On the Town was Betty Comden and Adolph Green", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_8947", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for The Congress was Charlie Kaufman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3698", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Germany", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "popqa:test:test_2152", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bay Area hip hop", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5124", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of Management was David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8676", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for Final Destination was Jeffrey Reddick", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_13027", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Arthur Hailey", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_10034", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The composer of \"One\" is David Bowie", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4176", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Producer of Rent: Jonathan Larson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12251", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The author of Stand By Your Screen is David Gerrold", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5531", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Bowie", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_13810", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Taipei", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "popqa:test:test_12376", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sentences is a book written by the American author Ernest Hemingway", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4347", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jay-Z's producer is Timbaland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_4623", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vachan was produced by Prakash Mehra", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_5002", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The producer of Next was David Foster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3626", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Austria", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "popqa:test:test_5380", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the producer of Saw II, I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_916", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Tokyo", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "popqa:test:test_12938", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Grisham", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_2183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_6514", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The Terminal was directed by Steven Spielberg", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_607", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brussels", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_3154", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "To answer the question about the father of George Robert Gray, I will follow these steps:", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "popqa:test:test_1643", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pop rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_1465", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Irwin Goodman is a jazz musician", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_9495", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The screenwriter for The Actress was David Mamet", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_7289", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Spoilers was directed by Robert Wise", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_12287", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_8667", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To find out who the screenwriter for \"The Convent\" was, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "popqa:test:test_14092", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Lannion", "cb_greedy_correct": true, "consistency": 0.125}

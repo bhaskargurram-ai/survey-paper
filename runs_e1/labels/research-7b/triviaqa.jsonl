@@ -1,0 +1,500 @@
+{"id": "triviaqa:test:test_3355", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Oxidizing agent", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_9084", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Jacob", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8370", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Father included instead of mother", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_7437", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Peanuts or sesame seeds", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_3135", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Japan", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_3418", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stonecutter", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_5493", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Sugar", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10861", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "The Jets", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4996", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Ethiopia", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7229", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Johannesburg", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4002", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pascal César Routier", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3016", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Bias binding", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_11058", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bruce Willis", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_2582", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Beatles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5106", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Painting", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_10019", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Henley Royal Regatta Championship Course Race", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_7489", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Space Shuttle Challenger", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_3612", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Persian", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_1438", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "September", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7315", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Dharma", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9619", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Expendables series", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_3783", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "The Diving Bell and the Butterfly", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6530", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "George Santayana", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9281", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Halogen elements", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_11089", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "King of Mountains", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_4854", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Warren", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_11046", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "History buffs", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_4754", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "St. Petersburg", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_1925", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Changing diapers", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_7024", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Bonn", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4997", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Tennessee Williams", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8896", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Tonbridge", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_6487", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ricky Gervais", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_10458", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8009", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Newfoundland and Labrador", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9497", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Prague", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4119", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Austria", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_2057", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "St John's College", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_6869", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Archie Hahn", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_2354", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Drum set", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_8789", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Italy", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_2093", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Gene Hackman", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_3487", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Petronas Towers", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_4587", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Crimean War", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_31", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Herman Melville's Moby-Dick", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_2259", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Apple", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_7824", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Orbit", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_5208", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "David IV Angevin", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_8719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "8", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_4539", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Alfred the Great", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_7610", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Diary of a Wimpy Kid", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_4463", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Kentucky Derby", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7387", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Warner", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_6755", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Alexander Hamilton", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_97", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "July 20", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_1295", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Backgammon", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10605", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "five", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_8534", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Israel", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_3734", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Backpack", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_6866", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tunisia", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_2034", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Airport 1975", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9967", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Boys' Brigade", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_4627", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1300s", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_8500", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nuclear pulse propulsion", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_7070", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1983", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_925", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Peter and Paul", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7655", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Terabyte", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5217", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nelly", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_3511", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Sicily", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4784", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Phoenicians", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_10738", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Venezuela", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_898", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Belgium", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6079", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jezebel", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_2117", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Samuel", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6563", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "John McCain", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9867", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Alan Bradley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_441", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Beck汉", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10113", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Archie.contentTypeapplication/json", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8877", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Carlos the Jackal", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6158", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "J. J. Thomson", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_1446", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Cathedral of Salisbury", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_4910", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yes Minister", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_7471", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Tuna", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_4298", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Golf", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_1174", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Switzerland", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_4679", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Swaziland", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_5422", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Imitation Game", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_1651", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Taurus, Leo, Scorpio, Aquarius", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_9238", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Bellona", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7596", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Germany", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_7212", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Global Positioning System", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_2227", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Empty can dream", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_4400", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Shaw", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_8769", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Lamb and Flag", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10610", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "South Dakota", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_1137", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_4316", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Dylan Thomas", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_10452", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dave Lofthouse", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_313", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ecuador, Peru, Brazil", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_2390", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "James Moriarty", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_11174", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Credit rating agencies", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_9738", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Philippines", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_3392", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "120 steps", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_6612", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Four", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4911", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Puffin family", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_7366", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Frans Hals", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_1832", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Green", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_4501", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tom Lantos", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_4822", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Blue", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_11096", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Hamelin", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_346", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Wannabe", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_4458", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "CSIRO", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5864", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sweden", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_2264", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Benevolence", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_9115", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Australia was known as Terra Australis", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_10781", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Julian Glover; Dangerous Minds", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11253", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Sega Dreamcast", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_8913", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thomas Covenant", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_2441", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Tiger Woods", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_7095", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Australia", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7756", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Moby-Dick", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_8473", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Iannis Xenakis", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_4531", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carl Lewis", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_3817", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cowboy whip", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_1373", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Stephen Fry", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_2051", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wearing certain fashions", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8479", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "All Things Must Pass", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_6825", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Middlemarch", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_6342", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Zipporah", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_1968", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "None", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_758", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Fresco", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_1821", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Peterborough", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_6159", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "11 points", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10928", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "3 years", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_1303", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brockwell School", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7459", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "River Mersey", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_4519", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Kopassus", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_4757", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carole Ann Boudreau", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1046", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Turandot", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_8949", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Crayon Rubbing", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_9779", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Switzerland", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4335", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Asaph Hall", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_2444", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bangladesh terror attacks", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9400", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Combbrush", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_9407", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Lungs", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7172", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Isle of Wight", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_3379", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Cubism", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_330", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "28 pieces", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_2637", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nick Frost", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10538", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queen Victoria", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_1355", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "24", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7839", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ely Cathedral", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_5801", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Yosemite National Park", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "F. Scott Fitzgerald", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8850", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "May Day", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_4545", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mongol invaders", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_7988", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Cloaca", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8645", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "West Ham United", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_8858", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lipton's Tea", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_10441", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hendon Central", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1410", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Florence", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6955", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Nantucket", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9329", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Burr", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1319", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Russell Crowe", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_1590", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christopher Lloyd", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8228", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Almonds and sugar", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_10015", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Amelia Earhart", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_507", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Earth, Water, Air, Fire", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_8348", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Apocalypse Now", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_720", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Tallahassee", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8671", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Edward III", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4526", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bow stern eye", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_6285", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Matterhorn", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_8636", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Laurence Olivier", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_4669", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Fractals", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_2899", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Alien Resurrection", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5535", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Converse", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_2604", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_11233", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mimosa", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_6743", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "6", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_613", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Clothes shop", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1099", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "T.S. Eliot", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_147", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Venera 7", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_8026", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Vietnam", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_1441", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fonzie", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_246", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Khyber Pass", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8488", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Magnetic field", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_10766", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Female wrestler", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_9173", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Blandings Castle", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_4069", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Chinese Taipei", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_1610", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cannonball", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_3080", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Butterfly", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_9801", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Geysir", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_2802", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Irving", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_7878", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Pokémon", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_2068", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "James Callaghan", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_9464", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Giant Frog", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_5669", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Cologne", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_7565", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wedding ceremony", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_7807", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Gorky", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4715", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Post Office delivery schedule reforms", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3642", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Selfie", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_3883", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anna Kournikova", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_5017", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Laos", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8417", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Used for executions", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_7726", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sleuth Films", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9906", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Moonlight", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_2951", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Wuthering Heights", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_776", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Key West", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_10797", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Black Caps", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_2486", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Myspace", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_9245", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Henry", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_554", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Duke of Wellington", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8103", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Oregonian/OregonLive", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1865", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lenor detergent", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4006", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bedřich Smetana", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_1519", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vienna", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_3054", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Morrissette", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9030", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Colin Farrell", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_146", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Gdansk", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_9436", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Royal Society for the Prevention of Cruelty to Animals (RSPCA)", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_5494", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "\"Cheers\"", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_7507", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Thabo Mbeki", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9035", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dad's Army", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9066", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dutch gable", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_2593", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "BT Openworld", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_7681", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Oystercatcher", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_7470", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Blackcurrant juice", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_3937", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "22 months", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_978", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Caucasian deer calf", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_6852", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cheltenham Racecourse", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_6132", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Gilbert and Sullivan", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4708", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Bowie knife", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5549", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Sweeney Todd", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6643", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Melvil Dewey", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_3736", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "George E. Martin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4809", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Magwitch was an convict", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_4295", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Glass", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_1961", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Battle of Omdurman", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_33", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To her teacher, Anne Sullivan", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_6856", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Grasshopper Sparrow", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7947", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "1977", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9247", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Cheek area", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_3945", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Deep Blue", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5608", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "George Washington", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_2297", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Let Me Tell You\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8753", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bruce Willis", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_9574", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "River Severn", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_8616", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Colorado", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6710", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fear of commitment", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_8064", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bandy", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_2145", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Splitwood", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9948", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Misha Bear", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1127", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Great-grandson", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_3295", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rail", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_10653", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "A female ferret is a 'Jill'", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_2719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "River Foyle", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_7891", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Holy Grail", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_10551", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Tennis court", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_3958", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kai Holm", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3821", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Giscard d'Estaing", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9167", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Real Madrid", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_11031", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Ford Bronco", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_11240", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Lilliputians", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_1375", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Eleanor Anscombe", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9425", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jonathan Penrose", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9979", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kiss", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9561", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Robert De Niro", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_1989", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "BMT Railroad", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_2138", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bingo", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_9147", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Viagrasoft", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4706", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edgar the Peaceful", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_5755", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bugsy Malone", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_3669", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Thomas Becket", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_1718", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nazi Germany", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8634", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The English Patient", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_2399", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Moaning Myrtle", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_8599", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Neville Chamberlain", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_6410", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Armada", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_10660", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Isle of Lewis, Harris, and Benbecula", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_8452", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Who wrote the Divine Comedy?", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_8433", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Canada", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7825", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Good Friday", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_1712", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Silverstone", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10711", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "David", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_560", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "False", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_4511", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wycliffe's Bible", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_444", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dundee Courier", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_4190", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Video Killed the Radio Star", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_6762", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "John Sentamu", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_4718", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Da Beatnuts", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7936", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Toronto", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4755", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "China", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_3978", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Julie Andrews", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_7965", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nerve cluster", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5089", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Echidnas", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_5969", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "St. John the Baptist", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_11146", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Victory", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_6635", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bilton Grammar School", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8633", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Elephant", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_3023", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "451", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10340", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Rudyard Kipling", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8296", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Table tennis", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_4447", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Singapore", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9671", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tarragon", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_680", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Overboard", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11182", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Woodrow Wilson", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_2508", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Tokyo", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6875", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "1870s", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7390", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tesco", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_8797", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Broadcast media", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_11155", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Aquaman", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4663", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lucky charm", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_2110", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "In Wales", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_4113", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Nose", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8940", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thirsk", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_8964", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Henry Mancini", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6461", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "River Aire", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_7717", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queen Victoria", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_4223", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Tourniquet", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8145", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Viscount", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_8487", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Saddler", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_4648", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Cat", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_4372", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Australia", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_11026", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kirk Douglas", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_7735", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beverley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2742", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "St. Aidan", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_7297", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Saint Vincent", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_3290", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sheep farming life", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_6641", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Water", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_2640", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Pentium", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_11242", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Black market", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_1371", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Tigris River", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7671", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Robert Louis Stevenson", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_7068", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Serena Williams", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_5134", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "John Philip Sousa", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10973", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Little Red Riding Hood", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_10010", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Pet Sematary\" theme song", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2096", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cleopatra", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_8195", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "SYRIZA", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10169", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "March", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7962", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Whooping cough", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6431", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Patrick", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_9465", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Porcelain", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_4811", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Marathon", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7473", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Beowulf", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_4923", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "With desert scenery and a camel caravan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6216", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "St Albertus Magnus", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1169", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "13", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6568", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Gordon Ramsay", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_9559", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Xi'an", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_10895", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "11", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_661", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "RAF Productions", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_3308", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Porter", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_2916", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Internet Service Provider", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7173", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Anglesey", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9333", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Nigeria", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9168", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Swiss", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_11176", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Tank", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_6019", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Fever", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4174", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Ryder Cup", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_3504", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Nuclear splitting", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7858", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Hyperlink", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6113", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Party of God", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5254", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Corruption scandals", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_1120", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Sexual behavior and desires", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_2580", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lake Erie", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_7975", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Al Jazeera", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_1422", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Three strokes", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_5357", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "The Catcher in the Rye", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7278", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Winston Churchill", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_8140", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Mary Quant", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8826", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "St. John's", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_7087", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kamala Harris", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_1618", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Pig", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4709", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Atlanta Falcons", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_8511", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Iron", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_539", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dance teachers", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_10896", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Calgary", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10062", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christopher Walken", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_999", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Goodwood Festival of Speed", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_2510", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bishop Shepherd", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10443", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Utah Beach: HAVOC, Omaha Beach: TOLBOTH", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1123", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Norway", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4038", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Herpes zoster", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6080", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Massachusetts", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10193", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Fifth Amendment", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8808", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ludwig van Beethoven", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_4853", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Johann Strauss II", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_6394", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hopewell Cemetery, New Jersey", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_3695", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Jean-Marie Le Pen", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3854", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Shopaholic Takes Christmas", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_10184", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert De Niro", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_5016", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Trains", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_4321", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Corfu", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6782", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Far from the Madding Crowd", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_492", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Scott Joplin", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_8643", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Birmingham", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_7734", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nikola Tesla", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4395", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "European Economic Community", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_10128", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Devil card", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9999", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Salt Lake City", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_9229", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Raymond Queneau", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_4315", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Crystal Palace", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8371", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Copperfield", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_395", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Molson", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_7709", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yvette Cooper", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_5444", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Flesh", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_204", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Reims", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_4427", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Aleister Crowley", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7908", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Griffin", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_3063", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Mariner 4", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6983", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Squirrel kits", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_994", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "75", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_5944", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "John Everett Millais", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_10335", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Sonar", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5884", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Tenerife", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_6364", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Finch family", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5618", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Ink", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7905", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "T. S. Eliot", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_10548", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Manchester United, Munich, Germany", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8933", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Glory", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_6390", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "J", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_586", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Margaret Thatcher's speech", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_2161", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Cactus", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_3183", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Sucre", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_3702", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Saudi Arabian", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_7999", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Berkeleyium", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_8817", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Yellow", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10352", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Battle of Goose Green", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_4449", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Legion of Honor", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_10448", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Moon's far side", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10614", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Eubie Blake", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_7316", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Clive Anderson", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_11083", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Mead", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7349", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Mungo Park", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7216", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brian Bennett", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1532", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Joe and Carlos Brett", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11028", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Action Comics", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_3650", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Approximately 400-600 bubbles", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_8664", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sarah Squires", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5296", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "He wrote letters", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9041", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bison", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_9958", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Addis Ababa", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_9937", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Captain Keith Smith", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_11191", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Peter Parker", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_3900", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Desmond Tutu", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_8116", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anne Boleyn", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_4266", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carlos Hayes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8815", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Percy Weston", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_4635", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Football", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_5556", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Seize the day", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_2091", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Finance", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_4479", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Animal Imagination Syndrome", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9984", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Ladon guarded the Apples of the Hesperides", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_5652", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Titanic", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6840", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tom Cruise", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_8919", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Danaë", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_3306", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "China", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_1780", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "God", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_6454", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Mulberry tree", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7249", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Ishmael", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8324", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Female self-sacrifice through suicide", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_3119", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Copper", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10982", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Indiana", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_2311", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A serious wound", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7091", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "British Caledonian", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_446", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wham!", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "triviaqa:test:test_2165", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Samsung", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_10125", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Dentists", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_2793", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "The Black Eyed Peas", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_3549", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Museums", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5020", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John McClane", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_8597", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1943", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_7138", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2004", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_9861", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Spice heat intensity", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_8743", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Tom Selleck", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_604", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Christopher Eccleston", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_5988", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bolivia", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_1039", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Chile and Argentina", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_3910", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Young pike", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_3460", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "皇城", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_10686", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Tennessee", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_5146", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Hexagonal", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5229", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "BBC Scotland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_463", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Iron Curtain", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_499", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Castor", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5915", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Frost", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_4271", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Kim Campbell", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_235", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Batman", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_5019", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Via Devana", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7023", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "1996", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6655", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "India", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6075", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Scooby-Doo", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_3439", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": ".tr", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_6084", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New Zealand", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "triviaqa:test:test_2364", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Martin O'Neill", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1635", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Gerald Ford", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_5279", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Alexander the Great, Macedon", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_11150", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Voluntas publica", "cb_greedy_correct": false, "consistency": 0.625}

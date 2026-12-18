@@ -1,0 +1,500 @@
+{"id": "triviaqa:test:test_3355", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "oxidizing agent", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9084", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Jacob", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_8370", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "In 1988, Nestlé's famous birds logo was changed to reflect the modern family by showing a mother and three fledglings", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7437", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Tahini paste is made by grinding sesame seeds", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_3135", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Japan", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_3418", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_5493", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Sugar", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_10861", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Jets", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_4996", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Ethiopia", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_7229", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Johannesburg", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_4002", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The unit of length named after a person used to measure wavelengths of light is the angstrom", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3016", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The traditional name of the woven tape used in dressmaking or millinery for stiffening fabric is \"boning.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11058", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Arnold Schwarzenegger", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2582", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Beatles recorded the 1962 hit record 'Sheila'", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5106", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Painter", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10019", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The Blue Riband of the Henley Regatta is the Henley Royal Regatta", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_7489", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Challenger", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_3612", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Persian", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_1438", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "October", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_7315", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The Sanskrit word that appears as a concept in both Buddhism and Hinduism, etc., and means Law or Natural Law is \"Dharma.\"", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9619", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Meltdown Saga", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3783", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Basquiat", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_6530", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Francis Bacon", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9281", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Noble gases", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11089", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The polka dot jersey in the Tour de France is worn by the King of the Mountains", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_4854", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The name for a hare's nest is a form", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_11046", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The former Ballard, now Wallingford, institution that chronicles its life in the book currently number 540,909 in Amazon sales rank", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4754", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Petersburg", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "triviaqa:test:test_1925", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7024", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Bonn", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_4997", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Thomas Lanier Williams III became better known under the name Tennessee Williams", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_8896", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brighton", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6487", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10458", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_8009", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Newfoundland and Labrador", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9497", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Praha is known as Prague by its inhabitants", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_4119", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vienna", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2057", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6869", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2354", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "A ‘paradiddle’ is played on a drum kit", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_8789", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brazil", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_2093", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Quentin Tarantino", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3487", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Petronas Towers", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_4587", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Crimean War", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_31", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Mutiny on the Bounty", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_2259", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Apple", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_7824", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Orbit", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_5208", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "King David IV", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_8719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4539", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7610", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Diary of a Wimpy Kid", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4463", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Kentucky Derby", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_7387", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Adam Voges", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_6755", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Alexander Dumas fils", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_97", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "July 20", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_1295", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Bearoff, Nullo Play, and Quadrant are all terms used in the board game Backgammon", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_10605", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8534", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Israel", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_3734", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Boots", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_6866", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nigeria", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2034", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Airport", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9967", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Geoff Keegan was leader at the Pop Idol youth club on TV throughout the 1990s", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_4627", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "13th century", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_8500", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nuclear pulse propulsion", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_7070", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1984", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_925", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Proesch and Passmore are art duo Proesch and Passmore", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7655", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Terabyte", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_5217", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3511", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Sicily", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_4784", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Phoenicians", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_10738", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Venezuela", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_898", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "olland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6079", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Jezebel", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_2117", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Nathan the prophet secretly anointed David as King of Israel", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6563", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "John McCain", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_9867", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_441", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Beckham", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10113", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Jackie Kennedy's second husband was Aristotle Onassis", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_8877", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Ilich Ramirez Sanchez was better known as Carlos the Jackal", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_6158", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Ernest Rutherford", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1446", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "St Paul's Cathedral", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_4910", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yes, I can answer that question", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7471", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Mackerel", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4298", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Golf", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_1174", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Switzerland", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_4679", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tanzania", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5422", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pi", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1651", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Aries, Taurus, Leo, and Virgo are the four Fixed Signs of the Zodiac", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9238", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Venus", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_7596", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Switzerland has Liechtenstein to the west and Austria to the east", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_7212", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The G stands for Global in the navigational aid usually known as a `GPS'", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_2227", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_4400", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The original surname of T E Shaw was Shaw", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8769", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Crown Liquor Saloon", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_10610", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "South Dakota", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_1137", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_4316", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10452", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Great Train Robber who became a florist outside Waterloo station until he was found hanged in a lock-up was Bruce Reynolds", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_313", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ecuador, Peru, and Brazil", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_2390", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_11174", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Rating agencies", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9738", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Philippines", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_3392", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6612", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Four crotchets make up a semibreve", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_4911", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Auk", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_7366", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Frans Hals", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_1832", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Orange", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4501", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Tower", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4822", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Blue", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_11096", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Hamelin", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_346", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Spice Up Your Life", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4458", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "CSIRO", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_5864", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sweden", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2264", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Philanthropy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9115", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Before British colonisation, Australia was known as Terra Australis Incognita", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10781", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11253", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Dreamcast", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_8913", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cabal is a fictional character from the Discworld series created by Terry Pratchett", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2441", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Stephan Hinterseer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7095", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Australia", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_7756", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The opening words \"Call me Ishmael\" are the opening words of the novel \"Moby-Dick\" by Herman Melville", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_8473", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Darius Milhaud", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4531", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carl Lewis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3817", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The spiked stick or prod used for driving cattle is called a \"bullwhip.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1373", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The host of the BBC television show QI is Stephen Fry", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_2051", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Statute of Apparel forbade people from wearing certain types of clothing that were reserved for the nobility or clergy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8479", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "All Things Must Pass", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_6825", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Knitting Done", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6342", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The wife of Moses was Zipporah", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_1968", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Man Who Came to Dinner", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_758", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "fresco", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_1821", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cambridge", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_6159", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "11 points", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_10928", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Three years", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_1303", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7459", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "River Mersey", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_4519", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The Indonesian Army special forces group founded in 1952 that conducts special operations missions for the Indonesian government is called Kopassus", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_4757", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Julie Frazer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1046", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "La Bohème", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8949", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The term used for paper placed on an uneven surface and rubbed by crayon or pencil is \"crayon rubbing.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9779", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Switzerland", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_4335", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_2444", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "JSC Trending Worldwide on Twitter after the events of 7th Jan. 2015 was \"ISIS\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9400", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Kanga is a comb in Sikhism", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9407", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Lungs", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_7172", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Isle of Wight", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_3379", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Cubism", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_330", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "28", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_2637", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Mitchell", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10538", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1355", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Twenty-four hours", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_7839", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "York Minster", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_5801", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Yosemite National Park", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Edith Wharton", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8850", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Whitsun", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_4545", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7988", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The name given to the singular bodily orifice found in birds, reptiles, and amphibians that is used for both excretory and reproductive functions is the", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8645", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The 'Yid Army' are/were a gang of football hooligans who supported Tottenham Hotspur", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_8858", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Soap flakes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10441", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1410", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Florence", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_6955", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Nantucket Island", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_9329", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Cosby", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1319", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Russell Crowe played boxer Jim Braddock in the 2005 film 'Cinderella Man'", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_1590", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christopher Lloyd played Gomez Addams in the 1993 film 'Addams Family Values'", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8228", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sugar", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10015", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Amelia Earhart", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_507", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fire, water, earth, air", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8348", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hearts of Darkness: A Filmmaker's Apocalypse", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_720", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Tallahassee", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_8671", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Edward III", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_4526", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The word for the projection on a ship that holds a lifeboat is a davit", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_6285", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mont Blanc", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8636", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4669", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2899", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The fourth 'Alien' film starring Sigourney Weaver is titled \"Alien Resurrection.\"", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_5535", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Converse", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_2604", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mark", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11233", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Bloody Mary", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_6743", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Six dot positions", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_613", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mr Benn visited a toy shop", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1099", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "T.S. Eliot", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_147", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Viking 1", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8026", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Vietnam", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_1441", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ron Howard", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_246", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Khyber Pass", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_8488", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Magnetic field", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_10766", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Shirley Crabtree was a wrestler", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9173", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4069", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Chinese Taipei", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_1610", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3080", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Insect", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_9801", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Geysers", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_2802", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Pitt the Younger", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7878", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Pokémon", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_2068", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9464", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "frog", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_5669", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Essence", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7565", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "wedding", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7807", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nizhny Novgorod was called Gorky between 1932 and 1990", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_4715", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The innovation introduced to Britain by Prime Minister William Pitt the Younger in 1798 was the establishment of the Bank of England as a central bank", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3642", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "'Egoportrait' was added to the 2015 French dictionary as a synonym for \"selfie.\"", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_3883", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stephanie Ann Vallis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5017", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Laos", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_8417", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Both Tarpeian Rock and Gemonian Stairs were places of execution in Ancient Rome", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7726", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Winner was famous as the director of the \"Death Wish\" series of films", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9906", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lunacy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2951", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Secret Garden", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_776", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Miami", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_10797", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The nickname of the New Zealand women's cricket team is the Black Caps", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_2486", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "LinkedIn", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9245", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "swer Stevenson’s famous story, Dr Jeckyll’s Christian name is Henry", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_554", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Arthur Wellesley is better known as Duke of Wellington", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_8103", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Daily News", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1865", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The first product advertised on Channel 5 television was a vacuum cleaner", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4006", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Leoš Janáček", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1519", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Vienna", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3054", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The collective term for a group of Morris dancers is a \"set.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9030", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_146", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Gdansk shipyard", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_9436", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The Dickin Medal is awarded by the People's Dispensary for Sick Animals (PDSA)", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_5494", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "L'Chaim", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7507", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Thabo Mbeki succeeded Nelson Mandela as South African president", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_9035", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dudley Moore", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9066", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "hipped roof", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2593", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The company you're referring to is Cable & Wireless plc. It adopted its current name in 1934 and offered an alternative telephone service through its subsidiary", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_7681", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Green plover and peewit are alternative names for the lapwing in British bird terminology", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_7470", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Crème de cassis", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_3937", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "22 months", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_978", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Astrakhan is the curly hair of a young lamb", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_6852", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Aintree Racecourse", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_6132", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4708", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The Bowie knife was named after American frontiersman James Bowie", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_5549", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The demon barber of Fleet Street was Sweeney Todd", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_6643", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The American historian who devised the Decimal System for classifying books in 1876 was Melvil Dewey", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_3736", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4809", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "In Charles Dickens' \"Great Expectations,\" Abel Magwitch was a convict", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_4295", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Painting", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1961", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Omdurman Battle", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_33", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To whom did Helen Keller dedicate her autobiography, The Story of My Life?", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6856", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "sparrowhawk", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7947", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "The guillotine last used in France was in 1977", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9247", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The buccal cavity", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_3945", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "IBM Deep Blue", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_5608", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "George Washington", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_2297", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "assed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8753", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9574", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "On the banks of the River Severn", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8616", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Colorado", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_6710", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Gamophobia is the fear of commitment", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8064", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Football", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2145", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The old-fashioned name for a No. 3 wood in golf is a \"hickory.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9948", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ursinho Puff", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1127", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Louis XV of France was the grandson of Louis XIV of France", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_3295", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_10653", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Ferret doe", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2719", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "River Foyle", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_7891", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "In Arthurian legend, the Fisher King is the keeper of the Holy Grail", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_10551", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Hardcourt", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_3958", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Karel Líbal", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3821", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jacques Chirac was elected president of France following the death of President Pompidou", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9167", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11031", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "OJ Simpson was riding in a Ford Bronco", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_11240", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Lilliputians tied up Gulliver while he was asleep", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_1375", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Margaret Thatcher’s husband Denis had two wives. His first wife was Diana Mitford", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9425", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9979", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Beatles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9561", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Robert De Niro and Spike Lee starred in and directed the 1993 film \"A Bronx Tale.\"", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_1989", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The ‘A’ Line was created by the Metropolitan Transportation Authority (MTA) in 1955", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2138", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The dog in Punch and Judy shows is called Nero", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9147", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fortifort", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4706", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5755", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Casino Royale", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3669", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1718", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Salamander was born in India", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8634", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2399", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Shirley Henderson plays the role of Professor Trelawney in the Harry Potter films", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8599", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Winston Churchill", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6410", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The single word connecting 'The Spanish Armada' and the TV series 'The Worker' is 'Armada'", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10660", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "To find 'Harris', 'Lewis', and 'Benbecular', you would typically look for them on a map or geographical reference, as these are names", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8452", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The question about companionship in a 14th-century classic that can be explained thus is:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8433", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Quebec", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_7825", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The day of the Triduum in Roman Catholicism is Holy Thursday", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1712", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Silverstone Circuit", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_10711", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "David", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_560", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_4511", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The first book to be printed in England, in 1477, was \"The Recuyell of the Histories of Troye.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_444", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Scottish newspaper that features the Broons and Oor Wullie is the Dundee Evening Telegraph", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4190", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Video Killed the Radio Star", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_6762", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Archbishop of York since 2005: Dr Rowan Williams", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4718", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The group is the Pharcyde", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7936", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Toronto", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_4755", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Putonghua is also the official language in China", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_3978", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Audrey Hepburn herself dubbed her own singing voice in the film version of \"My Fair Lady.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7965", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "In anatomy, a ganglion is a cluster of nerve cells outside the central nervous system", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_5089", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Echidna", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "triviaqa:test:test_5969", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Saint Basil the Great", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_11146", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Courage", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6635", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8633", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Elephant", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_3023", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "451", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_10340", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Kipling", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_8296", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Whiff Whaff and Gossima were previously known as croquet", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_4447", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Singapore", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9671", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Herb of Grace is the name given to thyme", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_680", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The answer is \"Overboard.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11182", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2508", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Tokyo", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_6875", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The opera Carmen was first performed in the 1870s", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_7390", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tesco", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8797", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Trades Union BECTU was formed to represent television and radio technicians", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11155", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Aquaman", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_4663", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Cross fingers for good luck", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_2110", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The police are called heddlu in Scotland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4113", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Rhinitis is inflammation of the mucus membranes of the nose", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_8940", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Assistant: Thirsk", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8964", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Henry Mancini", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_6461", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "River Aire", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_7717", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_4223", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "arterial tourniquet", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_8145", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Marquess", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8487", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The longest muscle in the human body that runs down the back portion of the thigh possibly gets its name from a tailor's sitting style or how measurements are taken by", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4648", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Cat breeds", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_4372", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Australia", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_11026", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The actor is Kirk Douglas", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7735", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bristol", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2742", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Saint Aidan", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_7297", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Saint Vincent", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_3290", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The word bucolic refers to pleasant/positive aspects of rural life", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6641", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Dihydrogen Monoxide is better known as water", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_2640", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Pentium Pro", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_11242", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Black Market", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_1371", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Tigris River", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_7671", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "David Balfour and Alan Breck are characters in books by Robert Louis Stevenson", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_7068", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stephanie McKeown founded the fashion label Aneres", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5134", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "John Philip Sousa", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_10973", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Little Red Riding Hood", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_10010", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Petrified", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2096", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Thyestes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8195", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The Prime Minister of Greece, Alexis Tsipras, is the leader of the Syriza political party", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_10169", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The surname of the family in the book Little Women by Louisa May Alcott is March", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_7962", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Pertussis is more commonly known as whooping cough", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_6431", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer this question, I'll follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9465", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_4811", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Marathon", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_7473", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sigurd", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4923", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The film \"Lawrence of Arabia\" begins with a prologue featuring a voiceover narration and a montage of images related to the story's setting and themes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6216", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dr Angelicus was known as Angelus Silesius", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1169", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "13", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_6568", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9559", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Xi'an", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_10895", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_661", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "RAF Fighter Command", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3308", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "porter", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_2916", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "ISP stands for Internet Service Provider", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_7173", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Anglesey", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9333", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Nigeria", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9168", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Swiss", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_11176", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6019", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "fever", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_4174", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The Ryder Cup", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_3504", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Fission means splitting", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_7858", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6113", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Party of God", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_5254", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Corruption scandal", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1120", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Erotology is the study of sexuality", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_2580", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lake Erie", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7975", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Al Jazeera English", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_1422", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Three strokes under par", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_5357", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The Catcher in the Rye", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_7278", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Aldermaston march British Prime Minister", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8140", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Mary Quant", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_8826", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "St. John's", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_7087", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The vice President of the USA is Kamala Harris", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_1618", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "pig", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_4709", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Philadelphia Eagles", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_8511", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "rust", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_539", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Journalists", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10896", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Calgary", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_10062", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Timothy Dalton played M in the Bond film Goldeneye", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_999", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Formula One", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2510", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The personal aircraft known as \"Shepherd One\" belongs to President Donald Trump", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10443", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Overlord", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1123", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Norway", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_4038", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Herpes zoster", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_6080", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Massachusetts", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_10193", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Fifth Amendment", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_8808", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "mozart", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_4853", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Johann Strauss II", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_6394", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Charles Lindbergh was buried in Springfield, Illinois", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3695", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Maurice Papon", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3854", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "You are a helpful assistant that answers questions concisely.assed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10184", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert De Niro won an Oscar for his part in The Deer Hunter", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5016", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Train", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4321", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6782", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Henchard appears in Thomas Hardy's novel \"The Mayor of Casterbridge.\"", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_492", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Haley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8643", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Edinburgh", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_7734", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The electrical engineer whose right and left hand rules are used to demonstrate the relative directions of field, current, and force in electrical motors and generators is Nikola Tesla", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_4395", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "European Economic Community", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_10128", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Curse of Scotland is the Nine of Diamonds", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9999", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Salt Lake City", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_9229", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4315", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Sydenham Hill Waterworks", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8371", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michael Jackson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_395", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Molson Canadian", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7709", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The only female candidate in the 2010 Labour leadership contest was Harriet Harman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5444", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Heart", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_204", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Reims", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_4427", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Aleister Crowley", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_7908", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Griffin", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_3063", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Mariner 4", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_6983", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kits", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_994", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "In Bingo, ‘Get up and run’ represents the number 75", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5944", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "John Everett Millais", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_10335", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The underwater equivalent of radar is sonar", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_5884", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Canary Islands", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_6364", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Finch family", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_5618", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "An octopus sprays ink when threatened", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_7905", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10548", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bayern Munich won the 1977 European Cup and it was held in Athens, Greece", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8933", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6390", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The letter \"Z\" was used for only seven months when suffix letters were first used on British car registration plates", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_586", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Margaret Thatcher", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_2161", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "A giant saguaro is a type of cactus", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_3183", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3702", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The owners of Leicester City FC in 2016 were Thai nationals", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7999", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The chemical element named after a university in Oakland, California is Californium", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8817", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Yellow", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_10352", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_4449", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The French military unit established in 1831 to enable people from other countries to serve in the French Armed Forces, commanded by French officers, is the", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_10448", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_10614", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bill Evans", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7316", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The ITV show 'Take Me Out' is hosted by Dermot O'Leary", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11083", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Mead", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_7349", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "James MacQueen", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_7216", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Shadows were originally a quintet consisting of Hank Marvin on guitar, Bruce Welch on guitar, Jet Harris on bass guitar, Tony Meehan on drums,", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_1532", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The founder of British company JCB was J. C. Bamford", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11028", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The inaugural issue of Action Comics, released in June, 1938, introduced Superman", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_3650", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Approximately 100 bubbles per ounce", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8664", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5296", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Les Liaisons dangereuses", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9041", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bison", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_9958", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Cairo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9937", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Charles Kingsford Smith piloted the first flight between Australia and New Zealand in 1928", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "triviaqa:test:test_11191", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Peter Parker", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_3900", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8116", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_4266", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Whitney Houston was married to Bobby Brown from 1992 to 2007", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_8815", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Len Deighton", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4635", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Football", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "triviaqa:test:test_5556", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Carpe Diem translates to \"Seize the Day.\"", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_2091", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Martin Lewis is a TV expert in the field of finance", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_4479", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Zoanthropy", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_9984", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "nquartz", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5652", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Titanic", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "triviaqa:test:test_6840", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_8919", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "In Greek mythology, the mother of Perseus visited by Zeus disguised as a shower of gold was Danaë", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_3306", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "olland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1780", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Lord Melchett", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_6454", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Mulberry tree", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "triviaqa:test:test_7249", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Hagar was the mother of Ishmael", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_8324", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Suicide by seppuku", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3119", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Silver", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_10982", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Indiana", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_2311", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "In World War I, 'a blighty one' referred to a wound that was serious enough to require the soldier to be sent back to England for treatment", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_7091", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "British Airways PLC", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_446", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_2165", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Hyundai Motor Group", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_10125", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Musician", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "triviaqa:test:test_2793", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Black Eyed Peas", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_3549", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The Solomon R. Guggenheim Foundation", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5020", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John McClane", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "triviaqa:test:test_8597", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "1947", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_7138", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1992", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_9861", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Scoville Scale measures the heat level of chili peppers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_8743", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_604", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The tenth Doctor was played by David Tennant", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_5988", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ecuador", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1039", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Chile and Argentina", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_3910", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A pickerel is a young pike", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_3460", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Kremlin in Russia technically means fortress", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_10686", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Franklin County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_5146", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Hexagonal", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_5229", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_463", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Big Neil", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_499", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "In Greek mythology, the twin of Polydeuces was Castor", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_5915", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "That Was The Week That Was was devised, produced, and directed by David Frost", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_4271", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_235", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Batman", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "triviaqa:test:test_5019", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Watling Street", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "triviaqa:test:test_7023", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "1996", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "triviaqa:test:test_6655", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "India", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "triviaqa:test:test_6075", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gunsmoke Trail", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_3439", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "eturk", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_6084", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Trees", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_2364", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_1635", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lesley Lynch King Jr was born as Gerald Rudolph Ford Jr", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "triviaqa:test:test_5279", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Charlemagne ruled in the Frankish Kingdom", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "triviaqa:test:test_11150", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The Latin phrase is \"pro bono publico.\"", "cb_greedy_correct": true, "consistency": 0.125}
