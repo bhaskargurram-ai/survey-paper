@@ -10,9 +10,23 @@ retrievers, prompts and metrics. This repository holds both halves of the paper:
 * `src/wts/` + `notebooks/`: an inference-only benchmark that runs about 20 methods under one retriever,
   one corpus and one set of cost-aware metrics, on Google Colab.
 
-> Status: E1-E5 were run (December 2026; per-question outputs under `runs/`, released separately because
-> `runs/` is git-ignored). E6 summary statistics are reported in the paper, but its per-request outputs are not in
-> the release. Revision analyses (CPU-only) are in `revision_scripts/` and `revision_outputs/`.
+> Status: E1-E6 were run (December 2026). The raw per-question outputs of E1, E3, E4 and the gold-removed part of E5
+> are in `revision_outputs/raw_runs/` (one compressed archive); the raw outputs of the revision's GPU studies are in
+> `revision_outputs/gpu_v5/raw/`. The first E5 run on OverSearchQA is not included (licence, see `DATA_LICENSE.md`).
+
+## Reproduce the paper's numbers
+
+```bash
+pip install numpy pandas scipy scikit-learn matplotlib
+./reproduce.sh            # full CPU chain from the raw per-question runs, about 10 minutes on 2 cores
+./reproduce.sh --frames   # shorter chain from the tracked analysis frames only
+```
+
+The chain rebuilds the analysis frames, reruns every CPU analysis, recomputes the GPU-study tables from their raw
+outputs, rewrites the LaTeX tables and ends with `verify_claims.py`, which checks the numbers quoted in the manuscript
+against the outputs. It is deterministic: afterwards `git status --short revision_outputs survey/paper/tables` should
+show only log files. The GPU experiments themselves are rerun with `gpu_bundle/` (see its README); to cite the code
+and data, see `CITATION.cff`.
 
 ## Version 6 (18 December 2026)
 

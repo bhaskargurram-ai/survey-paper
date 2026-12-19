@@ -1,0 +1,500 @@
+{"id": "nq:test:test_3348", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "1974", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_1916", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Idris Elba", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2750", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kendall Schmidt", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_794", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1920-1940", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_1946", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "300", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3586", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "December 19, 1972", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1776", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "224.7 Earth years", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1594", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hot Coffee mod", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1066", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "I'm not aware of a team called the Crows in a major league", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3274", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jon Snow", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_3179", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cheddi Jagan", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_1134", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "1918", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_3172", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "William Bentinck", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_87", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,200-1,500 pounds", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3437", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hawaii", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1654", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "East Texas, San Antonio", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1646", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Goo Goo Dolls", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2789", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Ireland", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_2517", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Line of Control", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2953", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "1979", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_724", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zager and Evans", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_3143", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "ADP", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_946", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Geoffrey Lewis", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1512", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Improving athletic performance", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_271", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2004", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2046", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Seven", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_781", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Introverted, Sensing, Thinking, Judging", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_3016", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Richard Nixon", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_3598", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Jazz, Optimus Prime", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1136", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "approximately 215,601", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2601", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "It has not been abolished", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_511", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Cristiano Ronaldo", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_587", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1954", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2600", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "India", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_368", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "South Carolina Gamecocks", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_1307", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Season 3, episode 22", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1319", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1. Firewalls", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2160", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Johnny Cash", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_1604", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "About 30-40%", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_720", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zerubbabel", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_2922", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Retired", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_823", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mitochondria and cell surface receptors", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_411", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Phantom Water Hunger\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1477", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1890", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_846", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Eva Green", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_584", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brown v. Board of Education: Brown won", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_543", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Data Protection Act 2018", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1340", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Curtiss Shaver", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2631", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Kraken", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1481", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kevin Martin", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_675", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Carolina", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_1462", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Archduke Franz Ferdinand", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_758", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Faizon Love", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1422", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "October 21, 2018", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_1752", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "M.S. Swaminathan", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_860", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "07", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2554", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Michelle Williams", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3560", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "1939", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_1690", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Nicholas Sparks", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_2483", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New Delhi", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3078", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The Erechtheion", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1022", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Allegiant Stadium", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2990", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Statue of Freedom", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_1801", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Yeh Raaste Hain Pyar Ke", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2080", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "May 30, 2023", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2358", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "I don't have information about your family", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_568", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 19, 2017", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1900", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1933", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2651", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Asexual reproduction", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_1798", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "October 2016", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2861", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Crown Luxury", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1048", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Melissa Joan Hart", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_3392", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Energy loss", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_1299", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Suzanne Pleshette", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1970", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Great Britain", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_625", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Dean Martin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2412", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "I don't have the information", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1789", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Bryan Cranston", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_2172", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "52", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2956", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Atlanta Braves, New York Yankees, Cincinnati Reds, San Francisco Giants, New York Mets, and Baltimore Orioles", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1064", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Germany and Italy", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_2474", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "13 episodes", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_1135", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Rocinante", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_607", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "18 episodes", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_1662", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Family therapy and support", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_174", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Monthly, usually on the 1st", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3556", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "1954", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_2828", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "- Au revoir la salive", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1110", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Naomi Watts", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_2343", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "111 consecutive games", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_3308", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Osmonds", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_176", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Shane West", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2560", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Caucasus", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_3264", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1994", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_345", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Dáin II Ironfoot", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_3349", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Carrie", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_364", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Alice Horton", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_288", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Lorde", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_2585", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Leon Russell", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3162", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Radio broadcasting and observation", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_35", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carole Lombard", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3314", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "LeAnn Rimes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2072", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Super Bowl LII (52)", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_2662", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cristina Yang", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1856", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "After the events of the Alicization arc", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2485", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Media Puzzle, Damien Oliver", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1057", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Sir Alex Ferguson", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_1204", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Dromedary", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_1215", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Fourth ventricle", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_3539", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Retinal arteries and veins", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1366", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Atmosphere, oceans, living organisms", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2788", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Charles Pathé", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_774", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "G. Sankara Kurup (Malayalam)", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_648", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Most tournaments use a tiebreaker", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1759", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Molly", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1766", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Massachusetts, USA", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2535", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Los Angeles Lakers", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_377", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Bill Hayes and Susan Seaforth Hayes", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_2258", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Charles Daly", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_187", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1957", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_1074", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "General Tinker", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2489", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Angel Island", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_324", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "George Strait", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_2532", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 31, 1909", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_2070", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "City 17", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1876", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rachel Bilson", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_2319", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jenna Fischer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_158", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Statutory law", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_778", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Justin Roiland", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1141", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Social justice and inequality", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2835", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Congressman/Congresswoman", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_504", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Jupiter, Florida", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_3068", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Soil and intestines", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_726", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "September 5, 2015", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1564", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jean Heywood", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_98", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "2023, 2022, 2018", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2996", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sifnos Mine, New Mexico", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1009", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Sebastian Maniscalco", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2125", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Little Boy", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_2107", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "October 7, 2023", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_849", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Gametes, sperm, and egg cells", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_2586", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Trivium", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_834", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No official release date announced", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2219", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Murder on the Orient Express, Death on the Nile, Evil Under the Sun", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1591", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Grasses, fruits, and leaves", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_856", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mount Sinai", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_882", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Ann Ward", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3237", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Osmium", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_315", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1908", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2040", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Barry Bonds", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_1917", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "5.5% - 7.1% (as of 2023)", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_413", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1978 in the US", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_1850", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Illinois General Assembly", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1125", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "2007", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_2982", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "UNICEF programs worldwide", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_2739", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Pyeongchang, South Korea", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_2011", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "2022", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_3380", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Supports body structure, protects organs, facilitates movement", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_684", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Caesar", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2330", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Solomon's Temple (957 BCE)", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_941", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paul Anka", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_744", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "George Jones and Tammy Wynette", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_402", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "TenZ", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_196", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "George Orwell", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_117", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "1995", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_2414", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "It did not", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_917", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mexico and Peru", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1953", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "16th century", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1851", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Henry the Navigator", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_792", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rodgers and Hammerstein", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_201", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Shawn Mendes", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_3548", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1999", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1041", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Around 3 weeks after fertilization", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1037", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Josh Duhamel", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_951", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Around 20-30 years", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_240", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Over 10,000 episodes", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1345", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Forward contract", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_990", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Texture and composition", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1783", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Netherlands", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_3342", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Montreal Canadiens", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_439", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vande Bharat Express, 180 km/h", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3256", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bhisham Sahni", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1144", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Rohit Sharma", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3331", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "It Chapter Two (2019)", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_164", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1. Audio equipment", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1050", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rod Steiger", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1118", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "1. Fifty Shades of Grey", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_3328", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Source: Thames Head, Cotswolds. Mouth: Thames Estuary", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3102", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2022", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1480", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Suzy Sheep's friend", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_31", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "13 countries", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_2085", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pharrell Williams", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_485", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "September 2016", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_1921", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "James Brown", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_974", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Vivian Vance", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_2365", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 15", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1102", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"In Name and Blood\" (Season 2, Episode 2)", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1619", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Ancient Greek columns", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_545", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christianity", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_581", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Asuka", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_2065", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pentatonix", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_2622", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Richard Harris", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_304", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "I need more information", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2284", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mexico has participated in the Winter Olympics since 1928", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_782", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zachary Levi", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1109", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jeannette Rankin", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_289", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "September 1, 1939 - September 2, 1945", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_1078", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Dome of the Rock", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_2434", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 2023", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2848", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Carpenters", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_143", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Katheryn Heigl", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_427", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Greek", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_1379", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cecilius Calvert", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_664", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Season 5", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_681", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Giovanni Ribisi", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_1232", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1752", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_141", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "James", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_2460", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tristan Rogers", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1242", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "London", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_3477", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Peter Hansen", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1128", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Season 5, episode 22", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_954", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Into the bloodstream", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2692", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Eleanor Roosevelt", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_1038", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Bulgaria", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_2245", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anand Vihar", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3049", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2020-2021", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3291", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Never", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3341", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Hannah", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tracy Lawrence", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Loihi, Hawaii", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1469", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Sedimentary rock", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_1423", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "I'm not aware of the current month's Oscars", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_192", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The McTavishes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1185", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Request line", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_1811", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Don Bradman", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_3107", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Chloe Keenan", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3529", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thomas Paine", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2516", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "August 2023", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_482", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Longline fishing vessel", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_729", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Exodus 7-12", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_1642", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 18, 2016", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_3516", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1936", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_2710", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Victor Raider-Wexler", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_203", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Gerald Ford", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_3364", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "1. Ado LGA", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_689", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "June 23, 2022", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2451", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "St. Albans, Vermont", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_355", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Krypton", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_38", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rose McIver", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_441", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Over 18,000 students", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1407", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "12-15 years", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_3597", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "English and Scottish origin", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2471", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Let the Water Run\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2533", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Daryl Dixon", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3359", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Selena Gomez", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_2715", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Liaquat Ali Khan", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_1132", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Amplitude, frequency, duration", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2892", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "James Chadwick", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_894", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "February 27, 2020", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3534", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1892", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_372", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Copenhagen, Denmark", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3372", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "We Shall Be Free, Pay Me My Money Down, and We Shall Overcome", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1889", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Travis Tritt", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_3250", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "St. Augustine, Florida", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_811", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Noah Kahn", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2599", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "California, 1930s", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2363", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Muhammad Yunus", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_2725", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dr. Bhimrao Ambedkar", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_3101", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "W. Edwards Deming", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_2895", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hanna Alström", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_1339", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Mahatma Gandhi", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_2529", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Exploration and production", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3155", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2019", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_737", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Coldplay", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_3287", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Shopping and entertainment", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_2993", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lake Mead", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_993", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1954", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_1586", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "2003", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_374", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cross-border trade", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_667", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Yuzuru Hanyu", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_1030", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Kanawha River", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_2855", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "October 18, 2010", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_3166", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gurbachan Singh Randhawa", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1166", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Walter Mondale", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_2813", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "24 hours", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_2250", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Dominic Toretto's Dodge Charger", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2799", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christine Baranski", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_953", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rotation", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_2770", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Kobe Bryant and Wilt Chamberlain", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2463", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Article II, Section 3", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_690", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1967", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_2797", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Krusty Krab Training Video\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3570", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Gollum", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_887", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "I'm not aware of the current season", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_300", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Joe West", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_3454", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Canadian courts", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_3449", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "John F. Kennedy, Hubert Humphrey, Lyndon B. Johnson", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_189", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Arctic region", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_191", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Lady Gaga", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_3003", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Omaha, Utah, Gold, Juno, Sword, Fox Green, Juno", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2430", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 2023", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1375", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Piquet", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_2934", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "1. Vascular Spasm", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2235", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "October 1868", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2951", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "100 milliliters of blood", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1280", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Danny Aiello", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2911", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cocaine", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2674", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "International Orange", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_3268", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Hormones", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_8", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "2018", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_3589", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Philadelphia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3104", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jack Johnson", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1323", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Elijah Wood, Sean Astin, Billy Boyd, Dominic Monaghan, and others", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1146", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "September 22, 2022", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1222", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carnival Conquest-class cruise ship", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_456", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "€11.27 (as of 2023)", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_15", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Light-sensitive spots", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_313", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "September 26, 2017", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_3302", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No official release date announced", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2440", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2003", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2708", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Nell Tiger Free", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_3356", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Akshay Kumar, Bobby Deol, Saif Ali Khan", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_1183", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bart Baker", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3288", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Hartsfield-Jackson Atlanta", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_2866", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Corn, soybeans, wheat, cotton, hay", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_2964", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Nathan Chen", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_2672", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Stephen Lang", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_479", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Belinda Carlisle", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1069", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "June 11, 2004", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_319", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2003", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1318", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mitochondria", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_2299", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "November 17, 2017", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_808", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1994", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_1396", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "2 gold, 2 silver, 6 bronze", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1352", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "2020", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_2302", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Over 80 languages", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_3420", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Palpatine", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_1329", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Indian rock python", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_1960", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "June 10, 2014", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_723", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Command Sergeant Major Michael A. Grinston", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_250", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Unattainable", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_1430", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "PHP 950-1,200", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2947", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1. The Curse of the Black Pearl", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_3248", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2023", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_1537", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "China", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_2233", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Monk's Café", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_2870", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Veterans Committee and writers", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2059", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Twilight Zone's \"The One I Love\" by Tom Waits", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2721", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Vicente Fox", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_618", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The White Castle in Harold and Kumar", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2269", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "John B. Watson", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_764", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Justin Timberlake", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_973", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Christopher Columbus", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_567", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Ohana Means Nobody Gets Left Behind\"", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1645", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "#6 in Public Health", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1836", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "McDonald's", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_63", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Charles Darwin", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_1025", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stern Section", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1286", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "UCLA Bruins", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3319", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paul Gosar", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1131", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Dan Stevens", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_771", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "October 25, 1951", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1070", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Akame, Tatsumi, Leone, Sheele, Bulat, Imperial Guard, Imperial Family, Seryu, Imperial Commander, Imperial Commander-in-Ch", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1941", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Take That", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_963", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Total Drama World Tour", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_700", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Zoroastrianism", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_2972", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "London and Manchester", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1718", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Over 775", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2514", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "At sign", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_3263", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Small intestine", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1314", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2017-2018", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1958", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "1939", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_2962", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The Pearson family lives in Pittsburgh, Pennsylvania", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1937", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1941", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_1588", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queen Elizabeth II", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_1509", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Janice L. Fields", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3580", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Abdomen and chest cavity", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3296", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anne Hathaway", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_3507", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lydia's King Croesus", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2044", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Keegan-Michael Key", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_2626", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1976 and 1982, 2019", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1284", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 29, 2019", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_564", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "I don't have real-time information", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1668", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Frannie: 16", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3344", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2000", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_3501", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Myopteron", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_2772", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carlos Alcaraz", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_3148", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Ice giant", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_2205", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Lesley Gore", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_3290", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Boston Red Sox", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_290", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Sarah Josepha Hale", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_2501", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John F. Kennedy", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_1077", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Los Angeles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2881", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Cinnamon, fennel, star anise, cloves, ginger", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_3220", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Mickey Mantle", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_2822", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Elena Gilbert", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_548", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Nikita Khrushchev", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_1013", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "9 times", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_3575", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mauryan dynasty", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_1841", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "The US Attorney General", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_2755", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Jeff Bezos, Seattle", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_1461", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Elvis Presley", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_2500", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Henry Mancini", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1934", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Melissa Manchester", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_305", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "David McCallum", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_1548", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Over 2,800 locations", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_1473", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "January (NFL), February (College), December (High School)", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1923", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jeff Garlin", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_185", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1966", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_1250", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "1932", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2042", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bacteria", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_2754", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Finance Minister", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_1969", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Giuseppe Conte", "cb_greedy_correct": false, "consistency": 1.0}
+{"id": "nq:test:test_727", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stevie Nicks", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2252", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kazushi Sakuraba", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2377", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Carmelo Hayes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1616", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gregory Peck, Audrey Hepburn", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1023", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Tom Robinson", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_2458", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "I couldn't find the information", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1926", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Surgical fusion of vertebrae", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_435", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Charles Perrault", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_1358", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A.A. Milne", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_445", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Idris Elba", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_1787", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Panama Canal Authority", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3116", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "2012", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_2081", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Proximo", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_869", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "September 25, 2022", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1495", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Morrissey", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1769", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The President of the United States", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_162", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Alex Trebek", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1455", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2004", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_3106", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The US Constitution", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3303", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1890", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_2807", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "April 8, 2024", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_3142", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Abidali Neemuchwala", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "nq:test:test_3075", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Brett Favre, Tony Gonzalez, Ed Reed, Ray Lewis, Brian Urlacher, Randy Moss, Brian Dawkins, Ray Allen, Brian Urlacher,", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_3127", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Milan-Cortina, Italy", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1402", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "No, in most states", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_1927", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mariah Carey", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_3138", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2Pac", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_3029", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Christine Baranski", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_2398", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Epinephrine and norepinephrine", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_3167", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Haliaeetus", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_847", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Drake", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_905", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Blackpool, England", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2238", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Sarhul festival", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_338", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Stephen Colbert", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_236", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Texas", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_1747", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Henry Fonda and Katharine Hepburn", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_2792", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Y&R studio, Los Angeles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1490", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "2007", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_3395", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "The Hustons and the Redgrives", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2249", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Pressure", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "nq:test:test_725", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "2026 Milan-Cortina, 2028 LA, 2030 Sapporo, 2032 Brisbane", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2780", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "1813", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_312", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Amway Center, Orlando", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1380", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Gary Player", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_1951", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Will Robinson", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2487", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Germanic origin, derived from \"march\" or \"warrior\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1854", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Surgery, Glasses, Contact Lenses, LASIK", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2270", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Canada", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_3", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "December and March", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3567", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Matthew 6:9-13", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_1731", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Tabby", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "nq:test:test_739", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Bjorn Borg's son is not correct, it was  Mo Farah", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_241", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Teri Hatcher", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "nq:test:test_2438", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The Allies", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "nq:test:test_226", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Christopher Jones", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_2915", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "April 3, 1983", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_184", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Preserves meat quality", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_469", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2022-2023", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_222", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "1994", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_550", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Atanasoff and John Mauchly", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1879", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Himalayan mountain range", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_89", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Little Couple's new season starts in 2024", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_1698", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "9% to 15% federal", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_836", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "1984", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_217", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Cyanea capillata", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "nq:test:test_1652", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Season 2, Episode 1", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_573", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Gilmore Girls: Yale University", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_1196", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Sir Mix-a-Lot", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "nq:test:test_2342", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Frank Oz", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_3473", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "EVP Film City, Chennai", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "nq:test:test_2782", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2023", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_2646", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "12-14 grams", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "nq:test:test_1932", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "1. Planet of the Apes (1968)", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_1837", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Season 6, episode 4", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2029", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Natascha McElhone", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "nq:test:test_2744", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "1960", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_3073", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Caitlin Snow", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2364", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Mauryan and Gupta empires", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_3070", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Hellenism", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "nq:test:test_1373", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ammonia, ethanol, sugar, DNA, proteins", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_2275", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "3-6 months", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "nq:test:test_892", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "45 million years ago", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_1935", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Fourth grade", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "nq:test:test_341", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "2020", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "nq:test:test_1026", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Promoting equality", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_2450", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Abhinav Bindra (shooting)", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "nq:test:test_136", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "2002", "cb_greedy_correct": true, "consistency": 1.0}

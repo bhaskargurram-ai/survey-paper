@@ -1,0 +1,500 @@
+{"id": "hotpotqa:dev:dev_3132", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "North Sea", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_4742", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Thomas Nast", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_2791", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_4681", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Melbourne Ports", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3859", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Shortstop", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3423", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Action", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6168", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "The Desert Sessions LP was released by a rock band", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1997", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_4719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Guy", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_2975", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Field Marshal", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_707", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Mean Girls", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2951", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Philip Glass", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_6268", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "The Northcap University", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_3187", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Scrye", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_4674", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"I'm Gonna Miss You Forever\"", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_7244", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Philip Rivers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1901", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Bambi", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_5522", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Return to Oz", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_3342", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Takashi Miike", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5524", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Dillinger", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_285", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Ferdi Taygan", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_6914", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dover-Foxcroft", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_7348", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Alice Walker", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_3958", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rainn Wilson", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3636", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "11th century", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2897", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Milford Haven", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3237", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fast food", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5719", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Louis Stevenson", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_5112", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_4292", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Minnesota and North Dakota", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6503", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "afür", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_619", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Progressive metal", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3145", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "AT&T Center", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_2348", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Karla", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1650", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Jaipur", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_555", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ravi Shankar", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1179", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Client", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_4056", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "\"Richard III\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1913", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The nickname is \"The Great One.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1160", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "120 minutes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5450", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Avengers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6434", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1905", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1770", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anton Ginsburg worked best known as accompany ätz", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6171", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_2265", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1887", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_7193", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lenin", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1681", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "cancer", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4308", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6403", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Rosario Castellanos and Arthur Hailey both share the characteristic of being authors", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6395", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Louis", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_7188", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1885", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3442", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ximena Sariñana", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_2728", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Director", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_988", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Music", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2744", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Henry V", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3900", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March to April 2003", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_7223", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Stone Temple Pilots", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "hotpotqa:dev:dev_1545", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1994", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_35", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "October Revolution", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_765", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1315", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1983", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1081", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1991", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_82", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Conscription", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2851", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Swedish", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_2941", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "10:00 PM", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5194", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "King James II", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1001", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Benfica", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5083", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Zambia", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_2977", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Chosen by the band members", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5403", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "1966", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_4577", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1922", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6713", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Joshua", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_721", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Wain", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3425", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Question: Where is the headquarter of the American multinational chemical corporation who's part is Dow AgroSciences?", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2477", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Italy", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_391", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dania Ramirez", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3974", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Driver", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_7155", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Pago Pago International Airport", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_4438", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_2305", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1000 Southern Boulevard", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2061", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Drisheen is a type of food product made in Ireland and other parts of Europe", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_876", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tatiana Nikolayeva taught Krystyna Szczepanowska", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1155", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_3527", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Polar night", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1533", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Festus Mogae", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_5314", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "10 years old", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_379", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Houston Astrodome is called the Eighth Wonder of the World due to its innovative design, being the first domed stadium with a retractable roof", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2464", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "12", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1908", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Osireion is located to the rear of the temple named after Ramesses II", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3732", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Orlando", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_5889", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tongshanjiabu", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_871", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Giuseppe Verdi", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_7149", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "France", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4150", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Aaron Goodwin's client born on May 31, 1984 is Justin Bieber", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_7245", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Aqua", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_299", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1960s", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_1327", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Route 5", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4685", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Emmy Award", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_199", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hurricane Katrina", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1798", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Charlie Chaplin", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_1132", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Zorn", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4017", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Individual liberty and free markets", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5375", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "American", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1260", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The sequel was published by U.S. Gold in 1992", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5559", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Swallow Bluff Island Mounds is a Mississippian culture archaeological site located in the Mississippi River, which was once known as the \"Father of", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2094", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Monument Valley", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5752", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Love Field", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5603", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Washington", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_6580", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Monopoly: board, dice, money", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_688", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6059", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Micky Dolenz", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_4733", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Hart Crane", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_2066", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Samuel Beckett", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5630", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Minnesota State University, Mankato", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_656", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Chris Spielman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_805", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1992", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_2755", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Miller v. California", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_3424", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_3887", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Dog", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2334", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_361", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Scott Sandelin grew up in a town in Dakota County, Minnesota", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6431", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Eyes Wide Shut\" is based on Arthur Schnitzler's novella \"Traumnovelle.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4848", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nathan Bedford Forrest", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_1871", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Ten Commandments", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1042", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rijksmuseum", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3742", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "McCarran Internal Security Act", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5421", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "CTO", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1724", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1980", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3330", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ayrshire", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5051", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Descendants of the Sun", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4211", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "House of Cards", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_599", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dana Brunetti was born on June 12, 1963", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3149", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Glasgow", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_1986", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Johnson & Johnson", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4680", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "BMW", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_529", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2010-09-20", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3456", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Wild Mountain Thyme\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_848", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Květa Peschke", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_2911", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cardiff City", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2215", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Miami Dolphins", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6115", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The reporter worked at the Cleveland Plain Dealer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1201", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brett Scallions", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_6718", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Long Island", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_2602", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Nerva and Trajan", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2102", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sky News", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4536", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_4096", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jacqueline Kennedy Onassis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2376", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Ahmadinejad", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4602", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Boeing", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6574", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1975", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4411", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The stadium's snowplow operated played a key role in clearing the snow, allowing the game to proceed", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1603", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Financial Services, Asset Management, Wealth Management, and Investment Banking", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3985", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Arthur Hiller", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3319", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,000 acres", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2075", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Plessy v. Ferguson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1348", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Agents of S.H.I.E.L.D", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3125", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bermuda", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2608", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "1918", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_1454", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Gymnodinium clarkianum", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6125", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1.2 million", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4610", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1852", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4312", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Boeing 737", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_6096", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Cason, CA soccer team features the son of Roy Lassiter", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3891", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Midge Mackenzie interviewed Margaret Thatcher in \"Women Talking\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2894", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1924", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_7377", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Black", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1039", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Baran Khan Kudezai was a part of the social group known as the \"Khan Kudezai.\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_879", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Minister Pool is important to Black Country and the West Midlands in England because it is a significant location for the region's history and culture", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3094", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Outlander", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2956", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_1977", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Faena", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5942", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "NBA 2K13", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3617", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sonam Kapoor", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5201", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The casino that Summer Nights takes place in is the Mirage", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5739", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Delhi", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_3936", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Achel beer", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_4378", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Game Informer was published by the monthly video magazine corporation, Ziff Davis", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4834", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ben Keaton played the role of the father, Ali, in the British film East is East", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6131", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Irish dramatist you're referring to is Brian Friel", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3905", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_1593", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Battle of Changsha", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2344", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6145", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York Giants", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_3777", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Oppenheimer", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1500", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"The Legend of the Condor Heroes\"", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6001", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Electron Blue", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4778", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "/owl", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2900", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Grant Morrison", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2862", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Harshavardhana", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_77", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Apache", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6988", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Mimosa", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "hotpotqa:dev:dev_511", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Russian", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_5045", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5761", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Walther P38", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4764", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1969", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2929", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The American rapper is The Notorious B.I.G", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1804", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Ibn Tufail", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_135", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lacey Chabert", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5740", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_412", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "French", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_4928", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Kolkata", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_1325", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Sir Syed University of Engineering and Technology", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_3658", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Finland", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1916", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jack Bauer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_190", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "North Carolina", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4543", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "15,000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4181", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Ohio State University", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_973", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,000 yards", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5251", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1972", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1833", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Point Guard", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1069", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rampokan is a traditional dance from the Indonesian island of Java, and it involves a group of dancers performing a series of movements and gestures. The dancers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1344", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Spring, Summer, Fall, Winter... and Spring\"", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2393", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "American", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5774", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "American", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1483", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Brothers Quay", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_1748", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Johnny Lujack", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_2972", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "French", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_1767", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Question: Which community did Otto Gross join which includes the popular destination Monte Verita?", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_273", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "10 miles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6622", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Blue Dragon", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_670", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2005", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_2245", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Documentary", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_2322", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Spanish Tragedy", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4470", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Iceland", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1937", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Division I", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6536", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Big Machine Records", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1229", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jewish", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5285", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "12 years old", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3961", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "30 teams", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6775", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Eurasian Economic Union", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_1811", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Jawbreaker", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_5369", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Stephen Moyer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_65", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Charmed", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_6904", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Woolworth Building", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_4899", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ice Cube", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1571", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "League One", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4193", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Geneva Motor Show", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3426", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_4370", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Pentagon", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1446", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lakewood Ranch", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4271", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "The Game of Life", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_4003", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The guns were stolen from the HMS ship \"Marlin\" originally produced for the Royal Navy", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1727", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Punk rock", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3915", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Aquarium Fish International", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_2029", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "8 legs", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_1376", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2633", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Darling River", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_2041", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Manchester United", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_1059", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Howard University", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1983", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "June", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3783", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "The Walking Dead", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_1511", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Adam Levine", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_6657", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Juhi Parmar was born on November 7, 1985", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6094", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "No", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_3026", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Vogue", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_921", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "J. Todd Anderson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6921", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "$10 million", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6213", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jerry Jones", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1136", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Human Condition is a film trilogy that follows a Japanese pacifist and socialist as he tries to survive in a political system that strives to regulate what?", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4860", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "1 draw", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1839", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Psilocin", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_1835", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "12", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2052", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "3 acts", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_388", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1064", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kym Barrett collaborates with the writer and director, David Michôd", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1996", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "WN", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3999", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Long Island MacArthur Airport", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_5642", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tom Johnston is a musician and Daryl Palumbo is a musician", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1238", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1912", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2327", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Aquatica", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1699", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100,000", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_935", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Faber and Faber", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_266", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Richard Dean Anderson", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2787", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Florida State University", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1178", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "La Juive", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_2905", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Václav Havel", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_6564", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "The National Council meets in the Federal Palace in Bern", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5951", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Clement Greenberg", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5238", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "1755", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2580", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_3963", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Fabián Bielinsky", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3935", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Detroit Tigers", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_521", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "SNC-Lavalin scandal", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5914", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Ohio River", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3813", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "KFC", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_830", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Venetian", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4567", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Masta Kill released Selling My Soul under the group Masta Kill", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_7229", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "300,000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4077", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "No Free Lunch", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_6766", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bragg", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6674", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Britney Spears", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3209", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2010", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_1521", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_1519", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "George Martin", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_995", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "William Shakespeare", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_5007", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Perennial", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_908", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Lit", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_4895", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_4433", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New Mexico", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_4552", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Slobodan Živojinović", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_3393", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rock musician", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_4984", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Radioactive isotopes", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2872", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Oahu", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_7206", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Eric Gaffney", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_7106", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Abedi Pele", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3554", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "12 years", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2006", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "hotpotqa:dev:dev_5335", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Norman Borlaug", "cb_greedy_correct": true, "consistency": 1.0}
+{"id": "hotpotqa:dev:dev_1848", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "SR connector is based on the connector that is often used for fiber optic cable", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4638", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Def Jam and Columbia Records", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_5380", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A Month in the Country", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6435", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Karlie Kloss", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1984", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "£1.3 billion", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_590", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fruit", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_7022", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Janis Joplin", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3514", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Wesley", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_5169", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Ethnomusicology", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_7164", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tampa Bay", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5772", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Dain Rauscher Wessels", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_7265", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "C6H10O5", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4788", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Emilio Sánchez", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2705", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "2007", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_2566", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "World Cup", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4655", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fridays", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2085", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Kim Wilson", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2762", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Secretary of State", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3855", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Treaty of Trianon", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_6519", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anne Frank", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6121", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1900", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3620", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "13", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5237", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Question: Where was Nobel Laureate in Physics know for his contributions with Abdus Salam and Steven Weinberg a professor?", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6314", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Trans-Tasman Challenge winning car was based off the Ford Falcon", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3033", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Ribosome", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_1048", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "1907", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_1702", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_358", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York City", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_3391", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Mehran University of Engineering and Technology", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_5224", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Hatyapuri was a novel by the filmmaker of Indian nationality", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4313", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Spyder Turner sang back up for the group The Temptations", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_50", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1998, Big 12 Conference", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3157", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Franco Zeffirelli", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_4280", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Rap song", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1131", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_1422", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "September", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_6815", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Office 365", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1034", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1849", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5977", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Franklin Seaver Pratt's wife's great grandfather was John Pratt", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3038", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hillary Clinton", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_3357", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Grigory Margulis", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_4671", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1945", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_84", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Monica Lewinsky", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_2518", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "1990", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1620", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "IRS", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6018", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "No", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_6454", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Funding", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_825", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Salvia", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_4205", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Question: The chicken is a type of dance pattern that is a change of pace of what dance?", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_771", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John Kelly", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3181", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Howard County", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4435", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paul McCartney and Linda McCartney wrote \"Bring Me Sunshine\" in London", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3414", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Netherlands", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2165", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "To answer the question, I will follow these steps:", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4978", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "\"Tommy\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6302", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2001", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4426", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1210", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Nicole Kidman", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_877", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Theory of Coherence", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_360", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Waterloo Vase has been used as a garden ornament at Wellington House, the residence and administrative headquarters of the Duke of Wellington", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3376", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Indo-European", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5034", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Battle of the Coral Sea", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3770", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Robert Wise", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5323", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "15 miles", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1219", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_2793", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Mike Kinkade", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2568", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1961-03-12", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_7364", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1927", "cb_greedy_correct": true, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3602", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Salma Hayek", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4852", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Joseph A. Loftus, the American economist to which Joseph A. Loftus worked as a communications assistant, was born on June 10, 1", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3281", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Landsman Kill is a stream", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1139", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1982", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_7319", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Steve Yzerman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3071", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The Celluloid Closet", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_1113", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Wrexham", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3892", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Harold Holt", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_288", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Beverly Hills Cop III\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_993", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New England Patriots", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5371", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "IBM", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_963", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1962", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_687", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Season 10", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4064", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Barnes v. Glen Theatre, Inc", "cb_greedy_correct": false, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_2306", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anaïs Lameche", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1055", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Nobel Prize", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_7105", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Billy Joel", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1271", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Žalgiris", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6613", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "2009", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_6064", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tyler Posey", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4217", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Big 12 Conference", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_5812", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Europe", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_123", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bain Capital", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5047", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Joy Formidable", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_6534", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Chief of Staff", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3339", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Zakk Wylde", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_18", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1969-1977", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3197", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Montana", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2890", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Dungeons & Dragons 3.5 Edition", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_14", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1991-2001", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4204", "n_correct": 3, "n": 8, "label": "uncertain", "cb_greedy": "Summer Magic", "cb_greedy_correct": true, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2084", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Queen Elizabeth of Belgium", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2168", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "The Second Battle of Bull Run was fought first", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_7037", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "King", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2688", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Renewable Heat Incentive", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3954", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bobby Dodd", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4054", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Manchester United", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5288", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Fixed-roof", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_6721", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Lil Wayne", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4209", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Forbes", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2341", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Adelaide", "cb_greedy_correct": true, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_4068", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bob Saget", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_191", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "NBC", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_7281", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Anheuser-Busch", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1513", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The New York Times", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2703", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Kent", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5793", "n_correct": 2, "n": 8, "label": "unknown", "cb_greedy": "Ezeiza Airport", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4775", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Litchfield", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1981", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paramount Pictures", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2560", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Telemundo", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2961", "n_correct": 6, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_6614", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "University of Mysore", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_4412", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Adam Sandler", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6028", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Abbey Road", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_2440", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "WOUB", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5794", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Belle Gold is a fictional character portrayed by an actress of American nationality", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_3439", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_666", "n_correct": 4, "n": 8, "label": "uncertain", "cb_greedy": "Trenton–Mercer Airport", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_2138", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "10,000", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3102", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Silver Star", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_7361", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1930-1973", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6350", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Stanford University", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_1825", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tom Keifer", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_826", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Fort Belknap", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_206", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_2093", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "José Echegaray", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_5683", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1,100", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4258", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Elizabeth Taylor", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_4615", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Australia", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3409", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Question: Devil's Food is a singles compilation by an American rock and roll band that has also been known to play country shows under what?", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4169", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Firefly\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_3361", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "C. S. Forester", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1292", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Yes", "cb_greedy_correct": false, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_3501", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Mammals", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_7329", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "100", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4085", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "The 1948 Commonwealth Prime Ministers' Conference was hosted by the Prime Minister from the Labour Party", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5190", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1.5 million square kilometers", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6487", "n_correct": 8, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_3044", "n_correct": 5, "n": 8, "label": "uncertain", "cb_greedy": "Weldenia", "cb_greedy_correct": true, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_2847", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "March 2018", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5852", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Matches", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2678", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Enver Hoxha", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_3613", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "1878", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1478", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "10", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5823", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "September 1, 2012", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5467", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "David Attenborough", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2512", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Church of England", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_2663", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Paul Newman", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2939", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Melanie Oudin", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_5340", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "The Jockey of the Year award", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2471", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Two Ronnies", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_3545", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ricky Skaggs", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_2655", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"Hollaback Girl\" by Gwen Stefani", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1967", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Umberto II", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_1888", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Brian Little", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_822", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "The Futureheads", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_2816", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Twelfth Night", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_1743", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.75}
+{"id": "hotpotqa:dev:dev_6978", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "\"The Good, the Bad, the Weird\"", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5072", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Yes", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_7059", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Ford", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_7338", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "United States", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_1377", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Mark V", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_4341", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "HSBC Building", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_7169", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Royal Navy ships", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_2747", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Jean Vigo", "cb_greedy_correct": false, "consistency": 0.625}
+{"id": "hotpotqa:dev:dev_4301", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Academician", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1455", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Daniel Dae Kim", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_858", "n_correct": 7, "n": 8, "label": "known", "cb_greedy": "Paper", "cb_greedy_correct": true, "consistency": 0.875}
+{"id": "hotpotqa:dev:dev_6699", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The answer is: Bollywood films", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_4888", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "LaDainian Tomlinson", "cb_greedy_correct": false, "consistency": 0.375}
+{"id": "hotpotqa:dev:dev_6020", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "2011", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_164", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "The Star and Dagger bass player married a woman named Lisa", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5615", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Tolgay Karabaş", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5216", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "John E. DiIulio", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_1813", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "MadMaze was developed by Eric Goldberg as a maze game", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5789", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Sulley", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_591", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Confederate", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_6892", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "New York", "cb_greedy_correct": false, "consistency": 0.125}
+{"id": "hotpotqa:dev:dev_5078", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "East", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_5025", "n_correct": 1, "n": 8, "label": "unknown", "cb_greedy": "Out", "cb_greedy_correct": false, "consistency": 0.5}
+{"id": "hotpotqa:dev:dev_5225", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Hollins University", "cb_greedy_correct": false, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_2595", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "A. E. Housman", "cb_greedy_correct": true, "consistency": 0.25}
+{"id": "hotpotqa:dev:dev_817", "n_correct": 0, "n": 8, "label": "unknown", "cb_greedy": "Bakshi and Gaál both had the role of director in film making", "cb_greedy_correct": false, "consistency": 0.25}

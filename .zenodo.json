@@ -1,0 +1,11 @@
+{
+  "title": "SEARCHCAL: code, per-question outputs and audit labels for 'Know When to Search: Formalizing and Benchmarking Search Calibration in Language Models'",
+  "upload_type": "software",
+  "description": "Code, analysis scripts, per-question model outputs, screening records and LLM-judge audit labels for the SEARCHCAL benchmark and literature synthesis. Run ./reproduce.sh to regenerate the numbers and tables of the manuscript on CPU. Code is MIT-licensed; data files are CC BY 4.0 except records derived from OverSearchQA (CC BY-NC-ND 4.0), see DATA_LICENSE.md.",
+  "creators": [
+    {"name": "Gurram, Bhaskar", "affiliation": "Independent Researcher, United States", "orcid": "0009-0005-2947-102X"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["retrieval-augmented generation", "adaptive retrieval", "search agents", "calibration", "abstention", "benchmark"]
+}

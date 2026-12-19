@@ -53,6 +53,6 @@ A['prisma'] = pr
 A['licences'] = {
  'When2Call': {'licence': 'CC BY 4.0', 'source': 'huggingface.co/datasets/nvidia/When2Call dataset card (license field cc-by-4.0)', 'checked': '2026-12-18 via web fetch'},
  'BFCL (v4 irrelevance)': {'licence': 'Apache-2.0 (repository licence; no separate data licence found on repository front page)', 'source': 'github.com/ShishirPatil/gorilla', 'checked': '2026-12-18 via web fetch'},
- 'OverSearchQA': {'licence': 'not verified: repository has LICENSE.md but its text could not be retrieved in this check (fetch rate-limited); recorded as unspecified', 'source': 'github.com/apple/ml-over-searching'}}
+ 'OverSearchQA': {'licence': 'CC BY-NC-ND 4.0', 'source': 'github.com/apple/ml-over-searching/blob/main/LICENSE.md (fetched 17 Dec 2026 after two rate-limited attempts)', 'note': "NonCommercial and NoDerivatives: released E5 records derived from OverSearchQA should not be placed under the repository's CC BY 4.0 data licence; the paper flags this for the author (H7)."}}
 json.dump(A, open(OUT, 'w'), indent=1)
 print(json.dumps(pr['checks'])); print('label mismatches', mism)

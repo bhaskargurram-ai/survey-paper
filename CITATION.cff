@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "SEARCHCAL: code, per-question outputs and audit labels for 'Know When to Search: Formalizing and Benchmarking Search Calibration in Language Models'"
+type: software
+authors:
+  - family-names: Gurram
+    given-names: Bhaskar
+    orcid: "https://orcid.org/0009-0005-2947-102X"
+    affiliation: "Independent Researcher, United States"
+version: "6.0"
+date-released: "2026-12-19"
+repository-code: "https://github.com/bhaskargurram-ai/survey-paper"
+license: MIT
+keywords:
+  - retrieval-augmented generation
+  - adaptive retrieval
+  - search agents
+  - calibration
+  - abstention
+  - benchmark
