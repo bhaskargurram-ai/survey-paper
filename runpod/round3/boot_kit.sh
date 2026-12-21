@@ -20,6 +20,25 @@ export SC_DATA=$W/sc_data HF_HOME=$W/hf
 cd $W && git clone -q --depth 1 -b ${KIT_BRANCH:-claude/project-thread-llu6e9} https://github.com/bhaskargurram-ai/survey-paper kitsrc && \
   python3 -c "import zipfile; zipfile.ZipFile('$W/kitsrc/runpod/round3/searchcal_runpod_gpu_kit.zip').extractall('$W')" && rm -rf $W/kitsrc
 K=$W/runpod_gpu_kit; ls $K | head -30
+# faiss: use the pod's real CPU quota, not the host core count (os.cpu_count() sees all host cores -> OpenMP thrash)
+Q=$(python3 - <<'PY'
+import os
+n=0
+try:
+    a,b=open('/sys/fs/cgroup/cpu.max').read().split()
+    if a!='max': n=int(int(a)/int(b))
+except Exception: pass
+if not n:
+    try:
+        q=int(open('/sys/fs/cgroup/cpu/cpu.cfs_quota_us').read()); p=int(open('/sys/fs/cgroup/cpu/cpu.cfs_period_us').read())
+        if q>0: n=q//p
+    except Exception: pass
+print(max(4, min(n or 16, 32)))
+PY
+)
+export FAISS_THREADS=$Q OMP_NUM_THREADS=$Q MKL_NUM_THREADS=$Q; echo "cpu quota threads=$Q"
+sed -i 's/faiss.omp_set_num_threads(os.cpu_count() or 4)/faiss.omp_set_num_threads(int(os.environ.get("FAISS_THREADS", "16")))/' $K/wts/retrieval.py
+grep -n "omp_set_num_threads" $K/wts/retrieval.py
 which pip || ln -s $(which pip3) /usr/local/bin/pip
 # known-good vLLM stack on these RunPod images (same as the earlier SEARCHCAL pods), then the kit's requirements
 pip install -q --ignore-installed blinker 2>&1 | tail -1
